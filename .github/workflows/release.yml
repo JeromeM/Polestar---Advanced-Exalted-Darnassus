@@ -1,0 +1,87 @@
+name: Release
+
+# Publishes ONLY when a vX.Y.Z tag is pushed (scripts/release.sh). Stops before publishing if the tag, the addon's
+# version and the changelog disagree.
+# A manual run is a rehearsal: it builds the zip and checks the CurseForge token and game version, and uploads nothing.
+# Secret: CF_API_KEY (CurseForge API token).
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+
+permissions:
+  contents: write   # GitHub release
+
+concurrency: release
+
+env:
+  ADDON: DarnassusRep_Polestar
+  CF_PROJECT_ID: "1925070"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1 zip
+
+      - name: Check
+        run: |
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            git merge-base --is-ancestor HEAD origin/main || { echo "::error::the tag is not on main"; exit 1; }
+            V="${GITHUB_REF_NAME#v}"
+            python3 scripts/check.py "$V"
+          else
+            python3 scripts/check.py
+            V=$(sed -n 's/^## Version: *//p' "$ADDON/$ADDON.toc")
+            mkdir -p build && echo "Rehearsal" > build/RELEASE_NOTES.md
+          fi
+          echo "V=$V" >> "$GITHUB_ENV"
+          echo "ZIP=$(bash scripts/package.sh)" >> "$GITHUB_ENV"
+
+      - name: Prepare the CurseForge upload
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          [ -n "$CF_API_KEY" ] || { echo "::error::secret CF_API_KEY is missing"; exit 1; }
+          # .toc Interface 16001 -> game version 1.60.1; CurseForge wants its id
+          i=$(sed -n 's/^## Interface: *//p' "$ADDON/$ADDON.toc")
+          game="$((i / 10000)).$((i / 100 % 100)).$((i % 100))"
+          curl -sS --fail-with-body --retry 3 -H "X-Api-Token: $CF_API_KEY" \
+            "https://wow.curseforge.com/api/game/versions" > build/versions.json
+          jq -c --arg g "$game" '.[] | select(.name == $g)' build/versions.json
+          ids=$(jq -c --arg g "$game" '[.[] | select(.name == $g) | .id]' build/versions.json)
+          [ "$ids" != "[]" ] || { echo "::error::CurseForge has no game version $game"; exit 1; }
+          jq -n --arg name "$ADDON $V" --rawfile log build/RELEASE_NOTES.md --argjson ids "$ids" \
+            '{changelog: $log, changelogType: "markdown", displayName: $name, gameVersions: $ids, releaseType: "release",
+              relations: {projects: [{slug: "polestar", type: "requiredDependency"}]}}' | tee build/metadata.json
+
+      # The GitHub release stays a draft until CurseForge has the file: a published one means both are done.
+      - name: Draft the GitHub release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          state=$(gh release view "$GITHUB_REF_NAME" --json isDraft --jq .isDraft 2>/dev/null || true)
+          [ "$state" != false ] || { echo "::error::$GITHUB_REF_NAME is already published"; exit 1; }
+          [ "$state" != true ] || gh release delete "$GITHUB_REF_NAME" --yes
+          gh release create "$GITHUB_REF_NAME" "$ZIP" --draft --verify-tag --title "Darnassus Exalted $V" --notes-file build/RELEASE_NOTES.md
+
+      - name: Upload to CurseForge
+        if: github.ref_type == 'tag'
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          # no --retry: a retried upload could publish the file twice
+          curl -sS --fail-with-body -H "X-Api-Token: $CF_API_KEY" \
+            -F "metadata=<build/metadata.json" -F "file=@$ZIP" \
+            "https://wow.curseforge.com/api/projects/$CF_PROJECT_ID/upload-file"
+
+      - name: Publish the GitHub release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release edit "$GITHUB_REF_NAME" --draft=false

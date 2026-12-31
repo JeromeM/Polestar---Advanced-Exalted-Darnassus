@@ -1,0 +1,14 @@
+# Working notes and builds
+REPRISE.md
+dist/
+build/
+*.zip
+__pycache__/
+# Data extracted from Polestar and Questie, rebuilt by the scripts in tools/
+tools/*.json
+!tools/route_*.json
+!tools/flights.json
+!tools/reach.json
+!tools/snap.json
+tools/opt
+tools/old/

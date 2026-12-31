@@ -1,0 +1,72 @@
+## Interface: 16001
+## Title: Polestar: Darnassus Exalted
+## Notes: Every Alliance quest that gives Darnassus reputation, on an optimized route.
+## Title-frFR: Polestar: Darnassus Exalté
+## Notes-frFR: Toutes les quêtes de l'Alliance qui donnent de la réputation Darnassus, avec un itinéraire optimisé.
+## Title-deDE: Polestar: Darnassus: Ehrfürchtig
+## Notes-deDE: Alle Allianz-Quests, die Ruf bei Darnassus geben, auf einer optimierten Route.
+## Title-esES: Polestar: Darnassus: Exaltado
+## Notes-esES: Todas las misiones de la Alianza que dan reputación con Darnassus, en una ruta optimizada.
+## Title-ptBR: Polestar: Darnassus: Exaltado
+## Notes-ptBR: Todas as missões da Aliança que dão reputação com Darnassus, em uma rota otimizada.
+## Title-ruRU: Polestar: Дарнас: Превознесение
+## Notes-ruRU: Все задания Альянса, дающие репутацию с Дарнасом, по оптимизированному маршруту.
+## Title-trTR: Polestar: Darnassus: Yüce
+## Notes-trTR: Darnassus itibarı veren tüm İttifak görevleri, optimize edilmiş bir rotada.
+## Title-koKR: Polestar: 다르나서스: 확고한 동맹
+## Notes-koKR: 다르나서스 평판을 주는 모든 얼라이언스 퀘스트를 최적화된 경로로 안내합니다.
+## Title-zhCN: Polestar: 达纳苏斯：崇拜
+## Notes-zhCN: 所有提供达纳苏斯声望的联盟任务，路线经过优化。
+## Title-zhTW: Polestar: 達納蘇斯：崇拜
+## Notes-zhTW: 所有提供達納蘇斯聲望的聯盟任務，路線經過最佳化。
+## Title-esMX: Polestar: Darnassus: Exaltado
+## Notes-esMX: Todas las misiones de la Alianza que dan reputación con Darnassus, en una ruta optimizada.
+## Author: Grommey
+## Version: 1.6.5
+## Dependencies: Polestar
+## X-Polestar-Pack: darnassus-exalte
+## X-Polestar-Format: 13
+## X-Polestar-Needs: 0.5.1
+## X-License: GPL-3.0-only
+
+Pack.lua
+Flights.lua
+Locales\frFR.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\ptBR.lua
+Locales\ruRU.lua
+Locales\trTR.lua
+Locales\koKR.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+Locales\esMX.lua
+Guide01.lua
+Guide02.lua
+Guide03.lua
+Guide04.lua
+Guide05.lua
+Guide06.lua
+Guide07.lua
+Guide08.lua
+Guide09.lua
+Guide10.lua
+Guide11.lua
+Guide12.lua
+Guide13.lua
+Guide14.lua
+Guide15.lua
+Guide16.lua
+Guide17.lua
+Guide18.lua
+Guide19.lua
+Guide20.lua
+Guide21.lua
+Guide22.lua
+Guide23.lua
+Guide24.lua
+Guide25.lua
+Guide26.lua
+Guide27.lua
+Guide28.lua
+Guide29.lua
