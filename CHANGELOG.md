@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+Restart the game completely after updating: this version adds a file. Some step
+numbers changed, and Polestar carries your progress over.
+
 ### Changed
 - New guide titles: number, zones and the base reputation the guide gives, for
   example "Darnassus 05/20 · Feralas, Ashenvale · +2538 rep". The chapter is no
@@ -37,7 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - A flight step is now skipped when you have nothing left to do where it lands.
   For example, guide 05 sent you to Feathermoon even if only Thalanaar was left,
   then asked you to take a second flight. The arrow now leads to one direct
-  flight. Every flight step was checked. Progress is kept.
+  flight. Every flight step was checked.
 
 ## [1.6.6] - 2027-01-01
 
