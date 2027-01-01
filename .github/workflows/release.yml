@@ -2,12 +2,17 @@ name: Release
 
 # Publishes ONLY when a vX.Y.Z tag is pushed (scripts/release.sh). Stops before publishing if the tag, the addon's
 # version and the changelog disagree.
-# A manual run is a rehearsal: it builds the zip and checks the CurseForge token and game version, and uploads nothing.
+# A manual run is a rehearsal: it builds the zip and checks the CurseForge token and game versions, and uploads nothing.
+# With fix_file (a CurseForge file id), it only corrects that file's display name and game versions to the current version's.
 # Secret: CF_API_KEY (CurseForge API token).
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
   workflow_dispatch:
+    inputs:
+      fix_file:
+        description: CurseForge file id whose name and game versions to correct (empty for a rehearsal)
+        required: false
 
 permissions:
   contents: write   # GitHub release
@@ -17,6 +22,7 @@ concurrency: release
 env:
   ADDON: DarnassusRep_Polestar
   CF_PROJECT_ID: "1925070"
+  GAME_VERSIONS: "1.60.1,1.60.2"   # every game version the file is marked for; the .toc's Interface must be one of them
 
 jobs:
   release:
@@ -47,17 +53,33 @@ jobs:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: |
           [ -n "$CF_API_KEY" ] || { echo "::error::secret CF_API_KEY is missing"; exit 1; }
-          # .toc Interface 16001 -> game version 1.60.1; CurseForge wants its id
+          # .toc Interface 16001 -> game version 1.60.1
           i=$(sed -n 's/^## Interface: *//p' "$ADDON/$ADDON.toc")
           game="$((i / 10000)).$((i / 100 % 100)).$((i % 100))"
+          case ",$GAME_VERSIONS," in *",$game,"*) ;; *) echo "::error::the .toc is for $game, not in GAME_VERSIONS"; exit 1;; esac
+          # CurseForge wants version ids: every name must be found
           curl -sS --fail-with-body --retry 3 -H "X-Api-Token: $CF_API_KEY" \
             "https://wow.curseforge.com/api/game/versions" > build/versions.json
-          jq -c --arg g "$game" '.[] | select(.name == $g)' build/versions.json
-          ids=$(jq -c --arg g "$game" '[.[] | select(.name == $g) | .id]' build/versions.json)
-          [ "$ids" != "[]" ] || { echo "::error::CurseForge has no game version $game"; exit 1; }
-          jq -n --arg name "$ADDON $V" --rawfile log build/RELEASE_NOTES.md --argjson ids "$ids" \
+          for g in ${GAME_VERSIONS//,/ }; do
+            jq -ce --arg g "$g" '.[] | select(.name == $g)' build/versions.json || { echo "::error::CurseForge has no game version $g"; exit 1; }
+          done
+          ids=$(jq -c --arg g "$GAME_VERSIONS" '($g | split(",")) as $n | [.[] | select(.name as $x | $n | index($x)) | .id]' build/versions.json)
+          # the name shown on the site is the file's own name
+          jq -n --arg name "$(basename "$ZIP")" --rawfile log build/RELEASE_NOTES.md --argjson ids "$ids" \
             '{changelog: $log, changelogType: "markdown", displayName: $name, gameVersions: $ids, releaseType: "release",
               relations: {projects: [{slug: "polestar", type: "requiredDependency"}]}}' | tee build/metadata.json
+
+      - name: Correct a published CurseForge file
+        if: github.event_name == 'workflow_dispatch' && inputs.fix_file != ''
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          FILE_ID: ${{ inputs.fix_file }}
+        run: |
+          [[ "$FILE_ID" =~ ^[0-9]+$ ]] || { echo "::error::fix_file must be a number"; exit 1; }
+          git rev-parse -q --verify "refs/tags/v$V" >/dev/null || { echo "::error::v$V is not published"; exit 1; }
+          jq --argjson id "$FILE_ID" '{fileID: $id, displayName, gameVersions}' build/metadata.json | tee build/fix.json
+          curl -sS --fail-with-body -H "X-Api-Token: $CF_API_KEY" -F "metadata=<build/fix.json" \
+            "https://wow.curseforge.com/api/projects/$CF_PROJECT_ID/update-file"
 
       # The GitHub release stays a draft until CurseForge has the file: a published one means both are done.
       - name: Draft the GitHub release
