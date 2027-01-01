@@ -30,6 +30,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   tasks in between, such as The Sleeper Has Awakened and Mist. You now take each
   one right before the escort.
 - Polestar no longer accepts timed quests ahead of their step.
+- 21 quests were put off for no reason, and are now done as soon as they can be.
+  For example, the follow-up of Calm Before the Storm (+200 reputation) is
+  offered in the temple and handed in close by, but the guide came back for it
+  ten guides later. The route is slightly shorter.
 - A flight step is now skipped when you have nothing left to do where it lands.
   For example, guide 05 sent you to Feathermoon even if only Thalanaar was left,
   then asked you to take a second flight. The arrow now leads to one direct

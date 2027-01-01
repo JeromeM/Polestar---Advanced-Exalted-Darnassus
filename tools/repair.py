@@ -58,6 +58,18 @@ for tour in range(40):
                 T=R[:j+1]+[x]+R[j+1:]
                 if load(T)<=CAP:best=(g,j)
         assert best,(x,lo,hi);R.insert(best[1]+1,x);print(x[0],A[x[0]]['title'],kind(x),'rang',old[x],'->',best[1]+1,'détour',round(best[0]),'m')
+import early
+seen=set()
+while True:   # quêtes repoussées sans raison : avancées au passage où elles sont possibles, chaque but à sa meilleure place dans les 15 suivants
+    L=[z for z in early.find(R) if z[:2] not in seen]
+    if not L:break
+    k,q,j,was=L[0];seen.add((k,q));B=sorted((x for x in R if x[0]==q),key=lambda x:x[1]);B=B if k=='SUITE' else B[-1:];anc=R[j];T=[x for x in R if x not in B];lo=T.index(anc)
+    old=R
+    for x in B:
+        R=T;c=[(g,i) for i in range(lo,min(lo+15,len(T))) for g in [cost(i,[x])] if g is not None];g,i=min(c);T=T[:i+1]+[x]+T[i+1:];lo=i+1
+    R=T
+    if load(R)>CAP:R=old;print('   gardé (journal plein)',q);continue
+    print('avancé',k,q,A[q]['title'],'rang',was,'->',lo)
 pos={x:n for n,x in enumerate(R)};assert not late(pos)
 for x in R:
     lo,hi=bounds(x,pos);assert lo<pos[x]<hi,(x,lo,hi)

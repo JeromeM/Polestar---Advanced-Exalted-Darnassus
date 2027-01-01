@@ -59,3 +59,6 @@ for q,k in TIE.items():
     if A[q]['goals'][0].get('limit') and not seq[p[0]][2] or A[q]['goals'][0].get('escort') and not seq[p[0]][3]:bt.append((q,'limit/escort absent'))
 if at[1395][1]-at[1395][0]>4:bt.append((1395,at[1395]))
 print('chronos et escortes',len(TIE)+1,'séparés',bt)
+import early
+L=[z for c in('main','donjon','pvp') for z in early.find(json.load(open(f'route_{c}.json')))]
+print('quêtes repoussées sans raison',[(k,q,A[q]['title']) for k,q,*_ in L])

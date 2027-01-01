@@ -382,7 +382,7 @@
 }
 },
 "darnassus-exalte/quetes-07": {
-"68": {
+"71": {
 "a": 7,
 "b": 6,
 "am": 1437,
@@ -405,8 +405,8 @@
 "an": "Menethil Harbor, Wetlands",
 "bn": "Ironforge, Dun Morogh",
 "bm": 1455,
-"gain": 528,
-"near": 133
+"gain": 537,
+"near": 65
 },
 "24": {
 "a": 6,
@@ -433,18 +433,6 @@
 "bm": 1455,
 "gain": 135,
 "near": 684
-},
-"33": {
-"a": 6,
-"b": 71,
-"am": 1455,
-"ax": 55.89,
-"ay": 47.87,
-"an": "Ironforge, Dun Morogh",
-"bn": "Morgan's Vigil, Burning Steppes",
-"bm": 1428,
-"gain": 238,
-"near": 252
 }
 },
 "darnassus-exalte/quetes-10": {
@@ -460,7 +448,7 @@
 "gain": 203,
 "near": 446
 },
-"53": {
+"55": {
 "a": 4,
 "b": 19,
 "am": 1436,
@@ -472,7 +460,7 @@
 "gain": 132,
 "near": 838
 },
-"54": {
+"56": {
 "a": 19,
 "b": 5,
 "am": 1434,
@@ -486,21 +474,33 @@
 }
 },
 "darnassus-exalte/quetes-11": {
-"47": {
+"46": {
 "a": 12,
-"b": 7,
+"b": 6,
 "am": 1431,
 "ax": 77.59,
 "ay": 44.38,
 "an": "Darkshire, Duskwood",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 455,
+"near": 1420
+},
+"47": {
+"a": 6,
+"b": 7,
+"am": 1455,
+"ax": 55.89,
+"ay": 47.87,
+"an": "Ironforge, Dun Morogh",
 "bn": "Menethil Harbor, Wetlands",
 "bm": 1437,
-"gain": 440,
-"near": 1420
+"gain": 496,
+"near": 282
 }
 },
 "darnassus-exalte/quetes-12": {
-"33": {
+"31": {
 "a": 7,
 "b": 6,
 "am": 1437,
@@ -512,7 +512,7 @@
 "gain": 211,
 "near": 2268
 },
-"41": {
+"38": {
 "a": 7,
 "b": 14,
 "am": 1437,
@@ -550,7 +550,7 @@
 "gain": 178,
 "near": 320
 },
-"22": {
+"21": {
 "a": 7,
 "b": 6,
 "am": 1437,
@@ -562,7 +562,7 @@
 "gain": 572,
 "near": 48
 },
-"33": {
+"31": {
 "a": 8,
 "b": 2,
 "am": 1432,
@@ -578,14 +578,14 @@
 "darnassus-exalte/quetes-14": {
 "14": {
 "a": 45,
-"b": 4,
+"b": 12,
 "am": 1419,
 "ax": 65.49,
 "ay": 24.43,
 "an": "Nethergarde Keep, Blasted Lands",
-"bn": "Sentinel Hill, Westfall",
-"bm": 1436,
-"gain": 268,
+"bn": "Darkshire, Duskwood",
+"bm": 1431,
+"gain": 126,
 "near": 356
 }
 },
@@ -628,7 +628,7 @@
 }
 },
 "darnassus-exalte/quetes-16": {
-"8": {
+"9": {
 "a": 26,
 "b": 65,
 "am": 1439,
@@ -640,7 +640,7 @@
 "gain": 289,
 "near": 199
 },
-"37": {
+"38": {
 "a": 28,
 "b": 52,
 "am": 1440,
@@ -652,7 +652,7 @@
 "gain": 569,
 "near": 82
 },
-"38": {
+"39": {
 "a": 52,
 "b": 64,
 "am": 1452,
