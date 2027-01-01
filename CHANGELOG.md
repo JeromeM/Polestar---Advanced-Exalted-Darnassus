@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.6.6] - 2027-01-01
+
 A full check of the pack against Questie and Polestar's data. Progress in the
 Quests chapter is kept.
 
