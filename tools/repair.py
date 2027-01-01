@@ -19,7 +19,8 @@ def bounds(x,pos):   # (dernier but à faire avant, premier but à faire après)
         n=pos[y]
         if kind(y)=='accept' or kind(x)=='turnin':lo=max(lo,n)
         elif kind(x)=='accept' or kind(y)=='turnin':hi=min(hi,n)
-    if kind(x)=='turnin':hi=min([hi]+[pos[y] for p in after[q] for y in pos if y[0]==p])
+    if kind(x)=='turnin':
+        h=min([hi]+[pos[y] for p in after[q] for y in pos if y[0]==p]);hi=h if h>lo else hi   # suites déjà plus tôt : elles suivront au tour d'après
     return lo,hi
 def late(pos):   # buts placés avant un prérequis
     return sorted({x for x in R for p in need(x[0]) for y in pos if y[0]==p and pos[y]>pos[x]},key=pos.get)
@@ -28,6 +29,20 @@ def load(R):
     for x in R:
         h+=(kind(x)=='accept')-(kind(x)=='turnin' and A[x[0]]['goals'][0]['t']=='accept');m=max(m,h)
     return m
+def tied(a,b):return a[0]==b[0] and b[1]==a[1]+1 and b[1]<A[a[0]].get('tie',0)   # buts collés : on n'insère rien entre eux
+def cost(j,B):
+    a=R[j];b=R[j+1] if j+1<len(R) else None
+    if b and tied(a,b):return None
+    return d(a,B[0])+sum(d(u,v) for u,v in zip(B,B[1:]))+(d(B[-1],b)-d(a,b) if b else 0)
+for q in [q for q in A if q in have and A[q].get('tie')]:   # quêtes chronométrées et escortes : remises d'un bloc
+    n=A[q]['tie'];P=[i for i,x in enumerate(R) if x[0]==q and x[1]<n];assert len(P)==n,q
+    if P==list(range(P[0],P[0]+n)) and [R[i][1] for i in P]==list(range(n)):continue
+    B=sorted((R[i] for i in P),key=lambda x:x[1]);R=[x for i,x in enumerate(R) if i not in P];pos={x:i for i,x in enumerate(R)}
+    lo=max([0]+[i for x,i in pos.items() if x[0] in need(q)]);hi=min([len(R)]+[i for x,i in pos.items() if x[0]==q]);best=None
+    for j in range(lo,hi):
+        g=cost(j,B)
+        if g is not None and(best is None or g<best[0]-1) and load(R[:j+1]+B+R[j+1:])<=CAP:best=(g,j)
+    assert best,q;R[best[1]+1:best[1]+1]=B;print('bloc',q,A[q]['title'],P,'->',best[1]+1,'détour',round(best[0]),'m')
 for tour in range(40):
     pos={x:n for n,x in enumerate(R)};L=late(pos)
     if not L:break
@@ -38,6 +53,7 @@ for tour in range(40):
         for j in range(lo,min(hi,len(R))):
             a=R[j];b=R[j+1] if j+1<len(R) else None
             g=d(a,x)+(d(x,b)-d(a,b) if b else 0)
+            if b and tied(a,b):continue
             if best is None or g<best[0]-1:
                 T=R[:j+1]+[x]+R[j+1:]
                 if load(T)<=CAP:best=(g,j)

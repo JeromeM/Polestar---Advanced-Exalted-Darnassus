@@ -22,10 +22,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 - The Mystery of Morrowgrain no longer sends you to Redridge Mountains.
+- Timed quests can now be finished in time. Five of them were picked up long
+  before their hand-in: The Newest Member of the Family, Supplies for
+  Nethergarde, A Meal Served Cold, MacKreel's Moonshine and Iverron's Antidote.
+  You now take each one right before its trip, and the step shows its time limit.
+- Escort quests start as soon as you accept them, but eight of them had other
+  tasks in between, such as The Sleeper Has Awakened and Mist. You now take each
+  one right before the escort.
+- Polestar no longer accepts timed quests ahead of their step.
 - A flight step is now skipped when you have nothing left to do where it lands.
   For example, guide 05 sent you to Feathermoon even if only Thalanaar was left,
   then asked you to take a second flight. The arrow now leads to one direct
-  flight. All 58 flight steps were checked. Progress is kept.
+  flight. Every flight step was checked. Progress is kept.
 
 ## [1.6.6] - 2027-01-01
 

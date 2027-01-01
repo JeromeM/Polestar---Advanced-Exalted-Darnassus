@@ -165,6 +165,18 @@ while ch:   # un successeur ne peut pas précéder son prérequis d'un chapitre 
             a,b=out[p]['ch'],o['ch']
             if b=='main' and a in('donjon','pvp') or b=='donjon' and a=='pvp':o['ch']=a;ch=1
             if b=='main' and a=='rep':out[p]['ch']='main';ch=1
+# Quêtes chronométrées (secondes ; LimitTime de CMaNGOS classic-db, 1395 = durée de la caisse) et escortes : elles démarrent dès la prise. Polestar lit `limit` et `escort`
+# sur la prise (avertit, ne prend jamais en avance, presse le rendu) ; `tie` = nombre de buts à garder collés dans l'itinéraire (repair.py, contrôlé par check.py).
+LIMIT={212:1800,647:900,938:540,1395:3600,2969:360,3522:300,3843:3600,5321:1500}
+for i,o in out.items():
+    g=o['goals'];c=next((k for k,x in enumerate(g) if x['t']=='complete'),None)
+    if g[0]['t']!='accept':continue
+    if i in LIMIT:
+        g[0]['limit']=LIMIT[i]
+        if i!=1395:o['tie']=3 if i==5321 else c+1 if c is not None else len(g)   # 1395 : une heure, deux arrêts sur la même route sont permis (check.py) ; 5321 : l'escorte finit chez le PNJ du rendu
+    if i==4322 or any(x.get('escort') for x in g):
+        g[0]['escort']=True
+        if c is not None:o['tie']=max(o.get('tie',0),c+1)
 for q in(3785,3791):   # fibres d'aurore : elles poussent n'importe où ; but placé chez le PNJ du rendu, pas au point d'un enregistrement (Carmines)
     c,r=out[q]['goals'][1:3];assert c['item']==11040 and r['t']=='turnin'
     for k in('f','note','z'):c.pop(k,None)

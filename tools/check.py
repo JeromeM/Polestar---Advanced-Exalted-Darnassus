@@ -47,3 +47,15 @@ for g in G:
 rq={q for q,a in A.items() if a['ch']!='rep'}
 print('non rendues',rq-done,'encore en cours',held,'ordre fautif',bad[:10],len(bad));print('journal max',mx,'traversées (quêtes)',cross)
 print('sans flèche',noxy[:10],len(noxy),'jetons sans nom',sorted(miss)[:10],len(miss),'note max',max(lens))
+
+# quêtes chronométrées et escortes (asm.py : tie, limit) : buts collés, dans l'ordre ; 1395 (une heure) : trois buts au plus entre prise et rendu
+TIE={q:a['tie'] for q,a in A.items() if a.get('tie')};bt=[];seq=[]
+for g in G:
+    seq+=[(o.get('quest'),o['t'],o.get('limit'),o.get('escort')) for s in g['steps'] if not s.get('along') for o in s['goals'] if o['t'] not in('goto','fly','task') and o.get('quest')]
+at={};[at.setdefault(x[0],[]).append(n) for n,x in enumerate(seq)]
+for q,k in TIE.items():
+    p=at[q][:k]
+    if p!=list(range(p[0],p[0]+k)):bt.append((q,A[q]['title'],p))
+    if A[q]['goals'][0].get('limit') and not seq[p[0]][2] or A[q]['goals'][0].get('escort') and not seq[p[0]][3]:bt.append((q,'limit/escort absent'))
+if at[1395][1]-at[1395][0]>4:bt.append((1395,at[1395]))
+print('chronos et escortes',len(TIE)+1,'séparés',bt)

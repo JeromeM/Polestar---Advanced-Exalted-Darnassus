@@ -167,6 +167,7 @@ def steps(ch):
         if q==3764 and g['t']=='collect':d=(d or '')+'\n'+M('soilx')
         if d and d not in cur['notes']:cur['notes'].append(d)
         if g['t']=='accept':
+            if g.get('limit'):cur['notes'].append(qt+M('colon')+M('timed',g['limit']//60))
             if o.get('how'):cur['notes'].append(qt+M('colon')+X(o['how']))
             if o['kind'] in('group-elite','dungeon','raid'):cur['notes'].append(qt+M('colon')+M({'group-elite':'elites'}.get(o['kind'],o['kind'])))
             if o.get('repneed'):cur['notes'].append(qt+M('colon')+M('repneed','{faction:%d}'%o['repneed'][0],M(f"r{o['repneed'][1]}")))
