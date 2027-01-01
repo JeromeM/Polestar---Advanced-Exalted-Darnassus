@@ -22,7 +22,7 @@
 ## Title-esMX: Polestar: Darnassus: Exaltado
 ## Notes-esMX: Todas las misiones de la Alianza que dan reputación con Darnassus, en una ruta optimizada.
 ## Author: Grommey
-## Version: 1.6.5
+## Version: 1.6.6
 ## Dependencies: Polestar
 ## X-Polestar-Pack: darnassus-exalte
 ## X-Polestar-Format: 13
@@ -70,3 +70,4 @@ Guide26.lua
 Guide27.lua
 Guide28.lua
 Guide29.lua
+Guide30.lua

@@ -1,2 +1,2 @@
 local ADDON = ...
-Polestar.RegisterPack({ addon = ADDON, id = "darnassus-exalte", format = 13, title = "Darnassus Exalted", author = "Grommey", version = "1.6.5", license = "GPL-3.0-only", notes = "Every Alliance quest that gives Darnassus reputation, on an optimized route." })
+Polestar.RegisterPack({ addon = ADDON, id = "darnassus-exalte", format = 13, title = "Darnassus Exalted", author = "Grommey", version = "1.6.6", license = "GPL-3.0-only", notes = "Every Alliance quest that gives Darnassus reputation, on an optimized route." })

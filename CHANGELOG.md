@@ -5,13 +5,37 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+A full check of the pack against Questie and Polestar's data. Progress in the
+Quests chapter is kept.
+
+### Changed
+- Shorter step titles: a step that asks you to kill or collect something now
+  shows only the quest name. Polestar already shows the zone and the target
+  below it.
+- 13 quests moved from the main route to the Dungeons chapter, because their
+  objective is inside a dungeon or depends on one (Alcaz Prison, Blackmaw Hold,
+  The Drowned City and others). The Dungeons chapter has a new route, in 6
+  guides instead of 5.
+- Kill objectives inside a dungeon now name the dungeon, and 4 more quests warn
+  about elite enemies.
+
+### Fixed
+- Five quests were asked for before they were available: The Goddess Provides,
+  Trek to Ashenvale, Holy Diver, Old Habits and The Work of Grimand Elmore.
+- 54 objectives had a wrong height, which made Polestar give up on the path: no
+  dotted trail, straight lines on the minimap, or a flight dropped after a few
+  seconds.
+- Escort quests are now described as escorts.
+- Steps whose title was only a zone name now show the quest.
+
 ## [1.6.5] - 2026-12-31
 
 First public release.
 
 ### Added
-- 29 guides covering 934 Alliance quests that give Darnassus reputation, with an
-  arrow, quantities, drop sources, vendors and reputation for each quest.
+- 29 guides covering 934 Alliance quests: 800 that give Darnassus reputation and
+  134 that unlock them, with an arrow, quantities, drop sources, vendors and
+  reputation for each quest.
 - Four chapters: Quests, Dungeons, PvP and Repeatables.
 - An optimized route across Kalimdor and the Eastern Kingdoms, with a flight
   suggested wherever it clearly beats the road.

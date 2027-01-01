@@ -10,5 +10,8 @@ tools/*.json
 !tools/flights.json
 !tools/reach.json
 !tools/snap.json
+!tools/cuts.json
 tools/opt
 tools/old/
+# Windows shortcuts
+*.lnk

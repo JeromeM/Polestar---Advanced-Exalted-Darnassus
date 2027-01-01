@@ -25,31 +25,40 @@ def walk(c,a,b):
         d=math.dist(a[:2],b[:2]);r=(d,) if d<60 else yards(c,a,b)
         C[k]=r[0] if isinstance(r[0],(int,float)) else None
     return C[k]
-G=json.load(open('guides_novol.json'));out={};last=None;tot=0;nm=0;fail=0
-for g in G:
-    if g['id'].endswith('repetables'):continue
-    if g['id'][-2:]=='01':last=None
-    for i,s in enumerate(g['steps'],1):
-        o=next((o for o in s['goals'] if o.get('x') is not None and o.get('map') in FR),None)
-        if not o or FR[o['map']]['c'] not in(0,1):last=None;continue
-        c,p=w(o);q=last;last=(c,p)
-        if not q or q[0]!=c or math.dist(q[1][:2],p[:2])<700:continue
-        q=q[1];N=[k for k in T if T[k]['c']==c];d=lambda k,a:math.dist(T[k]['p'][:2],a[:2])
-        A=sorted(N,key=lambda k:d(k,q))[:2];B=sorted(N,key=lambda k:d(k,p))[:2];nm+=1
-        wd=walk(c,q,p);best=None
-        for a in A:
-            for b in B:
-                if a==b or D[a][b]>=INF:continue
-                low=(d(a,q)+d(b,p))/RIDE+D[a][b]/FLY+15
-                if wd and low+GAIN>wd/RIDE or best and low>best[0]:continue
-                x=walk(c,q,T[a]['p']);y=walk(c,T[b]['p'],p)
-                if x is None or y is None:continue
-                v=(x+y)/RIDE+D[a][b]/FLY+15
-                if not best or v<best[0]:best=(v,a,b)
-        if wd is None:fail+=1;continue   # trajet non mesuré : on laisse Polestar choisir
-        if best and wd/RIDE-best[0]>=GAIN:
-            sv=wd/RIDE-best[0];tot+=sv;_,a,b=best
-            out.setdefault(g['id'],{})[i]=dict(a=a,b=b,am=T[a]['map'],ax=T[a]['x'],ay=T[a]['y'],an=T[a]['name'],bn=T[b]['name'],bm=T[b]['map'],gain=round(sv),near=round(walk(c,q,T[a]['p'])))
-json.dump(out,open('flights.json','w'),indent=0)
-print('trajets longs',nm,'non mesurés',fail,'vols',sum(map(len,out.values())),'gain min',round(tot/60))
-for g,v in out.items():print(g,[(i,x['an'].split(',')[0]+'>'+x['bn'].split(',')[0],x['gain']) for i,x in v.items()])
+def trip(a):   # (guide, étape, continent, départ, arrivée) -> vol utile ou None ; False : marche non mesurée
+    g,i,c,q,p=a;N=[k for k in T if T[k]['c']==c];d=lambda k,a:math.dist(T[k]['p'][:2],a[:2])
+    A=sorted(N,key=lambda k:d(k,q))[:2];B=sorted(N,key=lambda k:d(k,p))[:2]
+    wd=walk(c,q,p);best=None
+    if wd is None:return g,i,False   # trajet non mesuré : on laisse Polestar choisir
+    for a in A:
+        for b in B:
+            if a==b or D[a][b]>=INF:continue
+            low=(d(a,q)+d(b,p))/RIDE+D[a][b]/FLY+15
+            if low+GAIN>wd/RIDE or best and low>best[0]:continue
+            x=walk(c,q,T[a]['p']);y=walk(c,T[b]['p'],p)
+            if x is None or y is None:continue
+            v=(x+y)/RIDE+D[a][b]/FLY+15
+            if not best or v<best[0]:best=(v,a,b)
+    if not(best and wd/RIDE-best[0]>=GAIN):return g,i,None
+    _,a,b=best
+    return g,i,dict(a=a,b=b,am=T[a]['map'],ax=T[a]['x'],ay=T[a]['y'],an=T[a]['name'],bn=T[b]['name'],bm=T[b]['map'],gain=round(wd/RIDE-best[0]),near=round(walk(c,q,T[a]['p'])))
+if __name__=='__main__':
+    from multiprocessing import Pool
+    J=[];last=None
+    for g in json.load(open('guides_novol.json')):
+        if g['id'].endswith('repetables'):continue
+        if g['id'][-2:]=='01':last=None
+        for i,s in enumerate(g['steps'],1):
+            o=next((o for o in s['goals'] if o.get('x') is not None and o.get('map') in FR),None)
+            if not o or FR[o['map']]['c'] not in(0,1):last=None;continue
+            c,p=w(o);q=last;last=(c,p)
+            if q and q[0]==c and math.dist(q[1][:2],p[:2])>=700:J.append((g['id'],i,c,q[1],p))
+    J.sort(key=lambda j:(j[2],j[3]));out={};fail=[]
+    with Pool(10) as W:
+        for g,i,v in W.imap_unordered(trip,J,chunksize=6):
+            if v:out.setdefault(g,{})[i]=v
+            elif v is False:fail.append((g.split('/')[1],i))
+    out={g:dict(sorted(out[g].items())) for g in sorted(out)}
+    print('trajets longs',len(J),'non mesurés',len(fail),sorted(fail),'vols',sum(map(len,out.values())),'gain min',round(sum(v['gain'] for g in out.values() for v in g.values())/60))
+    for g,v in out.items():print(g,[(i,x['an'].split(',')[0]+'>'+x['bn'].split(',')[0],x['gain']) for i,x in v.items()])
+    json.dump(out,open('flights.json','w'),indent=0)

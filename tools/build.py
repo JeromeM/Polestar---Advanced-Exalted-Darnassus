@@ -19,7 +19,7 @@ def X(t):   # texte de Polestar dans la langue courante, sinon l'anglais
     MISS[LOC].add(t);return t
 CLASSIC={2161:[(2318,8),(2320,5)],2162:[(2318,5),(2320,2)],2329:[(2449,1),(765,1),(3371,1)],2658:[(2775,1)],2738:[(2840,6),(2880,1),(2589,1)],2661:[(2840,6)],2666:[(2840,10)],3760:[(2319,5),(2321,2)],3450:[(3355,1),(3821,1),(3372,1)],7408:[(2840,12),(2880,2)],17187:[(12359,1),(12363,1)],17180:[(12359,1),(11176,3)]}
 for k,v in CLASSIC.items():rec.setdefault(str(k),{'re':v,'classic':1})
-PACK='darnassus-exalte';VER='1.6.5';C=codex.get;import functools
+PACK='darnassus-exalte';VER='1.6.6';C=codex.get;import functools
 C=functools.lru_cache(None)(C)
 names={}
 for h in PG:names.update(h.get('names') or {})
@@ -67,7 +67,7 @@ def sources(it,g={}):
             if not k:continue
             q=', '.join(x for x in(lvl(n),M('pct','%g'%round(c,1 if c<10 else None)) if c else '') if x);b.append(f"{k}{where(n)}"+(f' [{q}]' if q else ''))
         if b:o.append(M('drop',M('semi').join(b)))
-    ob=[s for s in S if s['type']=='object'][:2]
+    ob=[s for s in S if s['type']=='object' and s['object'] not in{x.get('npc') for x in S}][:2]   # même numéro qu'un monstre : erreur des bases
     b=[t for t in (tok('object',s['object'])for s in ob) if t]
     if b:o.append(M('pick',', '.join(b)))
     if not o:
@@ -75,19 +75,21 @@ def sources(it,g={}):
             if s['type']=='quest' and tok('quest',s['quest']):o.append(M('fromq',tok('quest',s['quest'])));break
             if s['type']=='container' and tok('item',s['item']):o.append(M('incont',tok('item',s['item'])));break
     return M('semi').join(o)
+SPELLS={97979:[(1259799,"Elune's Light"),(20580,'Shadowmeld')]}   # objectif = lancer ces sorts
 HAND=(11040,6717,13755)
 for i in(11022,11018,11020,11024):tok('item',i)
 def detail(q,g):   # texte d'un but, sans le nom de la quête
     t=g['t'];n=g.get('count') or 1;en=g.get('note');nt=X(en);s=''
     if t=='kill' and g.get('npc') and tok('npc',g['npc'],g.get('target')):
-        r=C('Npc',g['npc']) or {};s=M('kill',n,tok('npc',g['npc']))+(f" [{lvl(r)}]" if lvl(r) else '')
+        r=C('Npc',g['npc']) or {};s=M('kill',n,tok('npc',g['npc']))+(where(r) if r.get('instance') and not r.get('spawns') else '')+(f" [{lvl(r)}]" if lvl(r) else '')
     elif t=='kill':s=M('kill',n,X(g['target']))
     elif t in('collect','buy'):
         s=f"{n} × {tok('item',g['item'],g['itemName'])}";x=M(f"h{g['item']}") if g['item'] in HAND else sources(g['item'],g);s+=M('colon')+x if x else ''
     elif t=='use':s=M('use',tok('item',g['item'],g['itemName']))
     elif t=='talk':s=M('talk',tok('npc',g['npc'],g['npcName']))
     elif t=='interact':s=M('click',tok('object',g['object'],g['objName']))+(M('times',n) if n>1 else '')
-    elif t=='complete':s=M('escort' if g.get('escort') or re.search('Escort|Protect|escape|Escape|Rescue|safely',str(g.get('objs'))) else 'objective')
+    elif t=='complete' and q in SPELLS:s=M('cast',' + '.join(tok('spell',i,e) for i,e in SPELLS[q]))
+    elif t=='complete':s=M('escort' if g.get('escort') or re.search('Escort|Protect|Help |Rescue |safely|Jail Break',' '.join(x.get('text') or '' for x in (C('Quest',q) or {}).get('objectives') or [] if isinstance(x,dict))) else 'objective')
     elif t=='accept':
         if g.get('startFrom'):
             it,sr=g['startFrom'];s=M('start',tok('item',it),sources(it))
@@ -141,8 +143,9 @@ def steps(ch):
         kind='O' if g['t'] not in('accept','turnin') else 'N';p=W(m,x,y);wn=(o.get('when') or [])+(cond(q,g['t'],g) or []) or None;luck=q in LUCK and g['t']=='accept';wh=json.dumps([wn,q if luck else 0])
         ok=cur and cur['m']==m and cur['kind']==kind and cur['wh']==wh and len(cur['goals'])<(8 if kind=='N' else 4) and math.dist(p[1:],cur['p'][1:])<(70 if kind=='N' else 220)
         if ok and kind=='N' and any(z.get('quest') in o['pre']+o['any'] and z['t']=='accept' for z in cur['goals']):ok=False
+        if (q,k) in CUT:ok=False
         if not ok:
-            cur=dict(m=m,c=c,kind=kind,wh=wh,p=p,goals=[],notes=[],rep=0,when=wn,qs=[]);out.append(cur)
+            cur=dict(first=[q,k],m=m,c=c,kind=kind,wh=wh,p=p,goals=[],notes=[],rep=0,when=wn,qs=[]);out.append(cur)
         cur['goals'].append(g);cur['qs'].append(q)
         d=detail(q,g0);qt=tok('quest',q);d=d and f'{qt} ({rp(q)})'+M('colon')+d
         if g['t'] in('accept','turnin') and not d:d=qt+M('colon')+rp(q)+DOT()
@@ -172,24 +175,39 @@ def final(s):
     if f"zone:{s['m']}" not in names:raise SystemExit(('zone',s['m']))
     gs=s['goals'];z='{zone:%d}'%s['m'];a=any(g['t']=='accept' for g in gs);t=any(g['t']=='turnin' for g in gs)
     who=next((g for g in gs if g.get('npc') and g['t'] in('accept','turnin')),None);w=(' - {npc:%d}'%who['npc']) if who and tok('npc',who['npc'],who['npcName']) else ''
-    ti=z+w if s['kind']=='N' else z+' - '+tok('quest',s['qs'][0])
+    ti=z+w if s['kind']=='N' and w else tok('quest',s['qs'][0]) or z
     if any(g.get('either') for g in gs):ti=z+' - '+tok('quest',s['qs'][0])+(M('topt',tok('npc',A[s['qs'][0]]['goals'][0]['startFrom'][1]['npc'])) if LUCK.get(s['qs'][0])=='rare' else M('toptluck'))
-    if s.get('uni') and s['kind']=='O':ti+=' - '+', '.join(s['uni'][:3])+M('tuni')
     n=[]
     if s['kind']=='N':n.append(M('both' if a and t else 'turn' if t else 'acc')+(M('gain',fmt(s['rep'])) if s['rep'] else DOT()))
     n+=s['notes'];d=dict(title=ti,note='\n'.join(n),goals=gs)
     if s['when']:d['when']=s['when']
     return d
 guides=[]
+# cuts.json : premier but de chaque guide de la route principale, figé depuis la 1.6.5 pour ne pas décaler la progression des joueurs (à supprimer après un nouveau route.py main)
+CUTS=J('cuts.json') if os.path.exists('cuts.json') else {}
+def cutset(ch,pre):
+    """Le but d'origine a pu être déplacé ou retiré : on coupe alors au but suivant qui reste à sa place."""
+    at={(q,k):n for n,(q,k,*_) in enumerate(ch)};out=[];last=-1
+    for alt in CUTS.get(pre,[]):
+        n=next((at[tuple(x)] for x in alt if tuple(x) in at and at[tuple(x)]>last),None)
+        if n is not None:out.append(tuple(ch[n][:2]));last=n
+    return out
+CUT=set();LIMITS={}
 def emit(ch,folder,pre):
+    global CUT
+    cut=cutset(ch,pre);CUT=set(cut)
     S=steps(ch);parts=[];MAX=70
-    for s in S:
+    for s in S if cut else ():
+        if not parts or tuple(s['first']) in CUT:parts.append([])
+        parts[-1].append(s)
+    for s in S if not cut else ():
         if not parts or parts[-1][-1]['c']!=s['c'] or len(parts[-1])>=MAX and s['m']!=parts[-1][-1]['m'] or len(parts[-1])>=MAX+30:parts.append([])
         parts[-1].append(s)
     k=1
-    while k<len(parts):   # morceau trop court du même continent : recollé au précédent
+    while not cut and k<len(parts):   # morceau trop court du même continent : recollé au précédent
         if len(parts[k])<20 and parts[k][0]['c']==parts[k-1][0]['c']:parts[k-1]+=parts.pop(k)
         else:k+=1
+    LIMITS[pre]=[p[0]['first'] for p in parts]
     for n,p in enumerate(parts,1):
         zs=[z for z,_ in collections.Counter(s['m'] for s in p if s['m'] not in(1414,1415)).most_common(2)]
         guides.append(dict(id=f'{PACK}/{pre}-{n:02d}',title=f"{M(folder)} {n:02d}/{len(parts)} - "+({1:M('kal'),0:M('ek')}[p[0]['c']]+M('colon') if p[0]['c'] in(0,1) else '')+', '.join('{zone:%d}'%z for z in zs),folder=M(folder),rep=sum(s['rep'] for s in p),steps=[final(s) for s in p]))
@@ -253,6 +271,18 @@ LOC='enUS';guides=EN
 json.dump(EN,open('guides_brut.json','w'))
 from reach import key as rkey,points as rpoints
 RE=J('reach.json');SN={k:v for k,v in J('snap.json').items() if not k.startswith('1423,26.5,10.4')};nfix=0   # Stratholme : entrée d'instance, on garde
+def unz(o):   # altitude fausse : Polestar conclut « inaccessible » et ne réessaie pas sans elle (Nav/Walk.lua, batch)
+    if o['map'] in(1453,1455,1457):return 0
+    bad=lambda x,y,z:z is not None and RE.get(rkey((o['map'],x,y,z)))=='z';n=0
+    if bad(o['x'],o['y'],o.get('z')):o.pop('z');n=1
+    if o.get('spotsPacked'):
+        v=[q.split(',') for q in o['spotsPacked'].split(';')]
+        for q in v:
+            if len(q)>2 and q[2] and bad(float(q[0]),float(q[1]),float(q[2])):q[2]='';n=1
+        o['spotsPacked']=';'.join(map(','.join,v))
+    for p in o.get('spots') or []:
+        if bad(p['x'],p['y'],p.get('z')):p.pop('z');n=1
+    return n
 def unblock(o):
     P=rpoints(o)
     if o['map'] in(1453,1455,1457) or not any(RE.get(rkey(p))=='non' for p in P):return False
@@ -262,6 +292,12 @@ def unblock(o):
         S=[[float(v[0]),float(v[1]),float(v[2]) if v[2] else None]+v[3:] for v in S]
     else:S=[[p['x'],p['y'],p.get('z'),p] for p in o.get('spots') or []]
     alt=lambda v:v[5] if o.get('spotsPacked') else v[3].get('alt')
+    if any(not no(*v[:3]) for v in S):   # camp principal bloqué à quelques mètres près : décalé plutôt que retiré
+        for v in S:
+            q=SN.get(rkey((o['map'],*v[:3])))
+            if q and no(*v[:3]):
+                if not o.get('spotsPacked'):v[3]={**{k:x for k,x in v[3].items() if k!='z'},'x':q[0],'y':q[1]}
+                v[:3]=[*q,None]
     ok=[v for v in S if not no(*v[:3])];bx,by=o['x'],o['y']
     if S and ok:
         if all(alt(v) for v in ok):
@@ -285,7 +321,8 @@ for g in EN:
     for n,s in enumerate(g['steps'],1):
         for o in s['goals']:
             if o.get('x') is not None and unblock(o):nfix+=1;print('point corrigé',g['id'].split('/')[1],n,o['t'],o['x'],o['y'])
-print('buts corrigés',nfix)
+nz=sum(unz(o) for g in EN for s in g['steps'] for o in s['goals'] if o.get('x') is not None and o.get('map') in F)
+print('buts corrigés',nfix,'altitudes retirées',nz)
 D=sys.argv[1].rstrip('/');os.makedirs(D,exist_ok=True);files=[]
 for f in os.listdir(D):
     if re.fullmatch(r'Guide\d\d\.lua',f):os.remove(os.path.join(D,f))
@@ -390,5 +427,5 @@ for l in LOCS:   # textes dans l'addon principal, avant les guides ; un fichier 
     W(f'{D}/Locales/{l}.lua',f'-- Generated file. License: GPL-3.0-only.\nif Polestar.Names.Language() ~= "{l}" then return end\nlocal t = {{ guides = {{}} }}\nt.pack = '+q(pk)+'\n'+''.join(f't.guides["{i}"] = (function() return {q(m)} end)()\n' for i,m in TR[l].items())+f'Polestar.RegisterGuideTexts("{l}", "{PACK}", t)\n')
 print('non traduits (restent en anglais)',{l:len(v) for l,v in MISS.items()})
 json.dump({l:sorted(v) for l,v in MISS.items()},open('miss.json','w'),ensure_ascii=False)
-json.dump(guides,open('guides.json','w'),ensure_ascii=False)
+json.dump(guides,open('guides.json','w'),ensure_ascii=False);json.dump(LIMITS,open('limits.json','w'))
 for g in guides:print(g['id'],len(g['steps']),g['title'],g.get('why','')[:40])

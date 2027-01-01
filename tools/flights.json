@@ -1,4 +1,260 @@
 {
+"darnassus-exalte/donjons-01": {
+"2": {
+"a": 45,
+"b": 12,
+"am": 1419,
+"ax": 65.49,
+"ay": 24.43,
+"an": "Nethergarde Keep, Blasted Lands",
+"bn": "Darkshire, Duskwood",
+"bm": 1431,
+"gain": 134,
+"near": 356
+},
+"13": {
+"a": 2,
+"b": 6,
+"am": 1453,
+"ax": 66.3,
+"ay": 62.67,
+"an": "Stormwind, Elwynn",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 747,
+"near": 340
+},
+"16": {
+"a": 6,
+"b": 7,
+"am": 1455,
+"ax": 55.89,
+"ay": 47.87,
+"an": "Ironforge, Dun Morogh",
+"bn": "Menethil Harbor, Wetlands",
+"bm": 1437,
+"gain": 495,
+"near": 255
+}
+},
+"darnassus-exalte/donjons-02": {
+"2": {
+"a": 39,
+"b": 79,
+"am": 1446,
+"ax": 50.95,
+"ay": 29.33,
+"an": "Gadgetzan, Tanaris",
+"bn": "Marshal's Refuge, Un'Goro Crater",
+"bm": 1449,
+"gain": 134,
+"near": 868
+},
+"3": {
+"a": 79,
+"b": 31,
+"am": 1449,
+"ax": 45.3,
+"ay": 5.97,
+"an": "Marshal's Refuge, Un'Goro Crater",
+"bn": "Thalanaar, Feralas",
+"bm": 1444,
+"gain": 310,
+"near": 156
+},
+"14": {
+"a": 28,
+"b": 26,
+"am": 1440,
+"ax": 34.5,
+"ay": 48.02,
+"an": "Astranaar, Ashenvale",
+"bn": "Auberdine, Darkshore",
+"bm": 1439,
+"gain": 184,
+"near": 3218
+},
+"20": {
+"a": 52,
+"b": 64,
+"am": 1452,
+"ax": 62.33,
+"ay": 36.64,
+"an": "Everlook, Winterspring",
+"bn": "Talrendis Point, Azshara",
+"bm": 1447,
+"gain": 739,
+"near": 260
+},
+"21": {
+"a": 64,
+"b": 28,
+"am": 1447,
+"ax": 11.9,
+"ay": 77.48,
+"an": "Talrendis Point, Azshara",
+"bn": "Astranaar, Ashenvale",
+"bm": 1440,
+"gain": 189,
+"near": 2636
+}
+},
+"darnassus-exalte/donjons-03": {
+"15": {
+"a": 74,
+"b": 2,
+"am": 1427,
+"ax": 37.89,
+"ay": 30.43,
+"an": "Thorium Point, Searing Gorge",
+"bn": "Stormwind, Elwynn",
+"bm": 1453,
+"gain": 181,
+"near": 2026
+},
+"61": {
+"a": 8,
+"b": 6,
+"am": 1432,
+"ax": 33.94,
+"ay": 50.79,
+"an": "Thelsamar, Loch Modan",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 192,
+"near": 136
+}
+},
+"darnassus-exalte/donjons-04": {
+"6": {
+"a": 6,
+"b": 74,
+"am": 1455,
+"ax": 55.89,
+"ay": 47.87,
+"an": "Ironforge, Dun Morogh",
+"bn": "Thorium Point, Searing Gorge",
+"bm": 1427,
+"gain": 161,
+"near": 1131
+},
+"20": {
+"a": 8,
+"b": 6,
+"am": 1432,
+"ax": 33.94,
+"ay": 50.79,
+"an": "Thelsamar, Loch Modan",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 207,
+"near": 136
+}
+},
+"darnassus-exalte/donjons-05": {
+"7": {
+"a": 37,
+"b": 32,
+"am": 1443,
+"ax": 64.67,
+"ay": 10.44,
+"an": "Nijel's Point, Desolace",
+"bn": "Theramore, Dustwallow Marsh",
+"bm": 1445,
+"gain": 185,
+"near": 3930
+},
+"9": {
+"a": 32,
+"b": 39,
+"am": 1445,
+"ax": 67.46,
+"ay": 51.2,
+"an": "Theramore, Dustwallow Marsh",
+"bn": "Gadgetzan, Tanaris",
+"bm": 1446,
+"gain": 257,
+"near": 446
+}
+},
+"darnassus-exalte/donjons-06": {
+"6": {
+"a": 8,
+"b": 6,
+"am": 1432,
+"ax": 33.94,
+"ay": 50.79,
+"an": "Thelsamar, Loch Modan",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 207,
+"near": 136
+},
+"11": {
+"a": 6,
+"b": 7,
+"am": 1455,
+"ax": 55.89,
+"ay": 47.87,
+"an": "Ironforge, Dun Morogh",
+"bn": "Menethil Harbor, Wetlands",
+"bm": 1437,
+"gain": 467,
+"near": 409
+}
+},
+"darnassus-exalte/jcj-01": {
+"2": {
+"a": 2,
+"b": 6,
+"am": 1453,
+"ax": 66.3,
+"ay": 62.67,
+"an": "Stormwind, Elwynn",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 726,
+"near": 335
+},
+"3": {
+"a": 6,
+"b": 14,
+"am": 1455,
+"ax": 55.89,
+"ay": 47.87,
+"an": "Ironforge, Dun Morogh",
+"bn": "Southshore, Hillsbrad",
+"bm": 1424,
+"gain": 513,
+"near": 270
+}
+},
+"darnassus-exalte/jcj-03": {
+"2": {
+"a": 45,
+"b": 2,
+"am": 1419,
+"ax": 65.49,
+"ay": 24.43,
+"an": "Nethergarde Keep, Blasted Lands",
+"bn": "Stormwind, Elwynn",
+"bm": 1453,
+"gain": 161,
+"near": 1124
+},
+"3": {
+"a": 2,
+"b": 14,
+"am": 1453,
+"ax": 66.3,
+"ay": 62.67,
+"an": "Stormwind, Elwynn",
+"bn": "Southshore, Hillsbrad",
+"bm": 1424,
+"gain": 780,
+"near": 333
+}
+},
 "darnassus-exalte/quetes-04": {
 "51": {
 "a": 52,
@@ -97,10 +353,10 @@
 "an": "Talonbranch Glade, Felwood",
 "bn": "Talrendis Point, Azshara",
 "bm": 1447,
-"gain": 151,
+"gain": 152,
 "near": 1323
 },
-"54": {
+"53": {
 "a": 64,
 "b": 41,
 "am": 1447,
@@ -112,7 +368,7 @@
 "gain": 395,
 "near": 782
 },
-"70": {
+"69": {
 "a": 39,
 "b": 80,
 "am": 1446,
@@ -126,7 +382,7 @@
 }
 },
 "darnassus-exalte/quetes-07": {
-"68": {
+"67": {
 "a": 7,
 "b": 6,
 "am": 1437,
@@ -194,17 +450,17 @@
 "darnassus-exalte/quetes-10": {
 "1": {
 "a": 2,
-"b": 74,
+"b": 71,
 "am": 1453,
 "ax": 66.3,
 "ay": 62.67,
 "an": "Stormwind, Elwynn",
-"bn": "Thorium Point, Searing Gorge",
-"bm": 1427,
-"gain": 193,
+"bn": "Morgan's Vigil, Burning Steppes",
+"bm": 1428,
+"gain": 203,
 "near": 446
 },
-"54": {
+"53": {
 "a": 4,
 "b": 19,
 "am": 1436,
@@ -215,6 +471,18 @@
 "bm": 1434,
 "gain": 132,
 "near": 838
+},
+"54": {
+"a": 19,
+"b": 5,
+"am": 1434,
+"ax": 27.53,
+"ay": 77.67,
+"an": "Booty Bay, Stranglethorn",
+"bn": "Lakeshire, Redridge",
+"bm": 1433,
+"gain": 304,
+"near": 286
 }
 },
 "darnassus-exalte/quetes-11": {
@@ -232,7 +500,7 @@
 }
 },
 "darnassus-exalte/quetes-12": {
-"32": {
+"33": {
 "a": 7,
 "b": 6,
 "am": 1437,
@@ -244,7 +512,7 @@
 "gain": 211,
 "near": 2268
 },
-"40": {
+"41": {
 "a": 7,
 "b": 14,
 "am": 1437,
@@ -358,7 +626,7 @@
 "gain": 333,
 "near": 133
 },
-"41": {
+"40": {
 "a": 16,
 "b": 19,
 "am": 1417,
@@ -384,7 +652,7 @@
 "gain": 289,
 "near": 199
 },
-"34": {
+"35": {
 "a": 28,
 "b": 52,
 "am": 1440,
@@ -396,7 +664,7 @@
 "gain": 569,
 "near": 82
 },
-"35": {
+"36": {
 "a": 52,
 "b": 64,
 "am": 1452,
@@ -410,6 +678,18 @@
 }
 },
 "darnassus-exalte/quetes-17": {
+"4": {
+"a": 67,
+"b": 6,
+"am": 1423,
+"ax": 81.52,
+"ay": 59.23,
+"an": "Light's Hope Chapel, Eastern Plaguelands",
+"bn": "Ironforge, Dun Morogh",
+"bm": 1455,
+"gain": 700,
+"near": 3098
+},
 "11": {
 "a": 6,
 "b": 74,
@@ -433,10 +713,10 @@
 "an": "Feathermoon, Feralas",
 "bn": "Marshal's Refuge, Un'Goro Crater",
 "bm": 1449,
-"gain": 514,
+"gain": 414,
 "near": 3143
 },
-"12": {
+"11": {
 "a": 79,
 "b": 32,
 "am": 1449,
@@ -450,7 +730,7 @@
 }
 },
 "darnassus-exalte/quetes-19": {
-"17": {
+"14": {
 "a": 14,
 "b": 6,
 "am": 1424,
@@ -461,224 +741,6 @@
 "bm": 1455,
 "gain": 624,
 "near": 1630
-}
-},
-"darnassus-exalte/donjons-01": {
-"7": {
-"a": 12,
-"b": 45,
-"am": 1431,
-"ax": 77.59,
-"ay": 44.38,
-"an": "Darkshire, Duskwood",
-"bn": "Nethergarde Keep, Blasted Lands",
-"bm": 1419,
-"gain": 130,
-"near": 186
-},
-"8": {
-"a": 45,
-"b": 5,
-"am": 1419,
-"ax": 65.49,
-"ay": 24.43,
-"an": "Nethergarde Keep, Blasted Lands",
-"bn": "Lakeshire, Redridge",
-"bm": 1433,
-"gain": 171,
-"near": 356
-},
-"21": {
-"a": 8,
-"b": 6,
-"am": 1432,
-"ax": 33.94,
-"ay": 50.79,
-"an": "Thelsamar, Loch Modan",
-"bn": "Ironforge, Dun Morogh",
-"bm": 1455,
-"gain": 192,
-"near": 136
-},
-"35": {
-"a": 6,
-"b": 7,
-"am": 1455,
-"ax": 55.89,
-"ay": 47.87,
-"an": "Ironforge, Dun Morogh",
-"bn": "Menethil Harbor, Wetlands",
-"bm": 1437,
-"gain": 467,
-"near": 409
-}
-},
-"darnassus-exalte/donjons-02": {
-"5": {
-"a": 32,
-"b": 80,
-"am": 1445,
-"ax": 67.46,
-"ay": 51.2,
-"an": "Theramore, Dustwallow Marsh",
-"bn": "Ratchet, The Barrens",
-"bm": 1413,
-"gain": 147,
-"near": 446
-},
-"9": {
-"a": 28,
-"b": 52,
-"am": 1440,
-"ax": 34.5,
-"ay": 48.02,
-"an": "Astranaar, Ashenvale",
-"bn": "Everlook, Winterspring",
-"bm": 1452,
-"gain": 419,
-"near": 3218
-}
-},
-"darnassus-exalte/donjons-03": {
-"48": {
-"a": 8,
-"b": 6,
-"am": 1432,
-"ax": 33.94,
-"ay": 50.79,
-"an": "Thelsamar, Loch Modan",
-"bn": "Ironforge, Dun Morogh",
-"bm": 1455,
-"gain": 207,
-"near": 136
-},
-"60": {
-"a": 6,
-"b": 8,
-"am": 1455,
-"ax": 55.89,
-"ay": 47.87,
-"an": "Ironforge, Dun Morogh",
-"bn": "Thelsamar, Loch Modan",
-"bm": 1432,
-"gain": 151,
-"near": 409
-},
-"71": {
-"a": 74,
-"b": 6,
-"am": 1427,
-"ax": 37.89,
-"ay": 30.43,
-"an": "Thorium Point, Searing Gorge",
-"bn": "Ironforge, Dun Morogh",
-"bm": 1455,
-"gain": 321,
-"near": 2127
-}
-},
-"darnassus-exalte/donjons-04": {
-"7": {
-"a": 41,
-"b": 32,
-"am": 1444,
-"ax": 30.26,
-"ay": 43.32,
-"an": "Feathermoon, Feralas",
-"bn": "Theramore, Dustwallow Marsh",
-"bm": 1445,
-"gain": 473,
-"near": 157
-},
-"8": {
-"a": 32,
-"b": 39,
-"am": 1445,
-"ax": 67.46,
-"ay": 51.2,
-"an": "Theramore, Dustwallow Marsh",
-"bn": "Gadgetzan, Tanaris",
-"bm": 1446,
-"gain": 233,
-"near": 446
-}
-},
-"darnassus-exalte/donjons-05": {
-"9": {
-"a": 45,
-"b": 12,
-"am": 1419,
-"ax": 65.49,
-"ay": 24.43,
-"an": "Nethergarde Keep, Blasted Lands",
-"bn": "Darkshire, Duskwood",
-"bm": 1431,
-"gain": 134,
-"near": 356
-},
-"30": {
-"a": 6,
-"b": 7,
-"am": 1455,
-"ax": 55.89,
-"ay": 47.87,
-"an": "Ironforge, Dun Morogh",
-"bn": "Menethil Harbor, Wetlands",
-"bm": 1437,
-"gain": 467,
-"near": 409
-}
-},
-"darnassus-exalte/jcj-01": {
-"2": {
-"a": 2,
-"b": 6,
-"am": 1453,
-"ax": 66.3,
-"ay": 62.67,
-"an": "Stormwind, Elwynn",
-"bn": "Ironforge, Dun Morogh",
-"bm": 1455,
-"gain": 726,
-"near": 335
-},
-"3": {
-"a": 6,
-"b": 14,
-"am": 1455,
-"ax": 55.89,
-"ay": 47.87,
-"an": "Ironforge, Dun Morogh",
-"bn": "Southshore, Hillsbrad",
-"bm": 1424,
-"gain": 513,
-"near": 270
-}
-},
-"darnassus-exalte/jcj-03": {
-"2": {
-"a": 45,
-"b": 2,
-"am": 1419,
-"ax": 65.49,
-"ay": 24.43,
-"an": "Nethergarde Keep, Blasted Lands",
-"bn": "Stormwind, Elwynn",
-"bm": 1453,
-"gain": 161,
-"near": 1124
-},
-"3": {
-"a": 2,
-"b": 14,
-"am": 1453,
-"ax": 66.3,
-"ay": 62.67,
-"an": "Stormwind, Elwynn",
-"bn": "Southshore, Hillsbrad",
-"bm": 1424,
-"gain": 780,
-"near": 333
 }
 }
 }

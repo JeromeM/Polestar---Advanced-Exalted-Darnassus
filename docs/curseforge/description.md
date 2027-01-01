@@ -10,11 +10,11 @@ The idea is simple: **do as many quests as possible, so you hand in as little ru
 
 ## ✨ What you get
 
-- **934 quests** that give Darnassus reputation, in **29 guides** and more than **1,500 steps**
+- **800 quests** that give Darnassus reputation, plus 134 that unlock them, in **30 guides** and more than **1,500 steps**
 - **About 36,000 base reputation** if you complete every quest open to your character, plus a repeatable guide to finish the climb. Some quests are limited to certain races or classes.
 - **A planned route:** quests are grouped by zone, and the main chapter changes continent only 6 times
 - **Flights included:** the guide sends you to the flight master when flying clearly beats the road
-- **The best part first:** the first six guides, all in Kalimdor, are worth roughly 20,000 reputation
+- **The best part first:** the first six guides, all in Kalimdor, are worth roughly 19,000 reputation
 
 ## 🧭 What each step tells you
 
@@ -35,7 +35,7 @@ The guide follows the language Polestar shows: **English, French, German, Spanis
 | Chapter | Guides | What it covers |
 |---|---|---|
 | **Quests** | 20 | The main route across Kalimdor and the Eastern Kingdoms |
-| **Dungeons** | 5 | Dungeon quests, kept apart so you can do them with a group |
+| **Dungeons** | 6 | Dungeon quests, kept apart so you can do them with a group |
 | **PvP** | 3 | Alterac Valley and related quests |
 | **Repeatables** | 1 | Runecloth and other hand-ins, up to Exalted |
 

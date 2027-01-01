@@ -42,6 +42,21 @@ def at(m,x,y,f=None):return dict(map=m,x=x,y=y,f=f)
 # positions posées à la main : (quête, but) ou objet
 PLACE={(95262,'turnin'):at(1445,76.5,18.5),(95263,'accept'):at(1445,76.5,18.5)}
 ITEMAT={6717:at(1439,40.6,73.7),12352:at(1428,25.58,21.61)}
+# prérequis et étiquettes de Questie : complètent le Codex, qui en oublie
+import io,contextlib
+with contextlib.redirect_stdout(io.StringIO()):from q import get as QG,R as QR
+def QP(i,k):
+    v=QG(f'{i}-{k}') or [];return v if isinstance(v,list) else [v[x] for x in sorted(v)]
+TAG={int(a):b for a,b in re.findall(r'\[(\d+)\] = \{\d+, l10n\("([^"]+)"\)',open(QR+'Questie/Database/Corrections/questTagInfoCorrections.lua',encoding='utf8').read())}
+def origin(g):   # monstres et objets qui donnent le but
+    if g['t']=='kill' and g.get('npc'):return [C('Npc',g['npc']) or {}]
+    if g['t']!='collect' or not g.get('item'):return []
+    S=(C('Item',g['item']) or {}).get('sources') or []
+    return [C('Npc',s['npc']) or {} if s['type']=='drop' else C('Object',s['object']) or {} if s['type']=='object' else {} for s in S]
+def inside(g):
+    r=origin(g);return bool(r) and all(x.get('instance') and not x.get('spawns') for x in r)
+def alite(g):
+    r=origin(g);return bool(r) and all(x.get('elite') for x in r)
 bad=[];out={};enn=collections.Counter()
 KEEP={'t','map','x','y','z','f','spotsPacked','spots','spread','npc','npcName','object','objName','item','itemName','count','oi','title','quest','target','lvl','from','fromId','fromKind','fromNpcs','fromNpcsAt','fromAlso','fromAlsoId','fromMore','fromRank','fromFaction','objs','escort','startItem','startItemName','text','pre','preTitles','closedBy','minLevel','qlvl','direct','note','repeatable','npcFaction','logLine','gather','group','candidates','r','endNpcs','profName','profRank','profLine'}
 for i,d in Q.items():
@@ -123,13 +138,20 @@ for i,d in Q.items():
     for g in gs:
         for k in('spots','spotsPacked'):
             if g.get('approx'):g.pop(k,None);g.pop('spread',None)
-    o=out[i]=dict(id=i,rep=d['rep'],title=c['title'],kind=c['kind'],goals=gs,pre=list(c.get('pre') or []),any=list(c.get('preAny') or []),closed=list(c.get('closedBy') or []),how=c.get('how'))
+    o=out[i]=dict(id=i,rep=d['rep'],title=c['title'],kind=c['kind'],goals=gs,pre=sorted({*(c.get('pre') or []),*(p for p in QP(i,12) if p>0)}),any=[p for p in QP(i,13) if p in Q and p not in drop] or list(c.get('preAny') or []),closed=list(c.get('closedBy') or []),how=c.get('how'))
     r=races(d['race'] or c.get('races'));cl=[CLS[b] for b in CLS if (c.get('classes') or d['cls'] or 0)&b]
     if r or cl:o['only']={**({'races':r} if r else {}),**({'classes':cl} if cl else {})}
     if c.get('skill'):o['when']=[dict(k='skill',name=PROF[c['skill']],n=c.get('skillRank') or 1,skillLine=c['skill'])]
     if c.get('acceptRep'):o['repneed']=[c['repFaction'],c['repStanding']]
+    acq=next((g for g in gs if g['t']=='accept'),None)   # prérequis que le Codex ignore : indiqués à Polestar (pre : un des, preAll : tous)
+    if acq:
+        if set(QP(i,13))-set(c.get('preAny') or []) and o['any']:acq['pre']=list(o['any'])
+        if len([p for p in QP(i,12) if p>0])>len(c.get('pre') or []):acq['preAll']=[p for p in o['pre'] if p in Q and p not in drop]
     o['repeat']=bool(c.get('repeatable') or d['spec']&1)
     if c['kind']=='class' and not cl:o['kind']='solo'
+    if o['kind'] not in('dungeon','raid','pvp','repeatable'):   # le Codex laisse en « solo » des quêtes de donjon ou d'élite
+        if TAG.get(i) in('Dungeon','Raid') or any(inside(g) for g in gs):o['kind']='raid' if TAG.get(i)=='Raid' else 'dungeon'
+        elif TAG.get(i)=='Elite' or any(alite(g) for g in gs):o['kind']='group-elite'
 for i,o in out.items():
     o['pre']=[p for p in o['pre'] if p in out];o['any']=[p for p in o['any'] if p in out]
     k=o['kind'];o['ch']='donjon' if k in('dungeon','raid') else 'pvp' if k=='pvp' else 'rep' if o['repeat'] else 'main'
