@@ -50,7 +50,7 @@ Level 60 Alliance characters of **any race**. The route was planned for someone 
 1. Install **Polestar**, then this pack.
 2. Restart the game completely.
 3. Type `/polestar guides` and open **Darnassus Exalted**.
-4. In Polestar's options, under **Guide window**, make sure **Step tips** is on. That is where the quantities, vendors and drop details appear.
+4. Make sure **Step tips** is on: type `/ps options guidewindow`, open the **Parts** tab and look for **Step tips** (in the menu: **Look > Guide window > Parts**). That is where the quantities, vendors and drop details appear. Turn on **Expand step tips** just below it to always see them in full.
 
 ## ⚠️ Good to know
 
