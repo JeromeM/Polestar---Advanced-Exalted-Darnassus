@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.6.7] - 2027-01-02
+
 Restart the game completely after updating: this version adds a file. Some step
 numbers changed, and Polestar carries your progress over.
 
