@@ -210,7 +210,7 @@ def emit(ch,folder,pre):
     LIMITS[pre]=[p[0]['first'] for p in parts]
     for n,p in enumerate(parts,1):
         zs=[z for z,_ in collections.Counter(s['m'] for s in p if s['m'] not in(1414,1415)).most_common(2)]
-        guides.append(dict(id=f'{PACK}/{pre}-{n:02d}',title=f"{M(folder)} {n:02d}/{len(parts)} - "+({1:M('kal'),0:M('ek')}[p[0]['c']]+M('colon') if p[0]['c'] in(0,1) else '')+', '.join('{zone:%d}'%z for z in zs),folder=M(folder),rep=sum(s['rep'] for s in p),steps=[final(s) for s in p]))
+        guides.append(dict(id=f'{PACK}/{pre}-{n:02d}',title=f"{{faction:69}} {n:0{len(str(len(parts)))}d}/{len(parts)} · "+', '.join('{zone:%d}'%z for z in zs)+' · '+M('reps',fmt(round(sum(s['rep'] for s in p)))),folder=M(folder),rep=sum(s['rep'] for s in p),steps=[final(s) for s in p]))
 
 
 
@@ -244,7 +244,7 @@ def gen(loc):
             s={k:v for k,v in s.items() if k in('title','note','goals')};s['note']=X(s.get('note'));s['title']=X(s['title'])
             s['goals']=[{**{k:v for k,v in g.items() if k!='note'},**({'note':X(g['note'])} if g.get('note') else {})} for g in s['goals']]
             rs.append(s)
-    guides.append(dict(id=f'{PACK}/repetables',title=M('reptitle'),folder=M('repeat'),rep=0,steps=rs))
+    guides.append(dict(id=f'{PACK}/repetables',title='{faction:69} · '+M('reptitle'),folder=M('repeat'),rep=0,steps=rs))
     for g in guides:   # vols (flights.py), index = étapes sans vol ; SANSVOL=1 : base pour flights.py
         for i,v in sorted(((int(i),v) for i,v in FLY.get(g['id'],{}).items()),reverse=True):
             t=g['steps'][i-1];a,z='{zone:%d}'%v['am'],'{zone:%d}'%v['bm'];assert a[1:-1] in names and z[1:-1] in names,(a,z)

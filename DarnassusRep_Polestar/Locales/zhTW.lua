@@ -9,7 +9,7 @@ t.pack = {
 ["Every Alliance quest that gives Darnassus reputation, on an optimized route."]="所有提供達納蘇斯聲望的聯盟任務，路線經過最佳化。",
 }
 t.guides["darnassus-exalte/quetes-01"] = (function() return {
-["Quests 01/20 - Kalimdor: {zone:1438}"]="任務 01/20 - 卡林多：{zone:1438}",
+["{faction:69} 01/20 · {zone:1438} · +3085 rep"]="{faction:69} 01/20 · {zone:1438} · 聲望+3085",
 ["About 3085 base {faction:69} reputation."]="約3085點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:4495} (+75 reputation): {npc:8583}, east of the tree"]="接任務。\n{quest:4495} (聲望+75)：{npc:8583}，在樹的東邊",
 ["Accept the quests.\n{quest:2159}: +25 reputation."]="接任務。\n{quest:2159}：聲望+25。",
@@ -87,7 +87,7 @@ t.guides["darnassus-exalte/quetes-01"] = (function() return {
 ["SINGLE SPAWN: {npc:2039} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:486} (+150 reputation): kill 1 × {npc:2039} [lvl 12]."]="唯一重生點：{npc:2039}只有一個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:486} (聲望+150)：擊殺1 × {npc:2039} [12級]。",
 } end)()
 t.guides["darnassus-exalte/quetes-02"] = (function() return {
-["Quests 02/20 - Kalimdor: {zone:1457}, {zone:1438}"]="任務 02/20 - 卡林多：{zone:1457}, {zone:1438}",
+["{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 rep"]="{faction:69} 02/20 · {zone:1457}, {zone:1438} · 聲望+3680",
 ["About 3680 base {faction:69} reputation."]="約3680點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:1582}: +100 reputation."]="接任務。\n{quest:1582}：聲望+100。",
 ["Accept the quests.\n{quest:3763}: +10 reputation."]="接任務。\n{quest:3763}：聲望+10。",
@@ -184,7 +184,7 @@ t.guides["darnassus-exalte/quetes-02"] = (function() return {
 ["{quest:947} (+100 reputation): 1 × {item:5270}: gathered from {object:11713}. {item:5270}; below ground"]="{quest:947} (聲望+100)：1 × {item:5270}：採集自{object:11713}。 {item:5270}；地下",
 } end)()
 t.guides["darnassus-exalte/quetes-03"] = (function() return {
-["Quests 03/20 - Kalimdor: {zone:1439}, {zone:1448}"]="任務 03/20 - 卡林多：{zone:1439}, {zone:1448}",
+["{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 rep"]="{faction:69} 03/20 · {zone:1439}, {zone:1448} · 聲望+2956",
 ["About 2956 base {faction:69} reputation."]="約2956點{faction:69}基礎聲望。",
 ["{quest:947} (+100 reputation): 5 × {item:5271}: gathered from {object:11714}. Scaber Stalks; below ground"]="{quest:947} (聲望+100)：5 × {item:5271}：採集自{object:11714}。 痂殼潛伏者；地下",
 ["Accept the quests.\nFEW SPAWNS: {npc:10648} has only 2 known spawn points. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:939} (no reputation, but needed for later quests): starts from the item {item:11668} (dropped by {npc:10648} ({zone:1439}) [lvl 55, 100%]): right-click it."]="接任務。\n重生點很少：{npc:10648}只有2個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:939} (無聲望，但後續任務需要)：由物品{item:11668}開始（掉落自{npc:10648} ({zone:1439}) [55級, 100%]）：右鍵點擊。",
@@ -261,7 +261,7 @@ t.guides["darnassus-exalte/quetes-03"] = (function() return {
 ["{quest:5713} (+100 reputation): escort: talk to the character and protect them to the end."]="{quest:5713} (聲望+100)：護送：與該角色交談並全程保護。",
 } end)()
 t.guides["darnassus-exalte/quetes-04"] = (function() return {
-["Quests 04/20 - Kalimdor: {zone:1440}, {zone:2482}"]="任務 04/20 - 卡林多：{zone:1440}, {zone:2482}",
+["{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 rep"]="{faction:69} 04/20 · {zone:1440}, {zone:2482} · 聲望+3169",
 ["About 3169 base {faction:69} reputation."]="約3169點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:967} (+75 reputation): {npc:3663}: {quest:967}, if you still carry it from {zone:1439}\n{quest:970}: +100 reputation.\n{quest:1010}: +50 reputation."]="交任務並接任務：{faction:69}聲望+75。\n{quest:967} (聲望+75)：{npc:3663}：{quest:967}，如果你還帶著從{zone:1439}來的這個任務\n{quest:970}：聲望+100。\n{quest:1010}：聲望+50。",
 ["Turn in the quests: +200 {faction:69} reputation.\n{quest:5321}: +100 reputation.\n{quest:5713}: +100 reputation."]="交任務：{faction:69}聲望+200。\n{quest:5321}：聲望+100。\n{quest:5713}：聲望+100。",
@@ -352,7 +352,7 @@ t.guides["darnassus-exalte/quetes-04"] = (function() return {
 ["Turn in and accept the quests: +200 {faction:69} reputation.\n{quest:1022}: +100 reputation.\n{quest:1031} (+100 reputation): {npc:3901}: the {item:5461}\n{quest:1032}: +100 reputation.\n{quest:1037}: +25 reputation."]="交任務並接任務：{faction:69}聲望+200。\n{quest:1022}：聲望+100。\n{quest:1031} (聲望+100)：{npc:3901}：{item:5461}\n{quest:1032}：聲望+100。\n{quest:1037}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-05"] = (function() return {
-["Quests 05/20 - Kalimdor: {zone:1444}, {zone:1440}"]="任務 05/20 - 卡林多：{zone:1444}, {zone:1440}",
+["{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 rep"]="{faction:69} 05/20 · {zone:1444}, {zone:1440} · 聲望+2538",
 ["About 2538 base {faction:69} reputation."]="約2538點{faction:69}基礎聲望。",
 ["Fly to {zone:1442}"]="飛往{zone:1442}",
 ["Take the flight from {zone:1440} to {zone:1442}: about 5 min faster than the road."]="從{zone:1440}飛往{zone:1442}：比走陸路快約5分鐘。",
@@ -440,7 +440,7 @@ t.guides["darnassus-exalte/quetes-05"] = (function() return {
 ["Turn in and accept the quests: +175 {faction:69} reputation.\n{quest:4281} (+75 reputation): {npc:4048} walks around {area:489}: look inside the circle on the map\n{quest:1059}: +100 reputation.\n{quest:98155}: +25 reputation."]="交任務並接任務：{faction:69}聲望+175。\n{quest:4281} (聲望+75)：{npc:4048}在{area:489}附近走動：看地圖上的圓圈內\n{quest:1059}：聲望+100。\n{quest:98155}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-06"] = (function() return {
-["Quests 06/20 - Kalimdor: {zone:1447}, {zone:1439}"]="任務 06/20 - 卡林多：{zone:1447}, {zone:1439}",
+["{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 rep"]="{faction:69} 06/20 · {zone:1447}, {zone:1439} · 聲望+3986",
 ["About 3986 base {faction:69} reputation."]="約3986點{faction:69}基礎聲望。",
 ["{quest:98155} (+25 reputation): 5 × {item:279472}: dropped by {npc:4249} ({zone:1441}) [lvl 28-29, 33%]."]="{quest:98155} (聲望+25)：5 × {item:279472}：掉落自{npc:4249} ({zone:1441}) [28-29級, 33%]。",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:98155}: +25 reputation.\n{quest:98156}: +25 reputation."]="交任務並接任務：{faction:69}聲望+25。\n{quest:98155}：聲望+25。\n{quest:98156}：聲望+25。",
@@ -522,7 +522,7 @@ t.guides["darnassus-exalte/quetes-06"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:741}: +18.75 reputation.\n{quest:942}: +25 reputation."]="交任務並接任務：{faction:69}聲望+18.75。\n{quest:741}：聲望+18.75。\n{quest:942}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-07"] = (function() return {
-["Quests 07/20 - Eastern Kingdoms: {zone:1437}, {zone:1455}"]="任務 07/20 - 東部王國：{zone:1437}, {zone:1455}",
+["{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 rep"]="{faction:69} 07/20 · {zone:1437}, {zone:1455} · 聲望+965",
 ["About 965 base {faction:69} reputation."]="約965點{faction:69}基礎聲望。",
 ["Accept the quests.\nSINGLE SPAWN: {npc:5833} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:3181} (+37.5 reputation): starts from the item {item:10000} (dropped by {npc:5833} ({zone:1427}) [lvl 48, elite, 100%]): right-click it.\n{quest:3181}: elite enemies, a group is recommended."]="接任務。\n唯一重生點：{npc:5833}只有一個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:3181} (聲望+37.5)：由物品{item:10000}開始（掉落自{npc:5833} ({zone:1427}) [48級, 精英, 100%]）：右鍵點擊。\n{quest:3181}：精英怪物，建議組隊。",
 ["Accept the quests.\n{quest:3367}: +25 reputation.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road."]="接任務。\n{quest:3367}：聲望+25。\n{quest:3367}：Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road.",
@@ -603,7 +603,7 @@ t.guides["darnassus-exalte/quetes-07"] = (function() return {
 ["Turn in and accept the quests: +27.5 {faction:69} reputation.\n{quest:3368}: +25 reputation.\n{quest:3371}: +25 reputation.\n{quest:707}: +6.25 reputation.\n{quest:98313}: +2.5 reputation."]="交任務並接任務：{faction:69}聲望+27.5。\n{quest:3368}：聲望+25。\n{quest:3371}：聲望+25。\n{quest:707}：聲望+6.25。\n{quest:98313}：聲望+2.5。",
 } end)()
 t.guides["darnassus-exalte/quetes-08"] = (function() return {
-["Quests 08/20 - Eastern Kingdoms: {zone:1432}, {zone:1418}"]="任務 08/20 - 東部王國：{zone:1432}, {zone:1418}",
+["{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 rep"]="{faction:69} 08/20 · {zone:1432}, {zone:1418} · 聲望+734",
 ["About 734 base {faction:69} reputation."]="約734點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:97017}: +6.25 reputation.\n{quest:99210}: +6.25 reputation.\n{quest:97018}: +6.25 reputation.\n{quest:99209}: +6.25 reputation."]="交任務並接任務：{faction:69}聲望+12.5。\n{quest:97017}：聲望+6.25。\n{quest:99210}：聲望+6.25。\n{quest:97018}：聲望+6.25。\n{quest:99209}：聲望+6.25。",
 ["{quest:99210} (+6.25 reputation): talk to {npc:276783}.\n{quest:97017} (+6.25 reputation): talk to {npc:267475}.\n{quest:99210} (+6.25 reputation): talk to {npc:276737}.\n{quest:97017} (+6.25 reputation): talk to {npc:267473}."]="{quest:99210} (聲望+6.25)：與{npc:276783}交談。\n{quest:97017} (聲望+6.25)：與{npc:267475}交談。\n{quest:99210} (聲望+6.25)：與{npc:276737}交談。\n{quest:97017} (聲望+6.25)：與{npc:267473}交談。",
@@ -683,7 +683,7 @@ t.guides["darnassus-exalte/quetes-08"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:706}: +25 reputation.\n{quest:733}: +25 reputation."]="交任務：{faction:69}聲望+50。\n{quest:706}：聲望+25。\n{quest:733}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-09"] = (function() return {
-["Quests 09/20 - Eastern Kingdoms: {zone:1432}, {zone:2548}"]="任務 09/20 - 東部王國：{zone:1432}, {zone:2548}",
+["{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 rep"]="{faction:69} 09/20 · {zone:1432}, {zone:2548} · 聲望+790",
 ["About 790 base {faction:69} reputation."]="約790點{faction:69}基礎聲望。",
 ["SINGLE SPAWN: {npc:1206} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1206} [lvl 16].\nSINGLE SPAWN: {npc:1205} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1205} [lvl 17].\nSINGLE SPAWN: {npc:1207} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1207} [lvl 16]."]="唯一重生點：{npc:1206}只有一個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:217} (聲望+37.5)：擊殺1 × {npc:1206} [16級]。\n唯一重生點：{npc:1205}只有一個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:217} (聲望+37.5)：擊殺1 × {npc:1205} [17級]。\n唯一重生點：{npc:1207}只有一個已知重生點。如果不在，可能剛被擊殺：請等待重生，或跳過此步驟稍後再來。\n{quest:217} (聲望+37.5)：擊殺1 × {npc:1207} [16級]。",
 ["Turn in the quests: +37.5 {faction:69} reputation.\n{quest:217}: +37.5 reputation."]="交任務：{faction:69}聲望+37.5。\n{quest:217}：聲望+37.5。",
@@ -767,7 +767,7 @@ t.guides["darnassus-exalte/quetes-09"] = (function() return {
 ["{quest:1618} (+25 reputation): 4 × {item:6214}: crafted with Blacksmithing 40 from 12 {item:2840} + 2 {item:2880} (Classic materials, check your profession window), or at the auction house.\n{quest:1618} (+25 reputation): 4 × {item:2857}: crafted with Blacksmithing 45 from 10 {item:2840} (Classic materials, check your profession window), or at the auction house."]="{quest:1618} (聲望+25)：4 × {item:6214}：可用鍛造 40製作（材料：12 {item:2840} + 2 {item:2880}）（經典版材料，請在專業視窗中確認），或在拍賣場購買。\n{quest:1618} (聲望+25)：4 × {item:2857}：可用鍛造 45製作（材料：10 {item:2840}）（經典版材料，請在專業視窗中確認），或在拍賣場購買。",
 } end)()
 t.guides["darnassus-exalte/quetes-10"] = (function() return {
-["Quests 10/20 - Eastern Kingdoms: {zone:1433}, {zone:1431}"]="任務 10/20 - 東部王國：{zone:1433}, {zone:1431}",
+["{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 rep"]="{faction:69} 10/20 · {zone:1433}, {zone:1431} · 聲望+825",
 ["About 825 base {faction:69} reputation."]="約825點{faction:69}基礎聲望。",
 ["Fly to {zone:1428}"]="飛往{zone:1428}",
 ["Take the flight from {zone:1453} to {zone:1428}: about 3 min faster than the road."]="從{zone:1453}飛往{zone:1428}：比走陸路快約3分鐘。",
@@ -856,7 +856,7 @@ t.guides["darnassus-exalte/quetes-10"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:154} (no reputation, but needed for later quests): Inside\n{quest:157}: no reputation, but needed for later quests.\n{quest:56}: +18.75 reputation.\n{quest:57}: +25 reputation."]="交任務並接任務：{faction:69}聲望+18.75。\n{quest:154} (無聲望，但後續任務需要)：在裡面\n{quest:157}：無聲望，但後續任務需要。\n{quest:56}：聲望+18.75。\n{quest:57}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-11"] = (function() return {
-["Quests 11/20 - Eastern Kingdoms: {zone:1453}, {zone:1429}"]="任務 11/20 - 東部王國：{zone:1453}, {zone:1429}",
+["{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 rep"]="{faction:69} 11/20 · {zone:1453}, {zone:1429} · 聲望+771",
 ["About 771 base {faction:69} reputation."]="約771點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:249}: +37.5 reputation.\n{quest:249}: elite enemies, a group is recommended."]="接任務。\n{quest:249}：聲望+37.5。\n{quest:249}：精英怪物，建議組隊。",
 ["Turn in and accept the quests: +6.25 {faction:69} reputation.\n{quest:69}: +6.25 reputation.\n{quest:70}: +18.75 reputation."]="交任務並接任務：{faction:69}聲望+6.25。\n{quest:69}：聲望+6.25。\n{quest:70}：聲望+18.75。",
@@ -941,7 +941,7 @@ t.guides["darnassus-exalte/quetes-11"] = (function() return {
 ["{quest:555} (+25 reputation): 10 × {item:3712}: dropped by {npc:2505} ({zone:1425}) [lvl 49-50, 40%]; {npc:8213} ({zone:1425}) [RARE, lvl 51, 38%]; {npc:14123} ({zone:1446}) [lvl 42-43, 43%]."]="{quest:555} (聲望+25)：10 × {item:3712}：掉落自{npc:2505} ({zone:1425}) [49-50級, 40%]；{npc:8213} ({zone:1425}) [稀有, 51級, 38%]；{npc:14123} ({zone:1446}) [42-43級, 43%]。",
 } end)()
 t.guides["darnassus-exalte/quetes-12"] = (function() return {
-["Quests 12/20 - Eastern Kingdoms: {zone:1422}, {zone:1417}"]="任務 12/20 - 東部王國：{zone:1422}, {zone:1417}",
+["{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 rep"]="{faction:69} 12/20 · {zone:1422}, {zone:1417} · 聲望+895",
 ["About 895 base {faction:69} reputation."]="約895點{faction:69}基礎聲望。",
 ["{quest:691} (+37.5 reputation): 1 × {item:5040}: dropped by {npc:2557} ({zone:1417}) [lvl 35-36, 24%]. {item:5040}; below ground\n{quest:691} (+37.5 reputation): 4 × {item:4522}: dropped by {npc:2555} ({zone:1417}) [lvl 33-34, 22%]."]="{quest:691} (聲望+37.5)：1 × {item:5040}：掉落自{npc:2557} ({zone:1417}) [35-36級, 24%]。 {item:5040}；地下\n{quest:691} (聲望+37.5)：4 × {item:4522}：掉落自{npc:2555} ({zone:1417}) [33-34級, 22%]。",
 ["{quest:691} (+37.5 reputation): 10 × {item:4503}: dropped by {npc:2552} ({zone:1417}) [lvl 30-31, 46%]; {npc:2553} ({zone:1417}) [lvl 31-32, 46%]; {npc:2554} ({zone:1417}) [lvl 32-33, 24%]."]="{quest:691} (聲望+37.5)：10 × {item:4503}：掉落自{npc:2552} ({zone:1417}) [30-31級, 46%]；{npc:2553} ({zone:1417}) [31-32級, 46%]；{npc:2554} ({zone:1417}) [32-33級, 24%]。",
@@ -1025,7 +1025,7 @@ t.guides["darnassus-exalte/quetes-12"] = (function() return {
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:5223}: +12.5 reputation.\n{quest:5225}: +25 reputation."]="交任務並接任務：{faction:69}聲望+12.5。\n{quest:5223}：聲望+12.5。\n{quest:5225}：聲望+25。",
 } end)()
 t.guides["darnassus-exalte/quetes-13"] = (function() return {
-["Quests 13/20 - Eastern Kingdoms: {zone:1431}, {zone:1453}"]="任務 13/20 - 東部王國：{zone:1431}, {zone:1453}",
+["{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 rep"]="{faction:69} 13/20 · {zone:1431}, {zone:1453} · 聲望+1208",
 ["About 1208 base {faction:69} reputation."]="約1208點{faction:69}基礎聲望。",
 ["Fly to {zone:1425}"]="飛往{zone:1425}",
 ["Take the flight from {zone:1422} to {zone:1425}: about 2 min faster than the road."]="從{zone:1422}飛往{zone:1425}：比走陸路快約2分鐘。",
@@ -1117,7 +1117,7 @@ t.guides["darnassus-exalte/quetes-13"] = (function() return {
 ["{quest:116} (+25 reputation): 1 × {item:1942}: sold by {npc:274} ({zone:1431}) 12s 65c."]="{quest:116} (聲望+25)：1 × {item:1942}：販售者：{npc:274} ({zone:1431}) 12銀 65銅。",
 } end)()
 t.guides["darnassus-exalte/quetes-14"] = (function() return {
-["Quests 14/20 - Eastern Kingdoms: {zone:1431}, {zone:1434}"]="任務 14/20 - 東部王國：{zone:1431}, {zone:1434}",
+["{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 rep"]="{faction:69} 14/20 · {zone:1431}, {zone:1434} · 聲望+938",
 ["About 938 base {faction:69} reputation."]="約938點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:347}: +12.5 reputation.\n{quest:126} (+25 reputation): {npc:415}, by the road at the north end of the bridge"]="接任務。\n{quest:347}：聲望+12.5。\n{quest:126} (聲望+25)：{npc:415}，在橋北端的路邊",
 ["Turn in and accept the quests: +31.25 {faction:69} reputation.\n{quest:146}: +6.25 reputation.\n{quest:4223}: no reputation, but needed for later quests.\n{quest:150}: +25 reputation."]="交任務並接任務：{faction:69}聲望+31.25。\n{quest:146}：聲望+6.25。\n{quest:4223}：無聲望，但後續任務需要。\n{quest:150}：聲望+25。",
@@ -1205,7 +1205,7 @@ t.guides["darnassus-exalte/quetes-14"] = (function() return {
 ["{quest:1244} (no reputation, but needed for later quests): 1 × {item:5947}: gathered from {object:21052}. {item:5947}; inside"]="{quest:1244} (無聲望，但後續任務需要)：1 × {item:5947}：採集自{object:21052}。 {item:5947}；室內",
 } end)()
 t.guides["darnassus-exalte/quetes-15"] = (function() return {
-["Quests 15/20 - Eastern Kingdoms: {zone:1453}, {zone:1434}"]="任務 15/20 - 東部王國：{zone:1453}, {zone:1434}",
+["{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 rep"]="{faction:69} 15/20 · {zone:1453}, {zone:1434} · 聲望+650",
 ["About 650 base {faction:69} reputation."]="約650點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:202}: +25 reputation.\n{quest:205}: +25 reputation.\n{quest:95786} (+25 reputation): {npc:739}: the {area:301} report bundle for {npc:2277} in {area:271}, on the {zone:1418} & {zone:1425} guide: keep it\n{quest:206}: +37.5 reputation.\n{quest:206}: elite enemies, a group is recommended."]="交任務並接任務：{faction:69}聲望+50。\n{quest:202}：聲望+25。\n{quest:205}：聲望+25。\n{quest:95786} (聲望+25)：{npc:739}：要交給{area:271}{npc:2277}的{area:301}報告包，在{zone:1418}與{zone:1425}指南中：先留著\n{quest:206}：聲望+37.5。\n{quest:206}：精英怪物，建議組隊。",
 ["{quest:1043} (+25 reputation): click {object:19030}.\n{quest:222} (+18.75 reputation): kill 8 × {npc:920} [lvl 30-31].\n{quest:222} (+18.75 reputation): kill 8 × {npc:206} [lvl 29-30]."]="{quest:1043} (聲望+25)：點擊{object:19030}。\n{quest:222} (聲望+18.75)：擊殺8 × {npc:920} [30-31級]。\n{quest:222} (聲望+18.75)：擊殺8 × {npc:206} [29-30級]。",
@@ -1262,7 +1262,7 @@ t.guides["darnassus-exalte/quetes-15"] = (function() return {
 ["Turn in and accept the quests.\n{quest:601} (no reputation, but needed for later quests): {npc:2496}, upstairs in the tavern\n{quest:602} (+12.5 reputation): For Archmage Ansirem in {zone:1416}"]="交任務並接任務。\n{quest:601} (無聲望，但後續任務需要)：{npc:2496}，在酒館樓上\n{quest:602} (聲望+12.5)：給{zone:1416}的大法師安斯雷姆·魯因維沃爾",
 } end)()
 t.guides["darnassus-exalte/quetes-16"] = (function() return {
-["Quests 16/20 - Kalimdor: {zone:1443}, {zone:1445}"]="任務 16/20 - 卡林多：{zone:1443}, {zone:1445}",
+["{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 rep"]="{faction:69} 16/20 · {zone:1443}, {zone:1445} · 聲望+1562",
 ["About 1562 base {faction:69} reputation."]="約1562點{faction:69}基礎聲望。",
 ["{quest:93963} (+175 reputation): talk to {npc:7999}."]="{quest:93963} (聲望+175)：與{npc:7999}交談。",
 ["Accept the quests.\n{quest:4510}: +200 reputation."]="接任務。\n{quest:4510}：聲望+200。",
@@ -1327,7 +1327,7 @@ t.guides["darnassus-exalte/quetes-16"] = (function() return {
 ["{quest:1452} (no reputation, but needed for later quests): 3 × {item:6257}: dropped by {npc:5429} ({zone:1446}) [lvl 43-45, 31%]; {npc:5428} ({zone:1446}) [lvl 41-43, 29%]; {npc:5430} ({zone:1446}) [lvl 47-49, 27%]."]="{quest:1452} (無聲望，但後續任務需要)：3 × {item:6257}：掉落自{npc:5429} ({zone:1446}) [43-45級, 31%]；{npc:5428} ({zone:1446}) [41-43級, 29%]；{npc:5430} ({zone:1446}) [47-49級, 27%]。",
 } end)()
 t.guides["darnassus-exalte/quetes-17"] = (function() return {
-["Quests 17/20 - Eastern Kingdoms: {zone:1455}, {zone:1427}"]="任務 17/20 - 東部王國：{zone:1455}, {zone:1427}",
+["{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 rep"]="{faction:69} 17/20 · {zone:1455}, {zone:1427} · 聲望+206",
 ["About 206 base {faction:69} reputation."]="約206點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5246}: +25 reputation.\n{quest:5247}: +25 reputation.\n{quest:5247}: elite enemies, a group is recommended."]="交任務並接任務：{faction:69}聲望+25。\n{quest:5246}：聲望+25。\n{quest:5247}：聲望+25。\n{quest:5247}：精英怪物，建議組隊。",
 ["{quest:5247} (+25 reputation): 5 × {item:11562}: given by the quest {quest:4381}."]="{quest:5247} (聲望+25)：5 × {item:11562}：由任務{quest:4381}給予。",
@@ -1350,7 +1350,7 @@ t.guides["darnassus-exalte/quetes-17"] = (function() return {
 ["{quest:1258} (+25 reputation): 12 × {item:5938}: dropped by {npc:922} ({zone:1435}) [lvl 40-41, 98%]; {npc:1088} ({zone:1415}) [lvl 42-44, 98%]. {item:5938}, from the Silt Crawlers"]="{quest:1258} (聲望+25)：12 × {item:5938}：掉落自{npc:922} ({zone:1435}) [40-41級, 98%]；{npc:1088} ({zone:1415}) [42-44級, 98%]。 {item:5938}，從淤泥蟹身上取得",
 } end)()
 t.guides["darnassus-exalte/quetes-18"] = (function() return {
-["Quests 18/20 - Kalimdor: {zone:1444}, {zone:1445}"]="任務 18/20 - 卡林多：{zone:1444}, {zone:1445}",
+["{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 rep"]="{faction:69} 18/20 · {zone:1444}, {zone:1445} · 聲望+650",
 ["About 650 base {faction:69} reputation."]="約650點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:2943}: +75 reputation.\n{quest:2879}: +100 reputation."]="交任務並接任務：{faction:69}聲望+75。\n{quest:2943}：聲望+75。\n{quest:2879}：聲望+100。",
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:3791}: +100 reputation."]="交任務：{faction:69}聲望+100。\n{quest:3791}：聲望+100。",
@@ -1375,7 +1375,7 @@ t.guides["darnassus-exalte/quetes-18"] = (function() return {
 ["Turn in the quests: +218.75 {faction:69} reputation.\n{quest:1324}: +18.75 reputation.\n{quest:1267}: +200 reputation."]="交任務：{faction:69}聲望+218.75。\n{quest:1324}：聲望+18.75。\n{quest:1267}：聲望+200。",
 } end)()
 t.guides["darnassus-exalte/quetes-19"] = (function() return {
-["Quests 19/20 - Eastern Kingdoms: {zone:1424}, {zone:1453}"]="任務 19/20 - 東部王國：{zone:1424}, {zone:1453}",
+["{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 rep"]="{faction:69} 19/20 · {zone:1424}, {zone:1453} · 聲望+544",
 ["About 544 base {faction:69} reputation."]="約544點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5247}: +25 reputation.\n{quest:5248}: +25 reputation."]="交任務並接任務：{faction:69}聲望+25。\n{quest:5247}：聲望+25。\n{quest:5248}：聲望+25。",
 ["Turn in and accept the quests.\n{quest:1452}: no reputation, but needed for later quests.\n{quest:1469}: +18.75 reputation."]="交任務並接任務。\n{quest:1452}：無聲望，但後續任務需要。\n{quest:1469}：聲望+18.75。",
@@ -1401,7 +1401,7 @@ t.guides["darnassus-exalte/quetes-19"] = (function() return {
 ["Turn in the quests.\n{quest:7641}: no reputation, but needed for later quests."]="交任務。\n{quest:7641}：無聲望，但後續任務需要。",
 } end)()
 t.guides["darnassus-exalte/quetes-20"] = (function() return {
-["Quests 20/20 - Kalimdor: {zone:1452}, {zone:1457}"]="任務 20/20 - 卡林多：{zone:1452}, {zone:1457}",
+["{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 rep"]="{faction:69} 20/20 · {zone:1452}, {zone:1457} · 聲望+1285",
 ["About 1285 base {faction:69} reputation."]="約1285點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +100 {faction:69} reputation.\n{quest:978}: +100 reputation.\n{quest:979}: +50 reputation."]="交任務並接任務：{faction:69}聲望+100。\n{quest:978}：聲望+100。\n{quest:979}：聲望+50。",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:979}: +50 reputation.\n{quest:4901}: +75 reputation."]="交任務並接任務：{faction:69}聲望+50。\n{quest:979}：聲望+50。\n{quest:4901}：聲望+75。",
@@ -1415,7 +1415,7 @@ t.guides["darnassus-exalte/quetes-20"] = (function() return {
 ["Turn in the quests: +350 {faction:69} reputation.\n{quest:3378}: +150 reputation.\n{quest:1081}: +200 reputation."]="交任務：{faction:69}聲望+350。\n{quest:3378}：聲望+150。\n{quest:1081}：聲望+200。",
 } end)()
 t.guides["darnassus-exalte/donjons-01"] = (function() return {
-["Dungeons 01/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="地城 01/6 - 東部王國：{zone:1453}, {zone:1455}",
+["{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 rep"]="{faction:69} 1/6 · {zone:1453}, {zone:1455} · 聲望+12",
 ["About 12 base {faction:69} reputation."]="約12點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:2991}: +37.5 reputation.\n{quest:2991}: dungeon objective, a group is needed."]="接任務。\n{quest:2991}：聲望+37.5。\n{quest:2991}：地城目標，需要組隊。",
 ["Fly to {zone:1431}"]="飛往{zone:1431}",
@@ -1449,7 +1449,7 @@ t.guides["darnassus-exalte/donjons-01"] = (function() return {
 ["{quest:7642} (+25 reputation): 5 × {item:13180}: gathered from {object:176224}, {object:181085}. Stratholme Supply Crates, inside"]="{quest:7642} (聲望+25)：5 × {item:13180}：採集自{object:176224}, {object:181085}。 斯坦索姆補給箱，室內",
 } end)()
 t.guides["darnassus-exalte/donjons-02"] = (function() return {
-["Dungeons 02/6 - Kalimdor: {zone:1413}, {zone:1457}"]="地城 02/6 - 卡林多：{zone:1413}, {zone:1457}",
+["{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 rep"]="{faction:69} 2/6 · {zone:1413}, {zone:1457} · 聲望+1088",
 ["About 1088 base {faction:69} reputation."]="約1088點{faction:69}基礎聲望。",
 ["{quest:2991} (+37.5 reputation): 1 × {item:9471}: dropped by {npc:7796} [lvl 46, elite, 100%]."]="{quest:2991} (聲望+37.5)：1 × {item:9471}：掉落自{npc:7796} [46級, 精英, 100%]。",
 ["Fly to {zone:1449}"]="飛往{zone:1449}",
@@ -1490,7 +1490,7 @@ t.guides["darnassus-exalte/donjons-02"] = (function() return {
 ["Turn in the quests: +150 {faction:69} reputation.\n{quest:92344}: +150 reputation."]="交任務：{faction:69}聲望+150。\n{quest:92344}：聲望+150。",
 } end)()
 t.guides["darnassus-exalte/donjons-03"] = (function() return {
-["Dungeons 03/6 - Eastern Kingdoms: {zone:1453}, {zone:1427}"]="地城 03/6 - 東部王國：{zone:1453}, {zone:1427}",
+["{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 rep"]="{faction:69} 3/6 · {zone:1453}, {zone:1427} · 聲望+1394",
 ["About 1394 base {faction:69} reputation."]="約1394點{faction:69}基礎聲望。",
 ["Turn in and accept the quests: +37.5 {faction:69} reputation.\n{quest:2991}: +37.5 reputation.\n{quest:2992}: +6.25 reputation."]="交任務並接任務：{faction:69}聲望+37.5。\n{quest:2991}：聲望+37.5。\n{quest:2992}：聲望+6.25。",
 ["{quest:2992} (+6.25 reputation): talk to {npc:8022}."]="{quest:2992} (聲望+6.25)：與{npc:8022}交談。",
@@ -1574,7 +1574,7 @@ t.guides["darnassus-exalte/donjons-03"] = (function() return {
 ["{quest:2928} (+25 reputation): 24 × {item:9309}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 48%]; {npc:6207} [lvl 25-27, 63%]; {npc:7603} [lvl 28-29, 62%].\n{quest:2922} (+37.5 reputation): 1 × {item:9277}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 100%]."]="{quest:2928} (聲望+25)：24 × {item:9309}：掉落自{npc:6231} ({zone:1415}) [26級, 精英, 48%]；{npc:6207} [25-27級, 63%]；{npc:7603} [28-29級, 62%]。\n{quest:2922} (聲望+37.5)：1 × {item:9277}：掉落自{npc:6231} ({zone:1415}) [26級, 精英, 100%]。",
 } end)()
 t.guides["darnassus-exalte/donjons-04"] = (function() return {
-["Dungeons 04/6 - Eastern Kingdoms: {zone:1455}, {zone:1418}"]="地城 04/6 - 東部王國：{zone:1455}, {zone:1418}",
+["{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 rep"]="{faction:69} 4/6 · {zone:1455}, {zone:1418} · 聲望+771",
 ["About 771 base {faction:69} reputation."]="約771點{faction:69}基礎聲望。",
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:2199}: +18.75 reputation."]="交任務：{faction:69}聲望+18.75。\n{quest:2199}：聲望+18.75。",
 ["Accept the quests.\n{quest:2200}: +18.75 reputation.\n{quest:2200}: dungeon objective, a group is needed."]="接任務。\n{quest:2200}：聲望+18.75。\n{quest:2200}：地城目標，需要組隊。",
@@ -1615,7 +1615,7 @@ t.guides["darnassus-exalte/donjons-04"] = (function() return {
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:95798}: +18.75 reputation."]="交任務：{faction:69}聲望+18.75。\n{quest:95798}：聲望+18.75。",
 } end)()
 t.guides["darnassus-exalte/donjons-05"] = (function() return {
-["Dungeons 05/6 - Kalimdor: {zone:1444}, {zone:1446}"]="地城 05/6 - 卡林多：{zone:1444}, {zone:1446}",
+["{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 rep"]="{faction:69} 5/6 · {zone:1444}, {zone:1446} · 聲望+281",
 ["About 281 base {faction:69} reputation."]="約281點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:7488}: +150 reputation.\n{quest:7488}: dungeon objective, a group is needed."]="接任務。\n{quest:7488}：聲望+150。\n{quest:7488}：地城目標，需要組隊。",
 ["{quest:7488} (+150 reputation): 1 × {item:18426}: dropped by {npc:14327} [lvl 57, elite, 100%]."]="{quest:7488} (聲望+150)：1 × {item:18426}：掉落自{npc:14327} [57級, 精英, 100%]。",
@@ -1634,7 +1634,7 @@ t.guides["darnassus-exalte/donjons-05"] = (function() return {
 ["Turn in and accept the quests.\n{quest:2954}: no reputation, but needed for later quests.\n{quest:2977}: +2.5 reputation.\n{quest:2977}: elite enemies, a group is recommended."]="交任務並接任務。\n{quest:2954}：無聲望，但後續任務需要。\n{quest:2977}：聲望+2.5。\n{quest:2977}：精英怪物，建議組隊。",
 } end)()
 t.guides["darnassus-exalte/donjons-06"] = (function() return {
-["Dungeons 06/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="地城 06/6 - 東部王國：{zone:1453}, {zone:1455}",
+["{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 rep"]="{faction:69} 6/6 · {zone:1453}, {zone:1455} · 聲望+602",
 ["About 602 base {faction:69} reputation."]="約602點{faction:69}基礎聲望。",
 ["{quest:2501} (+25 reputation): 3 × {item:7867}: dropped by {npc:2726} ({zone:1418}) [lvl 43-45, elite]."]="{quest:2501} (聲望+25)：3 × {item:7867}：掉落自{npc:2726} ({zone:1418}) [43-45級, 精英]。",
 ["{quest:1139} (+50 reputation): 1 × {item:5824}: gathered from {object:142088}.\n{quest:2240} (+37.5 reputation): complete the objective shown in your quest log, at the marked spot."]="{quest:1139} (聲望+50)：1 × {item:5824}：採集自{object:142088}。\n{quest:2240} (聲望+37.5)：在標記地點完成任務日誌中的目標。",
@@ -1665,7 +1665,7 @@ t.guides["darnassus-exalte/donjons-06"] = (function() return {
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:99435}: +50 reputation.\n{quest:396}: +50 reputation."]="交任務：{faction:69}聲望+100。\n{quest:99435}：聲望+50。\n{quest:396}：聲望+50。",
 } end)()
 t.guides["darnassus-exalte/jcj-01"] = (function() return {
-["PvP 01/3 - Eastern Kingdoms: {zone:1416}, {zone:1453}"]="PvP 01/3 - 東部王國：{zone:1416}, {zone:1453}",
+["{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 rep"]="{faction:69} 1/3 · {zone:1416}, {zone:1453} · 聲望+25",
 ["About 25 base {faction:69} reputation."]="約25點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:7646}: +12.5 reputation."]="接任務。\n{quest:7646}：聲望+12.5。",
 ["Fly to {zone:1455}"]="飛往{zone:1455}",
@@ -1677,6 +1677,7 @@ t.guides["darnassus-exalte/jcj-01"] = (function() return {
 ["Accept the quests.\n{quest:7102} (+25 reputation): destroy a tower or bunker banner, 100\n{quest:7081} (+25 reputation): {npc:13777}: assault a graveyard, 100"]="接任務。\n{quest:7102} (聲望+25)：摧毀哨塔或碉堡旗幟，100\n{quest:7081} (聲望+25)：{npc:13777}：突襲墓地，100",
 } end)()
 t.guides["darnassus-exalte/jcj-02"] = (function() return {
+["{faction:69} 2/3 · {zone:1459} · +145 rep"]="{faction:69} 2/3 · {zone:1459} · 聲望+145",
 ["About 145 base {faction:69} reputation."]="約145點{faction:69}基礎聲望。",
 ["Accept the quests.\n{quest:7301}: +25 reputation."]="接任務。\n{quest:7301}：聲望+25。",
 ["Accept the quests.\n{quest:7121}: +2.5 reputation."]="接任務。\n{quest:7121}：聲望+2.5。",
@@ -1708,7 +1709,7 @@ t.guides["darnassus-exalte/jcj-02"] = (function() return {
 ["Turn in the quests: +2.5 {faction:69} reputation.\n{quest:6781}: +2.5 reputation."]="交任務：{faction:69}聲望+2.5。\n{quest:6781}：聲望+2.5。",
 } end)()
 t.guides["darnassus-exalte/jcj-03"] = (function() return {
-["PvP 03/3 - Eastern Kingdoms: {zone:1416}, {zone:1422}"]="PvP 03/3 - 東部王國：{zone:1416}, {zone:1422}",
+["{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 rep"]="{faction:69} 3/3 · {zone:1416}, {zone:1422} · 聲望+402",
 ["About 402 base {faction:69} reputation."]="約402點{faction:69}基礎聲望。",
 ["{quest:7646} (+12.5 reputation): 1 × {item:12800}: dropped by {npc:6146} ({zone:1447}) [lvl 54-55, elite, 0.5%]; {npc:15355} [lvl 62, elite, 0.2%]; gathered from {object:180215}, {object:181068}."]="{quest:7646} (聲望+12.5)：1 × {item:12800}：掉落自{npc:6146} ({zone:1447}) [54-55級, 精英, 0.5%]；{npc:15355} [62級, 精英, 0.2%]；採集自{object:180215}, {object:181068}。",
 ["Fly to {zone:1453}"]="飛往{zone:1453}",
@@ -1737,7 +1738,7 @@ t.guides["darnassus-exalte/jcj-03"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:7647}: +50 reputation."]="交任務：{faction:69}聲望+50。\n{quest:7647}：聲望+50。",
 } end)()
 t.guides["darnassus-exalte/repetables"] = (function() return {
-["Repeatables: runecloth to Exalted"]="可重複任務：符文布直至崇拜",
+["{faction:69} · Runecloth to Exalted"]="{faction:69} · 符文布直至崇拜",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2747}: 1 × {item:8643}: found in {item:8647}."]="可重複，每次上交{faction:69}聲望+10。可選：沒有所需物品時請跳過此步驟。\n{quest:2747}：1 × {item:8643}：可在{item:8647}中找到。",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2748}: 1 × {item:8644}: found in {item:8647}."]="可重複，每次上交{faction:69}聲望+10。可選：沒有所需物品時請跳過此步驟。\n{quest:2748}：1 × {item:8644}：可在{item:8647}中找到。",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2749}: 1 × {item:8645}: found in {item:8647}."]="可重複，每次上交{faction:69}聲望+10。可選：沒有所需物品時請跳過此步驟。\n{quest:2749}：1 × {item:8645}：可在{item:8647}中找到。",

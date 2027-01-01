@@ -9,7 +9,7 @@ t.pack = {
 ["Every Alliance quest that gives Darnassus reputation, on an optimized route."]="Все задания Альянса, дающие репутацию с Дарнасом, по оптимизированному маршруту.",
 }
 t.guides["darnassus-exalte/quetes-01"] = (function() return {
-["Quests 01/20 - Kalimdor: {zone:1438}"]="Задания 01/20 - Калимдор: {zone:1438}",
+["{faction:69} 01/20 · {zone:1438} · +3085 rep"]="{faction:69} 01/20 · {zone:1438} · +3085 реп.",
 ["About 3085 base {faction:69} reputation."]="Около 3085 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:4495} (+75 reputation): {npc:8583}, east of the tree"]="Возьмите задания.\n{quest:4495} (+75 репутации): {npc:8583} – к востоку от древа",
 ["Accept the quests.\n{quest:2159}: +25 reputation."]="Возьмите задания.\n{quest:2159}: +25 репутации.",
@@ -87,7 +87,7 @@ t.guides["darnassus-exalte/quetes-01"] = (function() return {
 ["SINGLE SPAWN: {npc:2039} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:486} (+150 reputation): kill 1 × {npc:2039} [lvl 12]."]="ОДНА ТОЧКА ПОЯВЛЕНИЯ: {npc:2039} — известно только одно место появления. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:486} (+150 репутации): убейте: 1 × {npc:2039} [ур. 12].",
 } end)()
 t.guides["darnassus-exalte/quetes-02"] = (function() return {
-["Quests 02/20 - Kalimdor: {zone:1457}, {zone:1438}"]="Задания 02/20 - Калимдор: {zone:1457}, {zone:1438}",
+["{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 rep"]="{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 реп.",
 ["About 3680 base {faction:69} reputation."]="Около 3680 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:1582}: +100 reputation."]="Возьмите задания.\n{quest:1582}: +100 репутации.",
 ["Accept the quests.\n{quest:3763}: +10 reputation."]="Возьмите задания.\n{quest:3763}: +10 репутации.",
@@ -184,7 +184,7 @@ t.guides["darnassus-exalte/quetes-02"] = (function() return {
 ["{quest:947} (+100 reputation): 1 × {item:5270}: gathered from {object:11713}. {item:5270}; below ground"]="{quest:947} (+100 репутации): 1 × {item:5270}: собирается с {object:11713}. {item:5270}; под землей",
 } end)()
 t.guides["darnassus-exalte/quetes-03"] = (function() return {
-["Quests 03/20 - Kalimdor: {zone:1439}, {zone:1448}"]="Задания 03/20 - Калимдор: {zone:1439}, {zone:1448}",
+["{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 rep"]="{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 реп.",
 ["About 2956 base {faction:69} reputation."]="Около 2956 базовой репутации ({faction:69}).",
 ["{quest:947} (+100 reputation): 5 × {item:5271}: gathered from {object:11714}. Scaber Stalks; below ground"]="{quest:947} (+100 репутации): 5 × {item:5271}: собирается с {object:11714}. Scaber Stalks; below ground",
 ["Accept the quests.\nFEW SPAWNS: {npc:10648} has only 2 known spawn points. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:939} (no reputation, but needed for later quests): starts from the item {item:11668} (dropped by {npc:10648} ({zone:1439}) [lvl 55, 100%]): right-click it."]="Возьмите задания.\nМАЛО ТОЧЕК ПОЯВЛЕНИЯ: {npc:10648} — известно мест появления: 2. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:939} (без репутации, но нужно для следующих заданий): начинается с предмета {item:11668} (добыча с {npc:10648} ({zone:1439}) [ур. 55, 100%]): щёлкните по нему правой кнопкой.",
@@ -261,7 +261,7 @@ t.guides["darnassus-exalte/quetes-03"] = (function() return {
 ["{quest:5713} (+100 reputation): escort: talk to the character and protect them to the end."]="{quest:5713} (+100 репутации): сопровождение: поговорите с персонажем и защищайте его до конца.",
 } end)()
 t.guides["darnassus-exalte/quetes-04"] = (function() return {
-["Quests 04/20 - Kalimdor: {zone:1440}, {zone:2482}"]="Задания 04/20 - Калимдор: {zone:1440}, {zone:2482}",
+["{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 rep"]="{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 реп.",
 ["About 3169 base {faction:69} reputation."]="Около 3169 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:967} (+75 reputation): {npc:3663}: {quest:967}, if you still carry it from {zone:1439}\n{quest:970}: +100 reputation.\n{quest:1010}: +50 reputation."]="Сдайте и возьмите задания: +75 репутации ({faction:69}).\n{quest:967} (+75 репутации): {npc:3663}: {quest:967}, если это задание из зоны {zone:1439} еще у вас\n{quest:970}: +100 репутации.\n{quest:1010}: +50 репутации.",
 ["Turn in the quests: +200 {faction:69} reputation.\n{quest:5321}: +100 reputation.\n{quest:5713}: +100 reputation."]="Сдайте задания: +200 репутации ({faction:69}).\n{quest:5321}: +100 репутации.\n{quest:5713}: +100 репутации.",
@@ -352,7 +352,7 @@ t.guides["darnassus-exalte/quetes-04"] = (function() return {
 ["Turn in and accept the quests: +200 {faction:69} reputation.\n{quest:1022}: +100 reputation.\n{quest:1031} (+100 reputation): {npc:3901}: the {item:5461}\n{quest:1032}: +100 reputation.\n{quest:1037}: +25 reputation."]="Сдайте и возьмите задания: +200 репутации ({faction:69}).\n{quest:1022}: +100 репутации.\n{quest:1031} (+100 репутации): {npc:3901}: {item:5461}\n{quest:1032}: +100 репутации.\n{quest:1037}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-05"] = (function() return {
-["Quests 05/20 - Kalimdor: {zone:1444}, {zone:1440}"]="Задания 05/20 - Калимдор: {zone:1444}, {zone:1440}",
+["{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 rep"]="{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 реп.",
 ["About 2538 base {faction:69} reputation."]="Около 2538 базовой репутации ({faction:69}).",
 ["Fly to {zone:1442}"]="Полёт: {zone:1442}",
 ["Take the flight from {zone:1440} to {zone:1442}: about 5 min faster than the road."]="Летите по маршруту {zone:1440} — {zone:1442}: примерно на 5 мин. быстрее, чем по дороге.",
@@ -440,7 +440,7 @@ t.guides["darnassus-exalte/quetes-05"] = (function() return {
 ["Turn in and accept the quests: +175 {faction:69} reputation.\n{quest:4281} (+75 reputation): {npc:4048} walks around {area:489}: look inside the circle on the map\n{quest:1059}: +100 reputation.\n{quest:98155}: +25 reputation."]="Сдайте и возьмите задания: +175 репутации ({faction:69}).\n{quest:4281} (+75 репутации): {npc:4048} ходит по месту {area:489}: ищите внутри круга на карте\n{quest:1059}: +100 репутации.\n{quest:98155}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-06"] = (function() return {
-["Quests 06/20 - Kalimdor: {zone:1447}, {zone:1439}"]="Задания 06/20 - Калимдор: {zone:1447}, {zone:1439}",
+["{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 rep"]="{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 реп.",
 ["About 3986 base {faction:69} reputation."]="Около 3986 базовой репутации ({faction:69}).",
 ["{quest:98155} (+25 reputation): 5 × {item:279472}: dropped by {npc:4249} ({zone:1441}) [lvl 28-29, 33%]."]="{quest:98155} (+25 репутации): 5 × {item:279472}: добыча с {npc:4249} ({zone:1441}) [ур. 28-29, 33%].",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:98155}: +25 reputation.\n{quest:98156}: +25 reputation."]="Сдайте и возьмите задания: +25 репутации ({faction:69}).\n{quest:98155}: +25 репутации.\n{quest:98156}: +25 репутации.",
@@ -522,7 +522,7 @@ t.guides["darnassus-exalte/quetes-06"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:741}: +18.75 reputation.\n{quest:942}: +25 reputation."]="Сдайте и возьмите задания: +18.75 репутации ({faction:69}).\n{quest:741}: +18.75 репутации.\n{quest:942}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-07"] = (function() return {
-["Quests 07/20 - Eastern Kingdoms: {zone:1437}, {zone:1455}"]="Задания 07/20 - Восточные королевства: {zone:1437}, {zone:1455}",
+["{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 rep"]="{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 реп.",
 ["About 965 base {faction:69} reputation."]="Около 965 базовой репутации ({faction:69}).",
 ["Accept the quests.\nSINGLE SPAWN: {npc:5833} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:3181} (+37.5 reputation): starts from the item {item:10000} (dropped by {npc:5833} ({zone:1427}) [lvl 48, elite, 100%]): right-click it.\n{quest:3181}: elite enemies, a group is recommended."]="Возьмите задания.\nОДНА ТОЧКА ПОЯВЛЕНИЯ: {npc:5833} — известно только одно место появления. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:3181} (+37.5 репутации): начинается с предмета {item:10000} (добыча с {npc:5833} ({zone:1427}) [ур. 48, элита, 100%]): щёлкните по нему правой кнопкой.\n{quest:3181}: элитные противники, рекомендуется группа.",
 ["Accept the quests.\n{quest:3367}: +25 reputation.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road."]="Возьмите задания.\n{quest:3367}: +25 репутации.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road.",
@@ -603,7 +603,7 @@ t.guides["darnassus-exalte/quetes-07"] = (function() return {
 ["Turn in and accept the quests: +27.5 {faction:69} reputation.\n{quest:3368}: +25 reputation.\n{quest:3371}: +25 reputation.\n{quest:707}: +6.25 reputation.\n{quest:98313}: +2.5 reputation."]="Сдайте и возьмите задания: +27.5 репутации ({faction:69}).\n{quest:3368}: +25 репутации.\n{quest:3371}: +25 репутации.\n{quest:707}: +6.25 репутации.\n{quest:98313}: +2.5 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-08"] = (function() return {
-["Quests 08/20 - Eastern Kingdoms: {zone:1432}, {zone:1418}"]="Задания 08/20 - Восточные королевства: {zone:1432}, {zone:1418}",
+["{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 rep"]="{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 реп.",
 ["About 734 base {faction:69} reputation."]="Около 734 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:97017}: +6.25 reputation.\n{quest:99210}: +6.25 reputation.\n{quest:97018}: +6.25 reputation.\n{quest:99209}: +6.25 reputation."]="Сдайте и возьмите задания: +12.5 репутации ({faction:69}).\n{quest:97017}: +6.25 репутации.\n{quest:99210}: +6.25 репутации.\n{quest:97018}: +6.25 репутации.\n{quest:99209}: +6.25 репутации.",
 ["{quest:99210} (+6.25 reputation): talk to {npc:276783}.\n{quest:97017} (+6.25 reputation): talk to {npc:267475}.\n{quest:99210} (+6.25 reputation): talk to {npc:276737}.\n{quest:97017} (+6.25 reputation): talk to {npc:267473}."]="{quest:99210} (+6.25 репутации): поговорите: {npc:276783}.\n{quest:97017} (+6.25 репутации): поговорите: {npc:267475}.\n{quest:99210} (+6.25 репутации): поговорите: {npc:276737}.\n{quest:97017} (+6.25 репутации): поговорите: {npc:267473}.",
@@ -683,7 +683,7 @@ t.guides["darnassus-exalte/quetes-08"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:706}: +25 reputation.\n{quest:733}: +25 reputation."]="Сдайте задания: +50 репутации ({faction:69}).\n{quest:706}: +25 репутации.\n{quest:733}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-09"] = (function() return {
-["Quests 09/20 - Eastern Kingdoms: {zone:1432}, {zone:2548}"]="Задания 09/20 - Восточные королевства: {zone:1432}, {zone:2548}",
+["{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 rep"]="{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 реп.",
 ["About 790 base {faction:69} reputation."]="Около 790 базовой репутации ({faction:69}).",
 ["SINGLE SPAWN: {npc:1206} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1206} [lvl 16].\nSINGLE SPAWN: {npc:1205} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1205} [lvl 17].\nSINGLE SPAWN: {npc:1207} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1207} [lvl 16]."]="ОДНА ТОЧКА ПОЯВЛЕНИЯ: {npc:1206} — известно только одно место появления. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:217} (+37.5 репутации): убейте: 1 × {npc:1206} [ур. 16].\nОДНА ТОЧКА ПОЯВЛЕНИЯ: {npc:1205} — известно только одно место появления. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:217} (+37.5 репутации): убейте: 1 × {npc:1205} [ур. 17].\nОДНА ТОЧКА ПОЯВЛЕНИЯ: {npc:1207} — известно только одно место появления. Если цели нет, её, вероятно, только что убили: подождите или пропустите шаг и вернитесь позже.\n{quest:217} (+37.5 репутации): убейте: 1 × {npc:1207} [ур. 16].",
 ["Turn in the quests: +37.5 {faction:69} reputation.\n{quest:217}: +37.5 reputation."]="Сдайте задания: +37.5 репутации ({faction:69}).\n{quest:217}: +37.5 репутации.",
@@ -767,7 +767,7 @@ t.guides["darnassus-exalte/quetes-09"] = (function() return {
 ["{quest:1618} (+25 reputation): 4 × {item:6214}: crafted with Blacksmithing 40 from 12 {item:2840} + 2 {item:2880} (Classic materials, check your profession window), or at the auction house.\n{quest:1618} (+25 reputation): 4 × {item:2857}: crafted with Blacksmithing 45 from 10 {item:2840} (Classic materials, check your profession window), or at the auction house."]="{quest:1618} (+25 репутации): 4 × {item:6214}: создаётся профессией «Кузнечное дело 40» из: 12 {item:2840} + 2 {item:2880} (материалы из Classic, проверьте в окне профессии), или на аукционе.\n{quest:1618} (+25 репутации): 4 × {item:2857}: создаётся профессией «Кузнечное дело 45» из: 10 {item:2840} (материалы из Classic, проверьте в окне профессии), или на аукционе.",
 } end)()
 t.guides["darnassus-exalte/quetes-10"] = (function() return {
-["Quests 10/20 - Eastern Kingdoms: {zone:1433}, {zone:1431}"]="Задания 10/20 - Восточные королевства: {zone:1433}, {zone:1431}",
+["{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 rep"]="{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 реп.",
 ["About 825 base {faction:69} reputation."]="Около 825 базовой репутации ({faction:69}).",
 ["Fly to {zone:1428}"]="Полёт: {zone:1428}",
 ["Take the flight from {zone:1453} to {zone:1428}: about 3 min faster than the road."]="Летите по маршруту {zone:1453} — {zone:1428}: примерно на 3 мин. быстрее, чем по дороге.",
@@ -856,7 +856,7 @@ t.guides["darnassus-exalte/quetes-10"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:154} (no reputation, but needed for later quests): Inside\n{quest:157}: no reputation, but needed for later quests.\n{quest:56}: +18.75 reputation.\n{quest:57}: +25 reputation."]="Сдайте и возьмите задания: +18.75 репутации ({faction:69}).\n{quest:154} (без репутации, но нужно для следующих заданий): Внутри\n{quest:157}: без репутации, но нужно для следующих заданий.\n{quest:56}: +18.75 репутации.\n{quest:57}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-11"] = (function() return {
-["Quests 11/20 - Eastern Kingdoms: {zone:1453}, {zone:1429}"]="Задания 11/20 - Восточные королевства: {zone:1453}, {zone:1429}",
+["{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 rep"]="{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 реп.",
 ["About 771 base {faction:69} reputation."]="Около 771 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:249}: +37.5 reputation.\n{quest:249}: elite enemies, a group is recommended."]="Возьмите задания.\n{quest:249}: +37.5 репутации.\n{quest:249}: элитные противники, рекомендуется группа.",
 ["Turn in and accept the quests: +6.25 {faction:69} reputation.\n{quest:69}: +6.25 reputation.\n{quest:70}: +18.75 reputation."]="Сдайте и возьмите задания: +6.25 репутации ({faction:69}).\n{quest:69}: +6.25 репутации.\n{quest:70}: +18.75 репутации.",
@@ -941,7 +941,7 @@ t.guides["darnassus-exalte/quetes-11"] = (function() return {
 ["{quest:555} (+25 reputation): 10 × {item:3712}: dropped by {npc:2505} ({zone:1425}) [lvl 49-50, 40%]; {npc:8213} ({zone:1425}) [RARE, lvl 51, 38%]; {npc:14123} ({zone:1446}) [lvl 42-43, 43%]."]="{quest:555} (+25 репутации): 10 × {item:3712}: добыча с {npc:2505} ({zone:1425}) [ур. 49-50, 40%]; {npc:8213} ({zone:1425}) [РЕДКИЙ, ур. 51, 38%]; {npc:14123} ({zone:1446}) [ур. 42-43, 43%].",
 } end)()
 t.guides["darnassus-exalte/quetes-12"] = (function() return {
-["Quests 12/20 - Eastern Kingdoms: {zone:1422}, {zone:1417}"]="Задания 12/20 - Восточные королевства: {zone:1422}, {zone:1417}",
+["{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 rep"]="{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 реп.",
 ["About 895 base {faction:69} reputation."]="Около 895 базовой репутации ({faction:69}).",
 ["{quest:691} (+37.5 reputation): 1 × {item:5040}: dropped by {npc:2557} ({zone:1417}) [lvl 35-36, 24%]. {item:5040}; below ground\n{quest:691} (+37.5 reputation): 4 × {item:4522}: dropped by {npc:2555} ({zone:1417}) [lvl 33-34, 22%]."]="{quest:691} (+37.5 репутации): 1 × {item:5040}: добыча с {npc:2557} ({zone:1417}) [ур. 35-36, 24%]. {item:5040}; под землей\n{quest:691} (+37.5 репутации): 4 × {item:4522}: добыча с {npc:2555} ({zone:1417}) [ур. 33-34, 22%].",
 ["{quest:691} (+37.5 reputation): 10 × {item:4503}: dropped by {npc:2552} ({zone:1417}) [lvl 30-31, 46%]; {npc:2553} ({zone:1417}) [lvl 31-32, 46%]; {npc:2554} ({zone:1417}) [lvl 32-33, 24%]."]="{quest:691} (+37.5 репутации): 10 × {item:4503}: добыча с {npc:2552} ({zone:1417}) [ур. 30-31, 46%]; {npc:2553} ({zone:1417}) [ур. 31-32, 46%]; {npc:2554} ({zone:1417}) [ур. 32-33, 24%].",
@@ -1025,7 +1025,7 @@ t.guides["darnassus-exalte/quetes-12"] = (function() return {
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:5223}: +12.5 reputation.\n{quest:5225}: +25 reputation."]="Сдайте и возьмите задания: +12.5 репутации ({faction:69}).\n{quest:5223}: +12.5 репутации.\n{quest:5225}: +25 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-13"] = (function() return {
-["Quests 13/20 - Eastern Kingdoms: {zone:1431}, {zone:1453}"]="Задания 13/20 - Восточные королевства: {zone:1431}, {zone:1453}",
+["{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 rep"]="{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 реп.",
 ["About 1208 base {faction:69} reputation."]="Около 1208 базовой репутации ({faction:69}).",
 ["Fly to {zone:1425}"]="Полёт: {zone:1425}",
 ["Take the flight from {zone:1422} to {zone:1425}: about 2 min faster than the road."]="Летите по маршруту {zone:1422} — {zone:1425}: примерно на 2 мин. быстрее, чем по дороге.",
@@ -1117,7 +1117,7 @@ t.guides["darnassus-exalte/quetes-13"] = (function() return {
 ["{quest:116} (+25 reputation): 1 × {item:1942}: sold by {npc:274} ({zone:1431}) 12s 65c."]="{quest:116} (+25 репутации): 1 × {item:1942}: продаёт {npc:274} ({zone:1431}) 12 с. 65 м..",
 } end)()
 t.guides["darnassus-exalte/quetes-14"] = (function() return {
-["Quests 14/20 - Eastern Kingdoms: {zone:1431}, {zone:1434}"]="Задания 14/20 - Восточные королевства: {zone:1431}, {zone:1434}",
+["{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 rep"]="{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 реп.",
 ["About 938 base {faction:69} reputation."]="Около 938 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:347}: +12.5 reputation.\n{quest:126} (+25 reputation): {npc:415}, by the road at the north end of the bridge"]="Возьмите задания.\n{quest:347}: +12.5 репутации.\n{quest:126} (+25 репутации): {npc:415}, by the road at the north end of the bridge",
 ["Turn in and accept the quests: +31.25 {faction:69} reputation.\n{quest:146}: +6.25 reputation.\n{quest:4223}: no reputation, but needed for later quests.\n{quest:150}: +25 reputation."]="Сдайте и возьмите задания: +31.25 репутации ({faction:69}).\n{quest:146}: +6.25 репутации.\n{quest:4223}: без репутации, но нужно для следующих заданий.\n{quest:150}: +25 репутации.",
@@ -1205,7 +1205,7 @@ t.guides["darnassus-exalte/quetes-14"] = (function() return {
 ["{quest:1244} (no reputation, but needed for later quests): 1 × {item:5947}: gathered from {object:21052}. {item:5947}; inside"]="{quest:1244} (без репутации, но нужно для следующих заданий): 1 × {item:5947}: собирается с {object:21052}. {item:5947}; inside",
 } end)()
 t.guides["darnassus-exalte/quetes-15"] = (function() return {
-["Quests 15/20 - Eastern Kingdoms: {zone:1453}, {zone:1434}"]="Задания 15/20 - Восточные королевства: {zone:1453}, {zone:1434}",
+["{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 rep"]="{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 реп.",
 ["About 650 base {faction:69} reputation."]="Около 650 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:202}: +25 reputation.\n{quest:205}: +25 reputation.\n{quest:95786} (+25 reputation): {npc:739}: the {area:301} report bundle for {npc:2277} in {area:271}, on the {zone:1418} & {zone:1425} guide: keep it\n{quest:206}: +37.5 reputation.\n{quest:206}: elite enemies, a group is recommended."]="Сдайте и возьмите задания: +50 репутации ({faction:69}).\n{quest:202}: +25 репутации.\n{quest:205}: +25 репутации.\n{quest:95786} (+25 репутации): {npc:739}: пакет донесений ({area:301}) для NPC {npc:2277} ({area:271}) из гайда «{zone:1418} и {zone:1425}»: оставьте его\n{quest:206}: +37.5 репутации.\n{quest:206}: элитные противники, рекомендуется группа.",
 ["{quest:1043} (+25 reputation): click {object:19030}.\n{quest:222} (+18.75 reputation): kill 8 × {npc:920} [lvl 30-31].\n{quest:222} (+18.75 reputation): kill 8 × {npc:206} [lvl 29-30]."]="{quest:1043} (+25 репутации): нажмите на {object:19030}.\n{quest:222} (+18.75 репутации): убейте: 8 × {npc:920} [ур. 30-31].\n{quest:222} (+18.75 репутации): убейте: 8 × {npc:206} [ур. 29-30].",
@@ -1262,7 +1262,7 @@ t.guides["darnassus-exalte/quetes-15"] = (function() return {
 ["Turn in and accept the quests.\n{quest:601} (no reputation, but needed for later quests): {npc:2496}, upstairs in the tavern\n{quest:602} (+12.5 reputation): For Archmage Ansirem in {zone:1416}"]="Сдайте и возьмите задания.\n{quest:601} (без репутации, но нужно для следующих заданий): {npc:2496} – наверху в таверне\n{quest:602} (+12.5 репутации): Для верховного мага Ансарема (зона {zone:1416})",
 } end)()
 t.guides["darnassus-exalte/quetes-16"] = (function() return {
-["Quests 16/20 - Kalimdor: {zone:1443}, {zone:1445}"]="Задания 16/20 - Калимдор: {zone:1443}, {zone:1445}",
+["{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 rep"]="{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 реп.",
 ["About 1562 base {faction:69} reputation."]="Около 1562 базовой репутации ({faction:69}).",
 ["{quest:93963} (+175 reputation): talk to {npc:7999}."]="{quest:93963} (+175 репутации): поговорите: {npc:7999}.",
 ["Accept the quests.\n{quest:4510}: +200 reputation."]="Возьмите задания.\n{quest:4510}: +200 репутации.",
@@ -1327,7 +1327,7 @@ t.guides["darnassus-exalte/quetes-16"] = (function() return {
 ["{quest:1452} (no reputation, but needed for later quests): 3 × {item:6257}: dropped by {npc:5429} ({zone:1446}) [lvl 43-45, 31%]; {npc:5428} ({zone:1446}) [lvl 41-43, 29%]; {npc:5430} ({zone:1446}) [lvl 47-49, 27%]."]="{quest:1452} (без репутации, но нужно для следующих заданий): 3 × {item:6257}: добыча с {npc:5429} ({zone:1446}) [ур. 43-45, 31%]; {npc:5428} ({zone:1446}) [ур. 41-43, 29%]; {npc:5430} ({zone:1446}) [ур. 47-49, 27%].",
 } end)()
 t.guides["darnassus-exalte/quetes-17"] = (function() return {
-["Quests 17/20 - Eastern Kingdoms: {zone:1455}, {zone:1427}"]="Задания 17/20 - Восточные королевства: {zone:1455}, {zone:1427}",
+["{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 rep"]="{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 реп.",
 ["About 206 base {faction:69} reputation."]="Около 206 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5246}: +25 reputation.\n{quest:5247}: +25 reputation.\n{quest:5247}: elite enemies, a group is recommended."]="Сдайте и возьмите задания: +25 репутации ({faction:69}).\n{quest:5246}: +25 репутации.\n{quest:5247}: +25 репутации.\n{quest:5247}: элитные противники, рекомендуется группа.",
 ["{quest:5247} (+25 reputation): 5 × {item:11562}: given by the quest {quest:4381}."]="{quest:5247} (+25 репутации): 5 × {item:11562}: даётся за задание {quest:4381}.",
@@ -1350,7 +1350,7 @@ t.guides["darnassus-exalte/quetes-17"] = (function() return {
 ["{quest:1258} (+25 reputation): 12 × {item:5938}: dropped by {npc:922} ({zone:1435}) [lvl 40-41, 98%]; {npc:1088} ({zone:1415}) [lvl 42-44, 98%]. {item:5938}, from the Silt Crawlers"]="{quest:1258} (+25 репутации): 12 × {item:5938}: добыча с {npc:922} ({zone:1435}) [ур. 40-41, 98%]; {npc:1088} ({zone:1415}) [ур. 42-44, 98%]. {item:5938} – с иловых крабов",
 } end)()
 t.guides["darnassus-exalte/quetes-18"] = (function() return {
-["Quests 18/20 - Kalimdor: {zone:1444}, {zone:1445}"]="Задания 18/20 - Калимдор: {zone:1444}, {zone:1445}",
+["{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 rep"]="{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 реп.",
 ["About 650 base {faction:69} reputation."]="Около 650 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:2943}: +75 reputation.\n{quest:2879}: +100 reputation."]="Сдайте и возьмите задания: +75 репутации ({faction:69}).\n{quest:2943}: +75 репутации.\n{quest:2879}: +100 репутации.",
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:3791}: +100 reputation."]="Сдайте задания: +100 репутации ({faction:69}).\n{quest:3791}: +100 репутации.",
@@ -1375,7 +1375,7 @@ t.guides["darnassus-exalte/quetes-18"] = (function() return {
 ["Turn in the quests: +218.75 {faction:69} reputation.\n{quest:1324}: +18.75 reputation.\n{quest:1267}: +200 reputation."]="Сдайте задания: +218.75 репутации ({faction:69}).\n{quest:1324}: +18.75 репутации.\n{quest:1267}: +200 репутации.",
 } end)()
 t.guides["darnassus-exalte/quetes-19"] = (function() return {
-["Quests 19/20 - Eastern Kingdoms: {zone:1424}, {zone:1453}"]="Задания 19/20 - Восточные королевства: {zone:1424}, {zone:1453}",
+["{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 rep"]="{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 реп.",
 ["About 544 base {faction:69} reputation."]="Около 544 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5247}: +25 reputation.\n{quest:5248}: +25 reputation."]="Сдайте и возьмите задания: +25 репутации ({faction:69}).\n{quest:5247}: +25 репутации.\n{quest:5248}: +25 репутации.",
 ["Turn in and accept the quests.\n{quest:1452}: no reputation, but needed for later quests.\n{quest:1469}: +18.75 reputation."]="Сдайте и возьмите задания.\n{quest:1452}: без репутации, но нужно для следующих заданий.\n{quest:1469}: +18.75 репутации.",
@@ -1401,7 +1401,7 @@ t.guides["darnassus-exalte/quetes-19"] = (function() return {
 ["Turn in the quests.\n{quest:7641}: no reputation, but needed for later quests."]="Сдайте задания.\n{quest:7641}: без репутации, но нужно для следующих заданий.",
 } end)()
 t.guides["darnassus-exalte/quetes-20"] = (function() return {
-["Quests 20/20 - Kalimdor: {zone:1452}, {zone:1457}"]="Задания 20/20 - Калимдор: {zone:1452}, {zone:1457}",
+["{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 rep"]="{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 реп.",
 ["About 1285 base {faction:69} reputation."]="Около 1285 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +100 {faction:69} reputation.\n{quest:978}: +100 reputation.\n{quest:979}: +50 reputation."]="Сдайте и возьмите задания: +100 репутации ({faction:69}).\n{quest:978}: +100 репутации.\n{quest:979}: +50 репутации.",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:979}: +50 reputation.\n{quest:4901}: +75 reputation."]="Сдайте и возьмите задания: +50 репутации ({faction:69}).\n{quest:979}: +50 репутации.\n{quest:4901}: +75 репутации.",
@@ -1415,7 +1415,7 @@ t.guides["darnassus-exalte/quetes-20"] = (function() return {
 ["Turn in the quests: +350 {faction:69} reputation.\n{quest:3378}: +150 reputation.\n{quest:1081}: +200 reputation."]="Сдайте задания: +350 репутации ({faction:69}).\n{quest:3378}: +150 репутации.\n{quest:1081}: +200 репутации.",
 } end)()
 t.guides["darnassus-exalte/donjons-01"] = (function() return {
-["Dungeons 01/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Подземелья 01/6 - Восточные королевства: {zone:1453}, {zone:1455}",
+["{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 rep"]="{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 реп.",
 ["About 12 base {faction:69} reputation."]="Около 12 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:2991}: +37.5 reputation.\n{quest:2991}: dungeon objective, a group is needed."]="Возьмите задания.\n{quest:2991}: +37.5 репутации.\n{quest:2991}: цель в подземелье, нужна группа.",
 ["Fly to {zone:1431}"]="Полёт: {zone:1431}",
@@ -1449,7 +1449,7 @@ t.guides["darnassus-exalte/donjons-01"] = (function() return {
 ["{quest:7642} (+25 reputation): 5 × {item:13180}: gathered from {object:176224}, {object:181085}. Stratholme Supply Crates, inside"]="{quest:7642} (+25 репутации): 5 × {item:13180}: собирается с {object:176224}, {object:181085}. Stratholme Supply Crates, inside",
 } end)()
 t.guides["darnassus-exalte/donjons-02"] = (function() return {
-["Dungeons 02/6 - Kalimdor: {zone:1413}, {zone:1457}"]="Подземелья 02/6 - Калимдор: {zone:1413}, {zone:1457}",
+["{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 rep"]="{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 реп.",
 ["About 1088 base {faction:69} reputation."]="Около 1088 базовой репутации ({faction:69}).",
 ["{quest:2991} (+37.5 reputation): 1 × {item:9471}: dropped by {npc:7796} [lvl 46, elite, 100%]."]="{quest:2991} (+37.5 репутации): 1 × {item:9471}: добыча с {npc:7796} [ур. 46, элита, 100%].",
 ["Fly to {zone:1449}"]="Полёт: {zone:1449}",
@@ -1490,7 +1490,7 @@ t.guides["darnassus-exalte/donjons-02"] = (function() return {
 ["Turn in the quests: +150 {faction:69} reputation.\n{quest:92344}: +150 reputation."]="Сдайте задания: +150 репутации ({faction:69}).\n{quest:92344}: +150 репутации.",
 } end)()
 t.guides["darnassus-exalte/donjons-03"] = (function() return {
-["Dungeons 03/6 - Eastern Kingdoms: {zone:1453}, {zone:1427}"]="Подземелья 03/6 - Восточные королевства: {zone:1453}, {zone:1427}",
+["{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 rep"]="{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 реп.",
 ["About 1394 base {faction:69} reputation."]="Около 1394 базовой репутации ({faction:69}).",
 ["Turn in and accept the quests: +37.5 {faction:69} reputation.\n{quest:2991}: +37.5 reputation.\n{quest:2992}: +6.25 reputation."]="Сдайте и возьмите задания: +37.5 репутации ({faction:69}).\n{quest:2991}: +37.5 репутации.\n{quest:2992}: +6.25 репутации.",
 ["{quest:2992} (+6.25 reputation): talk to {npc:8022}."]="{quest:2992} (+6.25 репутации): поговорите: {npc:8022}.",
@@ -1574,7 +1574,7 @@ t.guides["darnassus-exalte/donjons-03"] = (function() return {
 ["{quest:2928} (+25 reputation): 24 × {item:9309}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 48%]; {npc:6207} [lvl 25-27, 63%]; {npc:7603} [lvl 28-29, 62%].\n{quest:2922} (+37.5 reputation): 1 × {item:9277}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 100%]."]="{quest:2928} (+25 репутации): 24 × {item:9309}: добыча с {npc:6231} ({zone:1415}) [ур. 26, элита, 48%]; {npc:6207} [ур. 25-27, 63%]; {npc:7603} [ур. 28-29, 62%].\n{quest:2922} (+37.5 репутации): 1 × {item:9277}: добыча с {npc:6231} ({zone:1415}) [ур. 26, элита, 100%].",
 } end)()
 t.guides["darnassus-exalte/donjons-04"] = (function() return {
-["Dungeons 04/6 - Eastern Kingdoms: {zone:1455}, {zone:1418}"]="Подземелья 04/6 - Восточные королевства: {zone:1455}, {zone:1418}",
+["{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 rep"]="{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 реп.",
 ["About 771 base {faction:69} reputation."]="Около 771 базовой репутации ({faction:69}).",
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:2199}: +18.75 reputation."]="Сдайте задания: +18.75 репутации ({faction:69}).\n{quest:2199}: +18.75 репутации.",
 ["Accept the quests.\n{quest:2200}: +18.75 reputation.\n{quest:2200}: dungeon objective, a group is needed."]="Возьмите задания.\n{quest:2200}: +18.75 репутации.\n{quest:2200}: цель в подземелье, нужна группа.",
@@ -1615,7 +1615,7 @@ t.guides["darnassus-exalte/donjons-04"] = (function() return {
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:95798}: +18.75 reputation."]="Сдайте задания: +18.75 репутации ({faction:69}).\n{quest:95798}: +18.75 репутации.",
 } end)()
 t.guides["darnassus-exalte/donjons-05"] = (function() return {
-["Dungeons 05/6 - Kalimdor: {zone:1444}, {zone:1446}"]="Подземелья 05/6 - Калимдор: {zone:1444}, {zone:1446}",
+["{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 rep"]="{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 реп.",
 ["About 281 base {faction:69} reputation."]="Около 281 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:7488}: +150 reputation.\n{quest:7488}: dungeon objective, a group is needed."]="Возьмите задания.\n{quest:7488}: +150 репутации.\n{quest:7488}: цель в подземелье, нужна группа.",
 ["{quest:7488} (+150 reputation): 1 × {item:18426}: dropped by {npc:14327} [lvl 57, elite, 100%]."]="{quest:7488} (+150 репутации): 1 × {item:18426}: добыча с {npc:14327} [ур. 57, элита, 100%].",
@@ -1634,7 +1634,7 @@ t.guides["darnassus-exalte/donjons-05"] = (function() return {
 ["Turn in and accept the quests.\n{quest:2954}: no reputation, but needed for later quests.\n{quest:2977}: +2.5 reputation.\n{quest:2977}: elite enemies, a group is recommended."]="Сдайте и возьмите задания.\n{quest:2954}: без репутации, но нужно для следующих заданий.\n{quest:2977}: +2.5 репутации.\n{quest:2977}: элитные противники, рекомендуется группа.",
 } end)()
 t.guides["darnassus-exalte/donjons-06"] = (function() return {
-["Dungeons 06/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Подземелья 06/6 - Восточные королевства: {zone:1453}, {zone:1455}",
+["{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 rep"]="{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 реп.",
 ["About 602 base {faction:69} reputation."]="Около 602 базовой репутации ({faction:69}).",
 ["{quest:2501} (+25 reputation): 3 × {item:7867}: dropped by {npc:2726} ({zone:1418}) [lvl 43-45, elite]."]="{quest:2501} (+25 репутации): 3 × {item:7867}: добыча с {npc:2726} ({zone:1418}) [ур. 43-45, элита].",
 ["{quest:1139} (+50 reputation): 1 × {item:5824}: gathered from {object:142088}.\n{quest:2240} (+37.5 reputation): complete the objective shown in your quest log, at the marked spot."]="{quest:1139} (+50 репутации): 1 × {item:5824}: собирается с {object:142088}.\n{quest:2240} (+37.5 репутации): выполните цель из журнала заданий в отмеченном месте.",
@@ -1665,7 +1665,7 @@ t.guides["darnassus-exalte/donjons-06"] = (function() return {
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:99435}: +50 reputation.\n{quest:396}: +50 reputation."]="Сдайте задания: +100 репутации ({faction:69}).\n{quest:99435}: +50 репутации.\n{quest:396}: +50 репутации.",
 } end)()
 t.guides["darnassus-exalte/jcj-01"] = (function() return {
-["PvP 01/3 - Eastern Kingdoms: {zone:1416}, {zone:1453}"]="PvP 01/3 - Восточные королевства: {zone:1416}, {zone:1453}",
+["{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 rep"]="{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 реп.",
 ["About 25 base {faction:69} reputation."]="Около 25 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:7646}: +12.5 reputation."]="Возьмите задания.\n{quest:7646}: +12.5 репутации.",
 ["Fly to {zone:1455}"]="Полёт: {zone:1455}",
@@ -1677,6 +1677,7 @@ t.guides["darnassus-exalte/jcj-01"] = (function() return {
 ["Accept the quests.\n{quest:7102} (+25 reputation): destroy a tower or bunker banner, 100\n{quest:7081} (+25 reputation): {npc:13777}: assault a graveyard, 100"]="Возьмите задания.\n{quest:7102} (+25 репутации): уничтожьте знамя башни или бункера, 100\n{quest:7081} (+25 репутации): {npc:13777}: захватите кладбище, 100",
 } end)()
 t.guides["darnassus-exalte/jcj-02"] = (function() return {
+["{faction:69} 2/3 · {zone:1459} · +145 rep"]="{faction:69} 2/3 · {zone:1459} · +145 реп.",
 ["About 145 base {faction:69} reputation."]="Около 145 базовой репутации ({faction:69}).",
 ["Accept the quests.\n{quest:7301}: +25 reputation."]="Возьмите задания.\n{quest:7301}: +25 репутации.",
 ["Accept the quests.\n{quest:7121}: +2.5 reputation."]="Возьмите задания.\n{quest:7121}: +2.5 репутации.",
@@ -1708,7 +1709,7 @@ t.guides["darnassus-exalte/jcj-02"] = (function() return {
 ["Turn in the quests: +2.5 {faction:69} reputation.\n{quest:6781}: +2.5 reputation."]="Сдайте задания: +2.5 репутации ({faction:69}).\n{quest:6781}: +2.5 репутации.",
 } end)()
 t.guides["darnassus-exalte/jcj-03"] = (function() return {
-["PvP 03/3 - Eastern Kingdoms: {zone:1416}, {zone:1422}"]="PvP 03/3 - Восточные королевства: {zone:1416}, {zone:1422}",
+["{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 rep"]="{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 реп.",
 ["About 402 base {faction:69} reputation."]="Около 402 базовой репутации ({faction:69}).",
 ["{quest:7646} (+12.5 reputation): 1 × {item:12800}: dropped by {npc:6146} ({zone:1447}) [lvl 54-55, elite, 0.5%]; {npc:15355} [lvl 62, elite, 0.2%]; gathered from {object:180215}, {object:181068}."]="{quest:7646} (+12.5 репутации): 1 × {item:12800}: добыча с {npc:6146} ({zone:1447}) [ур. 54-55, элита, 0.5%]; {npc:15355} [ур. 62, элита, 0.2%]; собирается с {object:180215}, {object:181068}.",
 ["Fly to {zone:1453}"]="Полёт: {zone:1453}",
@@ -1737,7 +1738,7 @@ t.guides["darnassus-exalte/jcj-03"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:7647}: +50 reputation."]="Сдайте задания: +50 репутации ({faction:69}).\n{quest:7647}: +50 репутации.",
 } end)()
 t.guides["darnassus-exalte/repetables"] = (function() return {
-["Repeatables: runecloth to Exalted"]="Повторяемые: руническая ткань до Превознесения",
+["{faction:69} · Runecloth to Exalted"]="{faction:69} · Руническая ткань до Превознесения",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2747}: 1 × {item:8643}: found in {item:8647}."]="Повторяемое, +10 репутации ({faction:69}) за сдачу. Необязательно: пропустите шаг, если у вас нет предметов.\n{quest:2747}: 1 × {item:8643}: находится в {item:8647}.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2748}: 1 × {item:8644}: found in {item:8647}."]="Повторяемое, +10 репутации ({faction:69}) за сдачу. Необязательно: пропустите шаг, если у вас нет предметов.\n{quest:2748}: 1 × {item:8644}: находится в {item:8647}.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2749}: 1 × {item:8645}: found in {item:8647}."]="Повторяемое, +10 репутации ({faction:69}) за сдачу. Необязательно: пропустите шаг, если у вас нет предметов.\n{quest:2749}: 1 × {item:8645}: находится в {item:8647}.",

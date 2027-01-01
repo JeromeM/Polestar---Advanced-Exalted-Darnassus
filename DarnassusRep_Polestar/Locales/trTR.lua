@@ -9,7 +9,7 @@ t.pack = {
 ["Every Alliance quest that gives Darnassus reputation, on an optimized route."]="Darnassus itibarı veren tüm İttifak görevleri, optimize edilmiş bir rotada.",
 }
 t.guides["darnassus-exalte/quetes-01"] = (function() return {
-["Quests 01/20 - Kalimdor: {zone:1438}"]="Görevler 01/20 - Kalimdor: {zone:1438}",
+["{faction:69} 01/20 · {zone:1438} · +3085 rep"]="{faction:69} 01/20 · {zone:1438} · +3085 itibar",
 ["About 3085 base {faction:69} reputation."]="Yaklaşık 3085 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:4495} (+75 reputation): {npc:8583}, east of the tree"]="Görevleri al.\n{quest:4495} (+75 itibar): {npc:8583}, ağacın doğusunda",
 ["Accept the quests.\n{quest:2159}: +25 reputation."]="Görevleri al.\n{quest:2159}: +25 itibar.",
@@ -87,7 +87,7 @@ t.guides["darnassus-exalte/quetes-01"] = (function() return {
 ["SINGLE SPAWN: {npc:2039} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:486} (+150 reputation): kill 1 × {npc:2039} [lvl 12]."]="TEK DOĞMA NOKTASI: {npc:2039} için bilinen tek bir doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:486} (+150 itibar): öldür: 1 × {npc:2039} [seviye 12].",
 } end)()
 t.guides["darnassus-exalte/quetes-02"] = (function() return {
-["Quests 02/20 - Kalimdor: {zone:1457}, {zone:1438}"]="Görevler 02/20 - Kalimdor: {zone:1457}, {zone:1438}",
+["{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 rep"]="{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 itibar",
 ["About 3680 base {faction:69} reputation."]="Yaklaşık 3680 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:1582}: +100 reputation."]="Görevleri al.\n{quest:1582}: +100 itibar.",
 ["Accept the quests.\n{quest:3763}: +10 reputation."]="Görevleri al.\n{quest:3763}: +10 itibar.",
@@ -184,7 +184,7 @@ t.guides["darnassus-exalte/quetes-02"] = (function() return {
 ["{quest:947} (+100 reputation): 1 × {item:5270}: gathered from {object:11713}. {item:5270}; below ground"]="{quest:947} (+100 itibar): 1 × {item:5270}: toplandığı yer: {object:11713}. {item:5270}; yer altında",
 } end)()
 t.guides["darnassus-exalte/quetes-03"] = (function() return {
-["Quests 03/20 - Kalimdor: {zone:1439}, {zone:1448}"]="Görevler 03/20 - Kalimdor: {zone:1439}, {zone:1448}",
+["{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 rep"]="{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 itibar",
 ["About 2956 base {faction:69} reputation."]="Yaklaşık 2956 temel itibar ({faction:69}).",
 ["{quest:947} (+100 reputation): 5 × {item:5271}: gathered from {object:11714}. Scaber Stalks; below ground"]="{quest:947} (+100 itibar): 5 × {item:5271}: toplandığı yer: {object:11714}. Scaber Stalks; yer altında",
 ["Accept the quests.\nFEW SPAWNS: {npc:10648} has only 2 known spawn points. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:939} (no reputation, but needed for later quests): starts from the item {item:11668} (dropped by {npc:10648} ({zone:1439}) [lvl 55, 100%]): right-click it."]="Görevleri al.\nAZ DOĞMA NOKTASI: {npc:10648} için bilinen yalnızca 2 doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:939} (itibar vermez ama sonraki görevler için gerekli): {item:11668} eşyasıyla başlar (düşüren: {npc:10648} ({zone:1439}) [seviye 55, %100]): sağ tıkla.",
@@ -261,7 +261,7 @@ t.guides["darnassus-exalte/quetes-03"] = (function() return {
 ["{quest:5713} (+100 reputation): escort: talk to the character and protect them to the end."]="{quest:5713} (+100 itibar): eskort: karakterle konuş ve sonuna kadar koru.",
 } end)()
 t.guides["darnassus-exalte/quetes-04"] = (function() return {
-["Quests 04/20 - Kalimdor: {zone:1440}, {zone:2482}"]="Görevler 04/20 - Kalimdor: {zone:1440}, {zone:2482}",
+["{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 rep"]="{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 itibar",
 ["About 3169 base {faction:69} reputation."]="Yaklaşık 3169 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:967} (+75 reputation): {npc:3663}: {quest:967}, if you still carry it from {zone:1439}\n{quest:970}: +100 reputation.\n{quest:1010}: +50 reputation."]="Görevleri teslim et ve al: +75 itibar ({faction:69}).\n{quest:967} (+75 itibar): {npc:3663}: {zone:1439}'dan getirdiğin {quest:967} hâlâ sendeyse\n{quest:970}: +100 itibar.\n{quest:1010}: +50 itibar.",
 ["Turn in the quests: +200 {faction:69} reputation.\n{quest:5321}: +100 reputation.\n{quest:5713}: +100 reputation."]="Görevleri teslim et: +200 itibar ({faction:69}).\n{quest:5321}: +100 itibar.\n{quest:5713}: +100 itibar.",
@@ -352,7 +352,7 @@ t.guides["darnassus-exalte/quetes-04"] = (function() return {
 ["Turn in and accept the quests: +200 {faction:69} reputation.\n{quest:1022}: +100 reputation.\n{quest:1031} (+100 reputation): {npc:3901}: the {item:5461}\n{quest:1032}: +100 reputation.\n{quest:1037}: +25 reputation."]="Görevleri teslim et ve al: +200 itibar ({faction:69}).\n{quest:1022}: +100 itibar.\n{quest:1031} (+100 itibar): {npc:3901}: {item:5461}\n{quest:1032}: +100 itibar.\n{quest:1037}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-05"] = (function() return {
-["Quests 05/20 - Kalimdor: {zone:1444}, {zone:1440}"]="Görevler 05/20 - Kalimdor: {zone:1444}, {zone:1440}",
+["{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 rep"]="{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 itibar",
 ["About 2538 base {faction:69} reputation."]="Yaklaşık 2538 temel itibar ({faction:69}).",
 ["Fly to {zone:1442}"]="Uçuş: {zone:1442}",
 ["Take the flight from {zone:1440} to {zone:1442}: about 5 min faster than the road."]="{zone:1440} - {zone:1442} uçuşunu kullan: yoldan yaklaşık 5 dk daha hızlı.",
@@ -440,7 +440,7 @@ t.guides["darnassus-exalte/quetes-05"] = (function() return {
 ["Turn in and accept the quests: +175 {faction:69} reputation.\n{quest:4281} (+75 reputation): {npc:4048} walks around {area:489}: look inside the circle on the map\n{quest:1059}: +100 reputation.\n{quest:98155}: +25 reputation."]="Görevleri teslim et ve al: +175 itibar ({faction:69}).\n{quest:4281} (+75 itibar): {npc:4048}, {area:489} çevresinde dolaşıyor: haritadaki dairenin içine bak\n{quest:1059}: +100 itibar.\n{quest:98155}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-06"] = (function() return {
-["Quests 06/20 - Kalimdor: {zone:1447}, {zone:1439}"]="Görevler 06/20 - Kalimdor: {zone:1447}, {zone:1439}",
+["{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 rep"]="{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 itibar",
 ["About 3986 base {faction:69} reputation."]="Yaklaşık 3986 temel itibar ({faction:69}).",
 ["{quest:98155} (+25 reputation): 5 × {item:279472}: dropped by {npc:4249} ({zone:1441}) [lvl 28-29, 33%]."]="{quest:98155} (+25 itibar): 5 × {item:279472}: düşüren: {npc:4249} ({zone:1441}) [seviye 28-29, %33].",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:98155}: +25 reputation.\n{quest:98156}: +25 reputation."]="Görevleri teslim et ve al: +25 itibar ({faction:69}).\n{quest:98155}: +25 itibar.\n{quest:98156}: +25 itibar.",
@@ -522,7 +522,7 @@ t.guides["darnassus-exalte/quetes-06"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:741}: +18.75 reputation.\n{quest:942}: +25 reputation."]="Görevleri teslim et ve al: +18.75 itibar ({faction:69}).\n{quest:741}: +18.75 itibar.\n{quest:942}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-07"] = (function() return {
-["Quests 07/20 - Eastern Kingdoms: {zone:1437}, {zone:1455}"]="Görevler 07/20 - Doğu Krallıkları: {zone:1437}, {zone:1455}",
+["{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 rep"]="{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 itibar",
 ["About 965 base {faction:69} reputation."]="Yaklaşık 965 temel itibar ({faction:69}).",
 ["Accept the quests.\nSINGLE SPAWN: {npc:5833} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:3181} (+37.5 reputation): starts from the item {item:10000} (dropped by {npc:5833} ({zone:1427}) [lvl 48, elite, 100%]): right-click it.\n{quest:3181}: elite enemies, a group is recommended."]="Görevleri al.\nTEK DOĞMA NOKTASI: {npc:5833} için bilinen tek bir doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:3181} (+37.5 itibar): {item:10000} eşyasıyla başlar (düşüren: {npc:5833} ({zone:1427}) [seviye 48, elit, %100]): sağ tıkla.\n{quest:3181}: elit düşmanlar, grup önerilir.",
 ["Accept the quests.\n{quest:3367}: +25 reputation.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road."]="Görevleri al.\n{quest:3367}: +25 itibar.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road.",
@@ -603,7 +603,7 @@ t.guides["darnassus-exalte/quetes-07"] = (function() return {
 ["Turn in and accept the quests: +27.5 {faction:69} reputation.\n{quest:3368}: +25 reputation.\n{quest:3371}: +25 reputation.\n{quest:707}: +6.25 reputation.\n{quest:98313}: +2.5 reputation."]="Görevleri teslim et ve al: +27.5 itibar ({faction:69}).\n{quest:3368}: +25 itibar.\n{quest:3371}: +25 itibar.\n{quest:707}: +6.25 itibar.\n{quest:98313}: +2.5 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-08"] = (function() return {
-["Quests 08/20 - Eastern Kingdoms: {zone:1432}, {zone:1418}"]="Görevler 08/20 - Doğu Krallıkları: {zone:1432}, {zone:1418}",
+["{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 rep"]="{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 itibar",
 ["About 734 base {faction:69} reputation."]="Yaklaşık 734 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:97017}: +6.25 reputation.\n{quest:99210}: +6.25 reputation.\n{quest:97018}: +6.25 reputation.\n{quest:99209}: +6.25 reputation."]="Görevleri teslim et ve al: +12.5 itibar ({faction:69}).\n{quest:97017}: +6.25 itibar.\n{quest:99210}: +6.25 itibar.\n{quest:97018}: +6.25 itibar.\n{quest:99209}: +6.25 itibar.",
 ["{quest:99210} (+6.25 reputation): talk to {npc:276783}.\n{quest:97017} (+6.25 reputation): talk to {npc:267475}.\n{quest:99210} (+6.25 reputation): talk to {npc:276737}.\n{quest:97017} (+6.25 reputation): talk to {npc:267473}."]="{quest:99210} (+6.25 itibar): {npc:276783} ile konuş.\n{quest:97017} (+6.25 itibar): {npc:267475} ile konuş.\n{quest:99210} (+6.25 itibar): {npc:276737} ile konuş.\n{quest:97017} (+6.25 itibar): {npc:267473} ile konuş.",
@@ -683,7 +683,7 @@ t.guides["darnassus-exalte/quetes-08"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:706}: +25 reputation.\n{quest:733}: +25 reputation."]="Görevleri teslim et: +50 itibar ({faction:69}).\n{quest:706}: +25 itibar.\n{quest:733}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-09"] = (function() return {
-["Quests 09/20 - Eastern Kingdoms: {zone:1432}, {zone:2548}"]="Görevler 09/20 - Doğu Krallıkları: {zone:1432}, {zone:2548}",
+["{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 rep"]="{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 itibar",
 ["About 790 base {faction:69} reputation."]="Yaklaşık 790 temel itibar ({faction:69}).",
 ["SINGLE SPAWN: {npc:1206} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1206} [lvl 16].\nSINGLE SPAWN: {npc:1205} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1205} [lvl 17].\nSINGLE SPAWN: {npc:1207} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1207} [lvl 16]."]="TEK DOĞMA NOKTASI: {npc:1206} için bilinen tek bir doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:217} (+37.5 itibar): öldür: 1 × {npc:1206} [seviye 16].\nTEK DOĞMA NOKTASI: {npc:1205} için bilinen tek bir doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:217} (+37.5 itibar): öldür: 1 × {npc:1205} [seviye 17].\nTEK DOĞMA NOKTASI: {npc:1207} için bilinen tek bir doğma noktası var. Orada değilse az önce öldürülmüş olabilir: yeniden doğmasını bekle ya da adımı atlayıp sonra dön.\n{quest:217} (+37.5 itibar): öldür: 1 × {npc:1207} [seviye 16].",
 ["Turn in the quests: +37.5 {faction:69} reputation.\n{quest:217}: +37.5 reputation."]="Görevleri teslim et: +37.5 itibar ({faction:69}).\n{quest:217}: +37.5 itibar.",
@@ -767,7 +767,7 @@ t.guides["darnassus-exalte/quetes-09"] = (function() return {
 ["{quest:1618} (+25 reputation): 4 × {item:6214}: crafted with Blacksmithing 40 from 12 {item:2840} + 2 {item:2880} (Classic materials, check your profession window), or at the auction house.\n{quest:1618} (+25 reputation): 4 × {item:2857}: crafted with Blacksmithing 45 from 10 {item:2840} (Classic materials, check your profession window), or at the auction house."]="{quest:1618} (+25 itibar): 4 × {item:6214}: Blacksmithing 40 ile üretilir (malzemeler: 12 {item:2840} + 2 {item:2880}) (Classic malzemeleri, meslek pencerenden kontrol et), ya da müzayede evinden.\n{quest:1618} (+25 itibar): 4 × {item:2857}: Blacksmithing 45 ile üretilir (malzemeler: 10 {item:2840}) (Classic malzemeleri, meslek pencerenden kontrol et), ya da müzayede evinden.",
 } end)()
 t.guides["darnassus-exalte/quetes-10"] = (function() return {
-["Quests 10/20 - Eastern Kingdoms: {zone:1433}, {zone:1431}"]="Görevler 10/20 - Doğu Krallıkları: {zone:1433}, {zone:1431}",
+["{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 rep"]="{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 itibar",
 ["About 825 base {faction:69} reputation."]="Yaklaşık 825 temel itibar ({faction:69}).",
 ["Fly to {zone:1428}"]="Uçuş: {zone:1428}",
 ["Take the flight from {zone:1453} to {zone:1428}: about 3 min faster than the road."]="{zone:1453} - {zone:1428} uçuşunu kullan: yoldan yaklaşık 3 dk daha hızlı.",
@@ -856,7 +856,7 @@ t.guides["darnassus-exalte/quetes-10"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:154} (no reputation, but needed for later quests): Inside\n{quest:157}: no reputation, but needed for later quests.\n{quest:56}: +18.75 reputation.\n{quest:57}: +25 reputation."]="Görevleri teslim et ve al: +18.75 itibar ({faction:69}).\n{quest:154} (itibar vermez ama sonraki görevler için gerekli): İçeride\n{quest:157}: itibar vermez ama sonraki görevler için gerekli.\n{quest:56}: +18.75 itibar.\n{quest:57}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-11"] = (function() return {
-["Quests 11/20 - Eastern Kingdoms: {zone:1453}, {zone:1429}"]="Görevler 11/20 - Doğu Krallıkları: {zone:1453}, {zone:1429}",
+["{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 rep"]="{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 itibar",
 ["About 771 base {faction:69} reputation."]="Yaklaşık 771 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:249}: +37.5 reputation.\n{quest:249}: elite enemies, a group is recommended."]="Görevleri al.\n{quest:249}: +37.5 itibar.\n{quest:249}: elit düşmanlar, grup önerilir.",
 ["Turn in and accept the quests: +6.25 {faction:69} reputation.\n{quest:69}: +6.25 reputation.\n{quest:70}: +18.75 reputation."]="Görevleri teslim et ve al: +6.25 itibar ({faction:69}).\n{quest:69}: +6.25 itibar.\n{quest:70}: +18.75 itibar.",
@@ -941,7 +941,7 @@ t.guides["darnassus-exalte/quetes-11"] = (function() return {
 ["{quest:555} (+25 reputation): 10 × {item:3712}: dropped by {npc:2505} ({zone:1425}) [lvl 49-50, 40%]; {npc:8213} ({zone:1425}) [RARE, lvl 51, 38%]; {npc:14123} ({zone:1446}) [lvl 42-43, 43%]."]="{quest:555} (+25 itibar): 10 × {item:3712}: düşüren: {npc:2505} ({zone:1425}) [seviye 49-50, %40]; {npc:8213} ({zone:1425}) [NADİR, seviye 51, %38]; {npc:14123} ({zone:1446}) [seviye 42-43, %43].",
 } end)()
 t.guides["darnassus-exalte/quetes-12"] = (function() return {
-["Quests 12/20 - Eastern Kingdoms: {zone:1422}, {zone:1417}"]="Görevler 12/20 - Doğu Krallıkları: {zone:1422}, {zone:1417}",
+["{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 rep"]="{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 itibar",
 ["About 895 base {faction:69} reputation."]="Yaklaşık 895 temel itibar ({faction:69}).",
 ["{quest:691} (+37.5 reputation): 1 × {item:5040}: dropped by {npc:2557} ({zone:1417}) [lvl 35-36, 24%]. {item:5040}; below ground\n{quest:691} (+37.5 reputation): 4 × {item:4522}: dropped by {npc:2555} ({zone:1417}) [lvl 33-34, 22%]."]="{quest:691} (+37.5 itibar): 1 × {item:5040}: düşüren: {npc:2557} ({zone:1417}) [seviye 35-36, %24]. {item:5040}; yer altında\n{quest:691} (+37.5 itibar): 4 × {item:4522}: düşüren: {npc:2555} ({zone:1417}) [seviye 33-34, %22].",
 ["{quest:691} (+37.5 reputation): 10 × {item:4503}: dropped by {npc:2552} ({zone:1417}) [lvl 30-31, 46%]; {npc:2553} ({zone:1417}) [lvl 31-32, 46%]; {npc:2554} ({zone:1417}) [lvl 32-33, 24%]."]="{quest:691} (+37.5 itibar): 10 × {item:4503}: düşüren: {npc:2552} ({zone:1417}) [seviye 30-31, %46]; {npc:2553} ({zone:1417}) [seviye 31-32, %46]; {npc:2554} ({zone:1417}) [seviye 32-33, %24].",
@@ -1025,7 +1025,7 @@ t.guides["darnassus-exalte/quetes-12"] = (function() return {
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:5223}: +12.5 reputation.\n{quest:5225}: +25 reputation."]="Görevleri teslim et ve al: +12.5 itibar ({faction:69}).\n{quest:5223}: +12.5 itibar.\n{quest:5225}: +25 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-13"] = (function() return {
-["Quests 13/20 - Eastern Kingdoms: {zone:1431}, {zone:1453}"]="Görevler 13/20 - Doğu Krallıkları: {zone:1431}, {zone:1453}",
+["{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 rep"]="{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 itibar",
 ["About 1208 base {faction:69} reputation."]="Yaklaşık 1208 temel itibar ({faction:69}).",
 ["Fly to {zone:1425}"]="Uçuş: {zone:1425}",
 ["Take the flight from {zone:1422} to {zone:1425}: about 2 min faster than the road."]="{zone:1422} - {zone:1425} uçuşunu kullan: yoldan yaklaşık 2 dk daha hızlı.",
@@ -1117,7 +1117,7 @@ t.guides["darnassus-exalte/quetes-13"] = (function() return {
 ["{quest:116} (+25 reputation): 1 × {item:1942}: sold by {npc:274} ({zone:1431}) 12s 65c."]="{quest:116} (+25 itibar): 1 × {item:1942}: satıcı: {npc:274} ({zone:1431}) 12s 65c.",
 } end)()
 t.guides["darnassus-exalte/quetes-14"] = (function() return {
-["Quests 14/20 - Eastern Kingdoms: {zone:1431}, {zone:1434}"]="Görevler 14/20 - Doğu Krallıkları: {zone:1431}, {zone:1434}",
+["{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 rep"]="{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 itibar",
 ["About 938 base {faction:69} reputation."]="Yaklaşık 938 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:347}: +12.5 reputation.\n{quest:126} (+25 reputation): {npc:415}, by the road at the north end of the bridge"]="Görevleri al.\n{quest:347}: +12.5 itibar.\n{quest:126} (+25 itibar): {npc:415}, köprünün kuzey ucunda yol kenarında",
 ["Turn in and accept the quests: +31.25 {faction:69} reputation.\n{quest:146}: +6.25 reputation.\n{quest:4223}: no reputation, but needed for later quests.\n{quest:150}: +25 reputation."]="Görevleri teslim et ve al: +31.25 itibar ({faction:69}).\n{quest:146}: +6.25 itibar.\n{quest:4223}: itibar vermez ama sonraki görevler için gerekli.\n{quest:150}: +25 itibar.",
@@ -1205,7 +1205,7 @@ t.guides["darnassus-exalte/quetes-14"] = (function() return {
 ["{quest:1244} (no reputation, but needed for later quests): 1 × {item:5947}: gathered from {object:21052}. {item:5947}; inside"]="{quest:1244} (itibar vermez ama sonraki görevler için gerekli): 1 × {item:5947}: toplandığı yer: {object:21052}. {item:5947}; içeride",
 } end)()
 t.guides["darnassus-exalte/quetes-15"] = (function() return {
-["Quests 15/20 - Eastern Kingdoms: {zone:1453}, {zone:1434}"]="Görevler 15/20 - Doğu Krallıkları: {zone:1453}, {zone:1434}",
+["{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 rep"]="{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 itibar",
 ["About 650 base {faction:69} reputation."]="Yaklaşık 650 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:202}: +25 reputation.\n{quest:205}: +25 reputation.\n{quest:95786} (+25 reputation): {npc:739}: the {area:301} report bundle for {npc:2277} in {area:271}, on the {zone:1418} & {zone:1425} guide: keep it\n{quest:206}: +37.5 reputation.\n{quest:206}: elite enemies, a group is recommended."]="Görevleri teslim et ve al: +50 itibar ({faction:69}).\n{quest:202}: +25 itibar.\n{quest:205}: +25 itibar.\n{quest:95786} (+25 itibar): {npc:739}: {area:301} rapor destesi, {zone:1418} & {zone:1425} rehberinde {area:271}'daki {npc:2277} için: görevi elinde tut\n{quest:206}: +37.5 itibar.\n{quest:206}: elit düşmanlar, grup önerilir.",
 ["{quest:1043} (+25 reputation): click {object:19030}.\n{quest:222} (+18.75 reputation): kill 8 × {npc:920} [lvl 30-31].\n{quest:222} (+18.75 reputation): kill 8 × {npc:206} [lvl 29-30]."]="{quest:1043} (+25 itibar): tıkla: {object:19030}.\n{quest:222} (+18.75 itibar): öldür: 8 × {npc:920} [seviye 30-31].\n{quest:222} (+18.75 itibar): öldür: 8 × {npc:206} [seviye 29-30].",
@@ -1262,7 +1262,7 @@ t.guides["darnassus-exalte/quetes-15"] = (function() return {
 ["Turn in and accept the quests.\n{quest:601} (no reputation, but needed for later quests): {npc:2496}, upstairs in the tavern\n{quest:602} (+12.5 reputation): For Archmage Ansirem in {zone:1416}"]="Görevleri teslim et ve al.\n{quest:601} (itibar vermez ama sonraki görevler için gerekli): {npc:2496}, hanın üst katında\n{quest:602} (+12.5 itibar): {zone:1416}'daki Archmage Ansirem için",
 } end)()
 t.guides["darnassus-exalte/quetes-16"] = (function() return {
-["Quests 16/20 - Kalimdor: {zone:1443}, {zone:1445}"]="Görevler 16/20 - Kalimdor: {zone:1443}, {zone:1445}",
+["{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 rep"]="{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 itibar",
 ["About 1562 base {faction:69} reputation."]="Yaklaşık 1562 temel itibar ({faction:69}).",
 ["{quest:93963} (+175 reputation): talk to {npc:7999}."]="{quest:93963} (+175 itibar): {npc:7999} ile konuş.",
 ["Accept the quests.\n{quest:4510}: +200 reputation."]="Görevleri al.\n{quest:4510}: +200 itibar.",
@@ -1327,7 +1327,7 @@ t.guides["darnassus-exalte/quetes-16"] = (function() return {
 ["{quest:1452} (no reputation, but needed for later quests): 3 × {item:6257}: dropped by {npc:5429} ({zone:1446}) [lvl 43-45, 31%]; {npc:5428} ({zone:1446}) [lvl 41-43, 29%]; {npc:5430} ({zone:1446}) [lvl 47-49, 27%]."]="{quest:1452} (itibar vermez ama sonraki görevler için gerekli): 3 × {item:6257}: düşüren: {npc:5429} ({zone:1446}) [seviye 43-45, %31]; {npc:5428} ({zone:1446}) [seviye 41-43, %29]; {npc:5430} ({zone:1446}) [seviye 47-49, %27].",
 } end)()
 t.guides["darnassus-exalte/quetes-17"] = (function() return {
-["Quests 17/20 - Eastern Kingdoms: {zone:1455}, {zone:1427}"]="Görevler 17/20 - Doğu Krallıkları: {zone:1455}, {zone:1427}",
+["{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 rep"]="{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 itibar",
 ["About 206 base {faction:69} reputation."]="Yaklaşık 206 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5246}: +25 reputation.\n{quest:5247}: +25 reputation.\n{quest:5247}: elite enemies, a group is recommended."]="Görevleri teslim et ve al: +25 itibar ({faction:69}).\n{quest:5246}: +25 itibar.\n{quest:5247}: +25 itibar.\n{quest:5247}: elit düşmanlar, grup önerilir.",
 ["{quest:5247} (+25 reputation): 5 × {item:11562}: given by the quest {quest:4381}."]="{quest:5247} (+25 itibar): 5 × {item:11562}: {quest:4381} görevinden alınır.",
@@ -1350,7 +1350,7 @@ t.guides["darnassus-exalte/quetes-17"] = (function() return {
 ["{quest:1258} (+25 reputation): 12 × {item:5938}: dropped by {npc:922} ({zone:1435}) [lvl 40-41, 98%]; {npc:1088} ({zone:1415}) [lvl 42-44, 98%]. {item:5938}, from the Silt Crawlers"]="{quest:1258} (+25 itibar): 12 × {item:5938}: düşüren: {npc:922} ({zone:1435}) [seviye 40-41, %98]; {npc:1088} ({zone:1415}) [seviye 42-44, %98]. {item:5938}, Silt Crawlers'dan",
 } end)()
 t.guides["darnassus-exalte/quetes-18"] = (function() return {
-["Quests 18/20 - Kalimdor: {zone:1444}, {zone:1445}"]="Görevler 18/20 - Kalimdor: {zone:1444}, {zone:1445}",
+["{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 rep"]="{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 itibar",
 ["About 650 base {faction:69} reputation."]="Yaklaşık 650 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:2943}: +75 reputation.\n{quest:2879}: +100 reputation."]="Görevleri teslim et ve al: +75 itibar ({faction:69}).\n{quest:2943}: +75 itibar.\n{quest:2879}: +100 itibar.",
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:3791}: +100 reputation."]="Görevleri teslim et: +100 itibar ({faction:69}).\n{quest:3791}: +100 itibar.",
@@ -1375,7 +1375,7 @@ t.guides["darnassus-exalte/quetes-18"] = (function() return {
 ["Turn in the quests: +218.75 {faction:69} reputation.\n{quest:1324}: +18.75 reputation.\n{quest:1267}: +200 reputation."]="Görevleri teslim et: +218.75 itibar ({faction:69}).\n{quest:1324}: +18.75 itibar.\n{quest:1267}: +200 itibar.",
 } end)()
 t.guides["darnassus-exalte/quetes-19"] = (function() return {
-["Quests 19/20 - Eastern Kingdoms: {zone:1424}, {zone:1453}"]="Görevler 19/20 - Doğu Krallıkları: {zone:1424}, {zone:1453}",
+["{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 rep"]="{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 itibar",
 ["About 544 base {faction:69} reputation."]="Yaklaşık 544 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5247}: +25 reputation.\n{quest:5248}: +25 reputation."]="Görevleri teslim et ve al: +25 itibar ({faction:69}).\n{quest:5247}: +25 itibar.\n{quest:5248}: +25 itibar.",
 ["Turn in and accept the quests.\n{quest:1452}: no reputation, but needed for later quests.\n{quest:1469}: +18.75 reputation."]="Görevleri teslim et ve al.\n{quest:1452}: itibar vermez ama sonraki görevler için gerekli.\n{quest:1469}: +18.75 itibar.",
@@ -1401,7 +1401,7 @@ t.guides["darnassus-exalte/quetes-19"] = (function() return {
 ["Turn in the quests.\n{quest:7641}: no reputation, but needed for later quests."]="Görevleri teslim et.\n{quest:7641}: itibar vermez ama sonraki görevler için gerekli.",
 } end)()
 t.guides["darnassus-exalte/quetes-20"] = (function() return {
-["Quests 20/20 - Kalimdor: {zone:1452}, {zone:1457}"]="Görevler 20/20 - Kalimdor: {zone:1452}, {zone:1457}",
+["{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 rep"]="{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 itibar",
 ["About 1285 base {faction:69} reputation."]="Yaklaşık 1285 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +100 {faction:69} reputation.\n{quest:978}: +100 reputation.\n{quest:979}: +50 reputation."]="Görevleri teslim et ve al: +100 itibar ({faction:69}).\n{quest:978}: +100 itibar.\n{quest:979}: +50 itibar.",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:979}: +50 reputation.\n{quest:4901}: +75 reputation."]="Görevleri teslim et ve al: +50 itibar ({faction:69}).\n{quest:979}: +50 itibar.\n{quest:4901}: +75 itibar.",
@@ -1415,7 +1415,7 @@ t.guides["darnassus-exalte/quetes-20"] = (function() return {
 ["Turn in the quests: +350 {faction:69} reputation.\n{quest:3378}: +150 reputation.\n{quest:1081}: +200 reputation."]="Görevleri teslim et: +350 itibar ({faction:69}).\n{quest:3378}: +150 itibar.\n{quest:1081}: +200 itibar.",
 } end)()
 t.guides["darnassus-exalte/donjons-01"] = (function() return {
-["Dungeons 01/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Zindanlar 01/6 - Doğu Krallıkları: {zone:1453}, {zone:1455}",
+["{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 rep"]="{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 itibar",
 ["About 12 base {faction:69} reputation."]="Yaklaşık 12 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:2991}: +37.5 reputation.\n{quest:2991}: dungeon objective, a group is needed."]="Görevleri al.\n{quest:2991}: +37.5 itibar.\n{quest:2991}: zindan hedefi, grup gerekir.",
 ["Fly to {zone:1431}"]="Uçuş: {zone:1431}",
@@ -1449,7 +1449,7 @@ t.guides["darnassus-exalte/donjons-01"] = (function() return {
 ["{quest:7642} (+25 reputation): 5 × {item:13180}: gathered from {object:176224}, {object:181085}. Stratholme Supply Crates, inside"]="{quest:7642} (+25 itibar): 5 × {item:13180}: toplandığı yer: {object:176224}, {object:181085}. Stratholme Supply Crate'ler, içeride",
 } end)()
 t.guides["darnassus-exalte/donjons-02"] = (function() return {
-["Dungeons 02/6 - Kalimdor: {zone:1413}, {zone:1457}"]="Zindanlar 02/6 - Kalimdor: {zone:1413}, {zone:1457}",
+["{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 rep"]="{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 itibar",
 ["About 1088 base {faction:69} reputation."]="Yaklaşık 1088 temel itibar ({faction:69}).",
 ["{quest:2991} (+37.5 reputation): 1 × {item:9471}: dropped by {npc:7796} [lvl 46, elite, 100%]."]="{quest:2991} (+37.5 itibar): 1 × {item:9471}: düşüren: {npc:7796} [seviye 46, elit, %100].",
 ["Fly to {zone:1449}"]="Uçuş: {zone:1449}",
@@ -1490,7 +1490,7 @@ t.guides["darnassus-exalte/donjons-02"] = (function() return {
 ["Turn in the quests: +150 {faction:69} reputation.\n{quest:92344}: +150 reputation."]="Görevleri teslim et: +150 itibar ({faction:69}).\n{quest:92344}: +150 itibar.",
 } end)()
 t.guides["darnassus-exalte/donjons-03"] = (function() return {
-["Dungeons 03/6 - Eastern Kingdoms: {zone:1453}, {zone:1427}"]="Zindanlar 03/6 - Doğu Krallıkları: {zone:1453}, {zone:1427}",
+["{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 rep"]="{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 itibar",
 ["About 1394 base {faction:69} reputation."]="Yaklaşık 1394 temel itibar ({faction:69}).",
 ["Turn in and accept the quests: +37.5 {faction:69} reputation.\n{quest:2991}: +37.5 reputation.\n{quest:2992}: +6.25 reputation."]="Görevleri teslim et ve al: +37.5 itibar ({faction:69}).\n{quest:2991}: +37.5 itibar.\n{quest:2992}: +6.25 itibar.",
 ["{quest:2992} (+6.25 reputation): talk to {npc:8022}."]="{quest:2992} (+6.25 itibar): {npc:8022} ile konuş.",
@@ -1574,7 +1574,7 @@ t.guides["darnassus-exalte/donjons-03"] = (function() return {
 ["{quest:2928} (+25 reputation): 24 × {item:9309}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 48%]; {npc:6207} [lvl 25-27, 63%]; {npc:7603} [lvl 28-29, 62%].\n{quest:2922} (+37.5 reputation): 1 × {item:9277}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 100%]."]="{quest:2928} (+25 itibar): 24 × {item:9309}: düşüren: {npc:6231} ({zone:1415}) [seviye 26, elit, %48]; {npc:6207} [seviye 25-27, %63]; {npc:7603} [seviye 28-29, %62].\n{quest:2922} (+37.5 itibar): 1 × {item:9277}: düşüren: {npc:6231} ({zone:1415}) [seviye 26, elit, %100].",
 } end)()
 t.guides["darnassus-exalte/donjons-04"] = (function() return {
-["Dungeons 04/6 - Eastern Kingdoms: {zone:1455}, {zone:1418}"]="Zindanlar 04/6 - Doğu Krallıkları: {zone:1455}, {zone:1418}",
+["{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 rep"]="{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 itibar",
 ["About 771 base {faction:69} reputation."]="Yaklaşık 771 temel itibar ({faction:69}).",
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:2199}: +18.75 reputation."]="Görevleri teslim et: +18.75 itibar ({faction:69}).\n{quest:2199}: +18.75 itibar.",
 ["Accept the quests.\n{quest:2200}: +18.75 reputation.\n{quest:2200}: dungeon objective, a group is needed."]="Görevleri al.\n{quest:2200}: +18.75 itibar.\n{quest:2200}: zindan hedefi, grup gerekir.",
@@ -1615,7 +1615,7 @@ t.guides["darnassus-exalte/donjons-04"] = (function() return {
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:95798}: +18.75 reputation."]="Görevleri teslim et: +18.75 itibar ({faction:69}).\n{quest:95798}: +18.75 itibar.",
 } end)()
 t.guides["darnassus-exalte/donjons-05"] = (function() return {
-["Dungeons 05/6 - Kalimdor: {zone:1444}, {zone:1446}"]="Zindanlar 05/6 - Kalimdor: {zone:1444}, {zone:1446}",
+["{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 rep"]="{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 itibar",
 ["About 281 base {faction:69} reputation."]="Yaklaşık 281 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:7488}: +150 reputation.\n{quest:7488}: dungeon objective, a group is needed."]="Görevleri al.\n{quest:7488}: +150 itibar.\n{quest:7488}: zindan hedefi, grup gerekir.",
 ["{quest:7488} (+150 reputation): 1 × {item:18426}: dropped by {npc:14327} [lvl 57, elite, 100%]."]="{quest:7488} (+150 itibar): 1 × {item:18426}: düşüren: {npc:14327} [seviye 57, elit, %100].",
@@ -1634,7 +1634,7 @@ t.guides["darnassus-exalte/donjons-05"] = (function() return {
 ["Turn in and accept the quests.\n{quest:2954}: no reputation, but needed for later quests.\n{quest:2977}: +2.5 reputation.\n{quest:2977}: elite enemies, a group is recommended."]="Görevleri teslim et ve al.\n{quest:2954}: itibar vermez ama sonraki görevler için gerekli.\n{quest:2977}: +2.5 itibar.\n{quest:2977}: elit düşmanlar, grup önerilir.",
 } end)()
 t.guides["darnassus-exalte/donjons-06"] = (function() return {
-["Dungeons 06/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Zindanlar 06/6 - Doğu Krallıkları: {zone:1453}, {zone:1455}",
+["{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 rep"]="{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 itibar",
 ["About 602 base {faction:69} reputation."]="Yaklaşık 602 temel itibar ({faction:69}).",
 ["{quest:2501} (+25 reputation): 3 × {item:7867}: dropped by {npc:2726} ({zone:1418}) [lvl 43-45, elite]."]="{quest:2501} (+25 itibar): 3 × {item:7867}: düşüren: {npc:2726} ({zone:1418}) [seviye 43-45, elit].",
 ["{quest:1139} (+50 reputation): 1 × {item:5824}: gathered from {object:142088}.\n{quest:2240} (+37.5 reputation): complete the objective shown in your quest log, at the marked spot."]="{quest:1139} (+50 itibar): 1 × {item:5824}: toplandığı yer: {object:142088}.\n{quest:2240} (+37.5 itibar): görev günlüğündeki hedefi işaretli yerde tamamla.",
@@ -1665,7 +1665,7 @@ t.guides["darnassus-exalte/donjons-06"] = (function() return {
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:99435}: +50 reputation.\n{quest:396}: +50 reputation."]="Görevleri teslim et: +100 itibar ({faction:69}).\n{quest:99435}: +50 itibar.\n{quest:396}: +50 itibar.",
 } end)()
 t.guides["darnassus-exalte/jcj-01"] = (function() return {
-["PvP 01/3 - Eastern Kingdoms: {zone:1416}, {zone:1453}"]="PvP 01/3 - Doğu Krallıkları: {zone:1416}, {zone:1453}",
+["{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 rep"]="{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 itibar",
 ["About 25 base {faction:69} reputation."]="Yaklaşık 25 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:7646}: +12.5 reputation."]="Görevleri al.\n{quest:7646}: +12.5 itibar.",
 ["Fly to {zone:1455}"]="Uçuş: {zone:1455}",
@@ -1677,6 +1677,7 @@ t.guides["darnassus-exalte/jcj-01"] = (function() return {
 ["Accept the quests.\n{quest:7102} (+25 reputation): destroy a tower or bunker banner, 100\n{quest:7081} (+25 reputation): {npc:13777}: assault a graveyard, 100"]="Görevleri al.\n{quest:7102} (+25 itibar): bir kule ya da sığınak sancağını yok et, 100\n{quest:7081} (+25 itibar): {npc:13777}: bir mezarlığa saldır, 100",
 } end)()
 t.guides["darnassus-exalte/jcj-02"] = (function() return {
+["{faction:69} 2/3 · {zone:1459} · +145 rep"]="{faction:69} 2/3 · {zone:1459} · +145 itibar",
 ["About 145 base {faction:69} reputation."]="Yaklaşık 145 temel itibar ({faction:69}).",
 ["Accept the quests.\n{quest:7301}: +25 reputation."]="Görevleri al.\n{quest:7301}: +25 itibar.",
 ["Accept the quests.\n{quest:7121}: +2.5 reputation."]="Görevleri al.\n{quest:7121}: +2.5 itibar.",
@@ -1708,7 +1709,7 @@ t.guides["darnassus-exalte/jcj-02"] = (function() return {
 ["Turn in the quests: +2.5 {faction:69} reputation.\n{quest:6781}: +2.5 reputation."]="Görevleri teslim et: +2.5 itibar ({faction:69}).\n{quest:6781}: +2.5 itibar.",
 } end)()
 t.guides["darnassus-exalte/jcj-03"] = (function() return {
-["PvP 03/3 - Eastern Kingdoms: {zone:1416}, {zone:1422}"]="PvP 03/3 - Doğu Krallıkları: {zone:1416}, {zone:1422}",
+["{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 rep"]="{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 itibar",
 ["About 402 base {faction:69} reputation."]="Yaklaşık 402 temel itibar ({faction:69}).",
 ["{quest:7646} (+12.5 reputation): 1 × {item:12800}: dropped by {npc:6146} ({zone:1447}) [lvl 54-55, elite, 0.5%]; {npc:15355} [lvl 62, elite, 0.2%]; gathered from {object:180215}, {object:181068}."]="{quest:7646} (+12.5 itibar): 1 × {item:12800}: düşüren: {npc:6146} ({zone:1447}) [seviye 54-55, elit, %0.5]; {npc:15355} [seviye 62, elit, %0.2]; toplandığı yer: {object:180215}, {object:181068}.",
 ["Fly to {zone:1453}"]="Uçuş: {zone:1453}",
@@ -1737,7 +1738,7 @@ t.guides["darnassus-exalte/jcj-03"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:7647}: +50 reputation."]="Görevleri teslim et: +50 itibar ({faction:69}).\n{quest:7647}: +50 itibar.",
 } end)()
 t.guides["darnassus-exalte/repetables"] = (function() return {
-["Repeatables: runecloth to Exalted"]="Tekrarlanabilir: Yüce olana dek Runecloth",
+["{faction:69} · Runecloth to Exalted"]="{faction:69} · Yüce olana dek Runecloth",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2747}: 1 × {item:8643}: found in {item:8647}."]="Tekrarlanabilir, teslim başına +10 itibar ({faction:69}). İsteğe bağlı: eşyalar yoksa adımı atla.\n{quest:2747}: 1 × {item:8643}: {item:8647} içinde bulunur.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2748}: 1 × {item:8644}: found in {item:8647}."]="Tekrarlanabilir, teslim başına +10 itibar ({faction:69}). İsteğe bağlı: eşyalar yoksa adımı atla.\n{quest:2748}: 1 × {item:8644}: {item:8647} içinde bulunur.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2749}: 1 × {item:8645}: found in {item:8647}."]="Tekrarlanabilir, teslim başına +10 itibar ({faction:69}). İsteğe bağlı: eşyalar yoksa adımı atla.\n{quest:2749}: 1 × {item:8645}: {item:8647} içinde bulunur.",

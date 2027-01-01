@@ -10,7 +10,7 @@ t.pack = {
 ["Every Alliance quest that gives Darnassus reputation, on an optimized route."]="Toutes les quêtes de l'Alliance qui donnent de la réputation Darnassus, avec un itinéraire optimisé.",
 }
 t.guides["darnassus-exalte/quetes-01"] = (function() return {
-["Quests 01/20 - Kalimdor: {zone:1438}"]="Quêtes 01/20 - Kalimdor : {zone:1438}",
+["{faction:69} 01/20 · {zone:1438} · +3085 rep"]="{faction:69} 01/20 · {zone:1438} · +3085 rép.",
 ["About 3085 base {faction:69} reputation."]="Environ 3085 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:4495} (+75 reputation): {npc:8583}, east of the tree"]="Prenez les quêtes.\n{quest:4495} (+75 réputation) : {npc:8583}, à l'est de l'arbre",
 ["Accept the quests.\n{quest:2159}: +25 reputation."]="Prenez les quêtes.\n{quest:2159} : +25 réputation.",
@@ -88,7 +88,7 @@ t.guides["darnassus-exalte/quetes-01"] = (function() return {
 ["SINGLE SPAWN: {npc:2039} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:486} (+150 reputation): kill 1 × {npc:2039} [lvl 12]."]="MONSTRE UNIQUE : {npc:2039} n'a qu'un seul point d'apparition connu. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:486} (+150 réputation) : tuez 1 × {npc:2039} [niv. 12].",
 } end)()
 t.guides["darnassus-exalte/quetes-02"] = (function() return {
-["Quests 02/20 - Kalimdor: {zone:1457}, {zone:1438}"]="Quêtes 02/20 - Kalimdor : {zone:1457}, {zone:1438}",
+["{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 rep"]="{faction:69} 02/20 · {zone:1457}, {zone:1438} · +3680 rép.",
 ["About 3680 base {faction:69} reputation."]="Environ 3680 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:1582}: +100 reputation."]="Prenez les quêtes.\n{quest:1582} : +100 réputation.",
 ["Accept the quests.\n{quest:3763}: +10 reputation."]="Prenez les quêtes.\n{quest:3763} : +10 réputation.",
@@ -185,7 +185,7 @@ t.guides["darnassus-exalte/quetes-02"] = (function() return {
 ["{quest:947} (+100 reputation): 1 × {item:5270}: gathered from {object:11713}. {item:5270}; below ground"]="{quest:947} (+100 réputation) : 1 × {item:5270} : à ramasser sur {object:11713}. {item:5270} ; sous terre",
 } end)()
 t.guides["darnassus-exalte/quetes-03"] = (function() return {
-["Quests 03/20 - Kalimdor: {zone:1439}, {zone:1448}"]="Quêtes 03/20 - Kalimdor : {zone:1439}, {zone:1448}",
+["{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 rep"]="{faction:69} 03/20 · {zone:1439}, {zone:1448} · +2956 rép.",
 ["About 2956 base {faction:69} reputation."]="Environ 2956 points de réputation {faction:69} de base.",
 ["{quest:947} (+100 reputation): 5 × {item:5271}: gathered from {object:11714}. Scaber Stalks; below ground"]="{quest:947} (+100 réputation) : 5 × {item:5271} : à ramasser sur {object:11714}. Pédoncules d'amanite ; sous terre",
 ["Accept the quests.\nFEW SPAWNS: {npc:10648} has only 2 known spawn points. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:939} (no reputation, but needed for later quests): starts from the item {item:11668} (dropped by {npc:10648} ({zone:1439}) [lvl 55, 100%]): right-click it."]="Prenez les quêtes.\nMONSTRE UNIQUE : {npc:10648} n'a que 2 points d'apparition connus. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:939} (pas de réputation, mais nécessaire pour la suite) : commence avec l'objet {item:11668} (butin de {npc:10648} ({zone:1439}) [niv. 55, 100 %]) : clic droit dessus.",
@@ -262,7 +262,7 @@ t.guides["darnassus-exalte/quetes-03"] = (function() return {
 ["{quest:5713} (+100 reputation): escort: talk to the character and protect them to the end."]="{quest:5713} (+100 réputation) : escorte : parlez au personnage et protégez-le jusqu’au bout.",
 } end)()
 t.guides["darnassus-exalte/quetes-04"] = (function() return {
-["Quests 04/20 - Kalimdor: {zone:1440}, {zone:2482}"]="Quêtes 04/20 - Kalimdor : {zone:1440}, {zone:2482}",
+["{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 rep"]="{faction:69} 04/20 · {zone:1440}, {zone:2482} · +3169 rép.",
 ["About 3169 base {faction:69} reputation."]="Environ 3169 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:967} (+75 reputation): {npc:3663}: {quest:967}, if you still carry it from {zone:1439}\n{quest:970}: +100 reputation.\n{quest:1010}: +50 reputation."]="Rendez et prenez les quêtes : +75 réputation {faction:69}.\n{quest:967} (+75 réputation) : {npc:3663} : {quest:967}, si vous l'avez encore depuis {zone:1439}\n{quest:970} : +100 réputation.\n{quest:1010} : +50 réputation.",
 ["Turn in the quests: +200 {faction:69} reputation.\n{quest:5321}: +100 reputation.\n{quest:5713}: +100 reputation."]="Rendez les quêtes : +200 réputation {faction:69}.\n{quest:5321} : +100 réputation.\n{quest:5713} : +100 réputation.",
@@ -353,7 +353,7 @@ t.guides["darnassus-exalte/quetes-04"] = (function() return {
 ["Turn in and accept the quests: +200 {faction:69} reputation.\n{quest:1022}: +100 reputation.\n{quest:1031} (+100 reputation): {npc:3901}: the {item:5461}\n{quest:1032}: +100 reputation.\n{quest:1037}: +25 reputation."]="Rendez et prenez les quêtes : +200 réputation {faction:69}.\n{quest:1022} : +100 réputation.\n{quest:1031} (+100 réputation) : {npc:3901} : {item:5461}\n{quest:1032} : +100 réputation.\n{quest:1037} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-05"] = (function() return {
-["Quests 05/20 - Kalimdor: {zone:1444}, {zone:1440}"]="Quêtes 05/20 - Kalimdor : {zone:1444}, {zone:1440}",
+["{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 rep"]="{faction:69} 05/20 · {zone:1444}, {zone:1440} · +2538 rép.",
 ["About 2538 base {faction:69} reputation."]="Environ 2538 points de réputation {faction:69} de base.",
 ["Fly to {zone:1442}"]="Vol vers {zone:1442}",
 ["Take the flight from {zone:1440} to {zone:1442}: about 5 min faster than the road."]="Prenez le vol de {zone:1440} à {zone:1442} : environ 5 min de moins que par la route.",
@@ -441,7 +441,7 @@ t.guides["darnassus-exalte/quetes-05"] = (function() return {
 ["Turn in and accept the quests: +175 {faction:69} reputation.\n{quest:4281} (+75 reputation): {npc:4048} walks around {area:489}: look inside the circle on the map\n{quest:1059}: +100 reputation.\n{quest:98155}: +25 reputation."]="Rendez et prenez les quêtes : +175 réputation {faction:69}.\n{quest:4281} (+75 réputation) : {npc:4048} se promène autour de {area:489} : cherchez dans le cercle sur la carte\n{quest:1059} : +100 réputation.\n{quest:98155} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-06"] = (function() return {
-["Quests 06/20 - Kalimdor: {zone:1447}, {zone:1439}"]="Quêtes 06/20 - Kalimdor : {zone:1447}, {zone:1439}",
+["{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 rep"]="{faction:69} 06/20 · {zone:1447}, {zone:1439} · +3986 rép.",
 ["About 3986 base {faction:69} reputation."]="Environ 3986 points de réputation {faction:69} de base.",
 ["{quest:98155} (+25 reputation): 5 × {item:279472}: dropped by {npc:4249} ({zone:1441}) [lvl 28-29, 33%]."]="{quest:98155} (+25 réputation) : 5 × {item:279472} : butin de {npc:4249} ({zone:1441}) [niv. 28-29, 33 %].",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:98155}: +25 reputation.\n{quest:98156}: +25 reputation."]="Rendez et prenez les quêtes : +25 réputation {faction:69}.\n{quest:98155} : +25 réputation.\n{quest:98156} : +25 réputation.",
@@ -523,7 +523,7 @@ t.guides["darnassus-exalte/quetes-06"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:741}: +18.75 reputation.\n{quest:942}: +25 reputation."]="Rendez et prenez les quêtes : +18.75 réputation {faction:69}.\n{quest:741} : +18.75 réputation.\n{quest:942} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-07"] = (function() return {
-["Quests 07/20 - Eastern Kingdoms: {zone:1437}, {zone:1455}"]="Quêtes 07/20 - Royaumes de l'Est : {zone:1437}, {zone:1455}",
+["{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 rep"]="{faction:69} 07/20 · {zone:1437}, {zone:1455} · +965 rép.",
 ["About 965 base {faction:69} reputation."]="Environ 965 points de réputation {faction:69} de base.",
 ["Accept the quests.\nSINGLE SPAWN: {npc:5833} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:3181} (+37.5 reputation): starts from the item {item:10000} (dropped by {npc:5833} ({zone:1427}) [lvl 48, elite, 100%]): right-click it.\n{quest:3181}: elite enemies, a group is recommended."]="Prenez les quêtes.\nMONSTRE UNIQUE : {npc:5833} n'a qu'un seul point d'apparition connu. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:3181} (+37.5 réputation) : commence avec l'objet {item:10000} (butin de {npc:5833} ({zone:1427}) [niv. 48, élite, 100 %]) : clic droit dessus.\n{quest:3181} : monstres élites, groupe conseillé.",
 ["Accept the quests.\n{quest:3367}: +25 reputation.\n{quest:3367}: Keep Dorius alive while he walks north-east to Dustfire Valley. When it is over, read the Singed Letter he leaves on the road."]="Prenez les quêtes.\n{quest:3367} : +25 réputation.\n{quest:3367} : Gardez Dorius en vie pendant qu'il marche vers le nord-est jusqu'à la vallée de Dustfire. À la fin, lisez la Lettre roussie qu'il laisse sur la route.",
@@ -604,7 +604,7 @@ t.guides["darnassus-exalte/quetes-07"] = (function() return {
 ["Turn in and accept the quests: +27.5 {faction:69} reputation.\n{quest:3368}: +25 reputation.\n{quest:3371}: +25 reputation.\n{quest:707}: +6.25 reputation.\n{quest:98313}: +2.5 reputation."]="Rendez et prenez les quêtes : +27.5 réputation {faction:69}.\n{quest:3368} : +25 réputation.\n{quest:3371} : +25 réputation.\n{quest:707} : +6.25 réputation.\n{quest:98313} : +2.5 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-08"] = (function() return {
-["Quests 08/20 - Eastern Kingdoms: {zone:1432}, {zone:1418}"]="Quêtes 08/20 - Royaumes de l'Est : {zone:1432}, {zone:1418}",
+["{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 rep"]="{faction:69} 08/20 · {zone:1432}, {zone:1418} · +734 rép.",
 ["About 734 base {faction:69} reputation."]="Environ 734 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:97017}: +6.25 reputation.\n{quest:99210}: +6.25 reputation.\n{quest:97018}: +6.25 reputation.\n{quest:99209}: +6.25 reputation."]="Rendez et prenez les quêtes : +12.5 réputation {faction:69}.\n{quest:97017} : +6.25 réputation.\n{quest:99210} : +6.25 réputation.\n{quest:97018} : +6.25 réputation.\n{quest:99209} : +6.25 réputation.",
 ["{quest:99210} (+6.25 reputation): talk to {npc:276783}.\n{quest:97017} (+6.25 reputation): talk to {npc:267475}.\n{quest:99210} (+6.25 reputation): talk to {npc:276737}.\n{quest:97017} (+6.25 reputation): talk to {npc:267473}."]="{quest:99210} (+6.25 réputation) : parlez à {npc:276783}.\n{quest:97017} (+6.25 réputation) : parlez à {npc:267475}.\n{quest:99210} (+6.25 réputation) : parlez à {npc:276737}.\n{quest:97017} (+6.25 réputation) : parlez à {npc:267473}.",
@@ -684,7 +684,7 @@ t.guides["darnassus-exalte/quetes-08"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:706}: +25 reputation.\n{quest:733}: +25 reputation."]="Rendez les quêtes : +50 réputation {faction:69}.\n{quest:706} : +25 réputation.\n{quest:733} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-09"] = (function() return {
-["Quests 09/20 - Eastern Kingdoms: {zone:1432}, {zone:2548}"]="Quêtes 09/20 - Royaumes de l'Est : {zone:1432}, {zone:2548}",
+["{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 rep"]="{faction:69} 09/20 · {zone:1432}, {zone:2548} · +790 rép.",
 ["About 790 base {faction:69} reputation."]="Environ 790 points de réputation {faction:69} de base.",
 ["SINGLE SPAWN: {npc:1206} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1206} [lvl 16].\nSINGLE SPAWN: {npc:1205} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1205} [lvl 17].\nSINGLE SPAWN: {npc:1207} has only one known spawn point. If it is missing, it was probably just killed: wait for it to respawn, or skip this step and come back later.\n{quest:217} (+37.5 reputation): kill 1 × {npc:1207} [lvl 16]."]="MONSTRE UNIQUE : {npc:1206} n'a qu'un seul point d'apparition connu. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:217} (+37.5 réputation) : tuez 1 × {npc:1206} [niv. 16].\nMONSTRE UNIQUE : {npc:1205} n'a qu'un seul point d'apparition connu. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:217} (+37.5 réputation) : tuez 1 × {npc:1205} [niv. 17].\nMONSTRE UNIQUE : {npc:1207} n'a qu'un seul point d'apparition connu. S'il est absent, il vient sans doute d'être tué : attendez sa réapparition, ou passez l'étape et revenez plus tard.\n{quest:217} (+37.5 réputation) : tuez 1 × {npc:1207} [niv. 16].",
 ["Turn in the quests: +37.5 {faction:69} reputation.\n{quest:217}: +37.5 reputation."]="Rendez les quêtes : +37.5 réputation {faction:69}.\n{quest:217} : +37.5 réputation.",
@@ -768,7 +768,7 @@ t.guides["darnassus-exalte/quetes-09"] = (function() return {
 ["{quest:1618} (+25 reputation): 4 × {item:6214}: crafted with Blacksmithing 40 from 12 {item:2840} + 2 {item:2880} (Classic materials, check your profession window), or at the auction house.\n{quest:1618} (+25 reputation): 4 × {item:2857}: crafted with Blacksmithing 45 from 10 {item:2840} (Classic materials, check your profession window), or at the auction house."]="{quest:1618} (+25 réputation) : 4 × {item:6214} : fabriqué en Forge 40 avec 12 {item:2840} + 2 {item:2880} (composants de Classic, à vérifier dans la fenêtre de métier), ou à l'hôtel des ventes.\n{quest:1618} (+25 réputation) : 4 × {item:2857} : fabriqué en Forge 45 avec 10 {item:2840} (composants de Classic, à vérifier dans la fenêtre de métier), ou à l'hôtel des ventes.",
 } end)()
 t.guides["darnassus-exalte/quetes-10"] = (function() return {
-["Quests 10/20 - Eastern Kingdoms: {zone:1433}, {zone:1431}"]="Quêtes 10/20 - Royaumes de l'Est : {zone:1433}, {zone:1431}",
+["{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 rep"]="{faction:69} 10/20 · {zone:1433}, {zone:1431} · +825 rép.",
 ["About 825 base {faction:69} reputation."]="Environ 825 points de réputation {faction:69} de base.",
 ["Fly to {zone:1428}"]="Vol vers {zone:1428}",
 ["Take the flight from {zone:1453} to {zone:1428}: about 3 min faster than the road."]="Prenez le vol de {zone:1453} à {zone:1428} : environ 3 min de moins que par la route.",
@@ -857,7 +857,7 @@ t.guides["darnassus-exalte/quetes-10"] = (function() return {
 ["Turn in and accept the quests: +18.75 {faction:69} reputation.\n{quest:154} (no reputation, but needed for later quests): Inside\n{quest:157}: no reputation, but needed for later quests.\n{quest:56}: +18.75 reputation.\n{quest:57}: +25 reputation."]="Rendez et prenez les quêtes : +18.75 réputation {faction:69}.\n{quest:154} (pas de réputation, mais nécessaire pour la suite) : À l'intérieur\n{quest:157} : pas de réputation, mais nécessaire pour la suite.\n{quest:56} : +18.75 réputation.\n{quest:57} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-11"] = (function() return {
-["Quests 11/20 - Eastern Kingdoms: {zone:1453}, {zone:1429}"]="Quêtes 11/20 - Royaumes de l'Est : {zone:1453}, {zone:1429}",
+["{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 rep"]="{faction:69} 11/20 · {zone:1453}, {zone:1429} · +771 rép.",
 ["About 771 base {faction:69} reputation."]="Environ 771 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:249}: +37.5 reputation.\n{quest:249}: elite enemies, a group is recommended."]="Prenez les quêtes.\n{quest:249} : +37.5 réputation.\n{quest:249} : monstres élites, groupe conseillé.",
 ["Turn in and accept the quests: +6.25 {faction:69} reputation.\n{quest:69}: +6.25 reputation.\n{quest:70}: +18.75 reputation."]="Rendez et prenez les quêtes : +6.25 réputation {faction:69}.\n{quest:69} : +6.25 réputation.\n{quest:70} : +18.75 réputation.",
@@ -942,7 +942,7 @@ t.guides["darnassus-exalte/quetes-11"] = (function() return {
 ["{quest:555} (+25 reputation): 10 × {item:3712}: dropped by {npc:2505} ({zone:1425}) [lvl 49-50, 40%]; {npc:8213} ({zone:1425}) [RARE, lvl 51, 38%]; {npc:14123} ({zone:1446}) [lvl 42-43, 43%]."]="{quest:555} (+25 réputation) : 10 × {item:3712} : butin de {npc:2505} ({zone:1425}) [niv. 49-50, 40 %] ; {npc:8213} ({zone:1425}) [RARE, niv. 51, 38 %] ; {npc:14123} ({zone:1446}) [niv. 42-43, 43 %].",
 } end)()
 t.guides["darnassus-exalte/quetes-12"] = (function() return {
-["Quests 12/20 - Eastern Kingdoms: {zone:1422}, {zone:1417}"]="Quêtes 12/20 - Royaumes de l'Est : {zone:1422}, {zone:1417}",
+["{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 rep"]="{faction:69} 12/20 · {zone:1422}, {zone:1417} · +895 rép.",
 ["About 895 base {faction:69} reputation."]="Environ 895 points de réputation {faction:69} de base.",
 ["{quest:691} (+37.5 reputation): 1 × {item:5040}: dropped by {npc:2557} ({zone:1417}) [lvl 35-36, 24%]. {item:5040}; below ground\n{quest:691} (+37.5 reputation): 4 × {item:4522}: dropped by {npc:2555} ({zone:1417}) [lvl 33-34, 22%]."]="{quest:691} (+37.5 réputation) : 1 × {item:5040} : butin de {npc:2557} ({zone:1417}) [niv. 35-36, 24 %]. {item:5040} ; sous terre\n{quest:691} (+37.5 réputation) : 4 × {item:4522} : butin de {npc:2555} ({zone:1417}) [niv. 33-34, 22 %].",
 ["{quest:691} (+37.5 reputation): 10 × {item:4503}: dropped by {npc:2552} ({zone:1417}) [lvl 30-31, 46%]; {npc:2553} ({zone:1417}) [lvl 31-32, 46%]; {npc:2554} ({zone:1417}) [lvl 32-33, 24%]."]="{quest:691} (+37.5 réputation) : 10 × {item:4503} : butin de {npc:2552} ({zone:1417}) [niv. 30-31, 46 %] ; {npc:2553} ({zone:1417}) [niv. 31-32, 46 %] ; {npc:2554} ({zone:1417}) [niv. 32-33, 24 %].",
@@ -1026,7 +1026,7 @@ t.guides["darnassus-exalte/quetes-12"] = (function() return {
 ["Turn in and accept the quests: +12.5 {faction:69} reputation.\n{quest:5223}: +12.5 reputation.\n{quest:5225}: +25 reputation."]="Rendez et prenez les quêtes : +12.5 réputation {faction:69}.\n{quest:5223} : +12.5 réputation.\n{quest:5225} : +25 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-13"] = (function() return {
-["Quests 13/20 - Eastern Kingdoms: {zone:1431}, {zone:1453}"]="Quêtes 13/20 - Royaumes de l'Est : {zone:1431}, {zone:1453}",
+["{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 rep"]="{faction:69} 13/20 · {zone:1431}, {zone:1453} · +1208 rép.",
 ["About 1208 base {faction:69} reputation."]="Environ 1208 points de réputation {faction:69} de base.",
 ["Fly to {zone:1425}"]="Vol vers {zone:1425}",
 ["Take the flight from {zone:1422} to {zone:1425}: about 2 min faster than the road."]="Prenez le vol de {zone:1422} à {zone:1425} : environ 2 min de moins que par la route.",
@@ -1118,7 +1118,7 @@ t.guides["darnassus-exalte/quetes-13"] = (function() return {
 ["{quest:116} (+25 reputation): 1 × {item:1942}: sold by {npc:274} ({zone:1431}) 12s 65c."]="{quest:116} (+25 réputation) : 1 × {item:1942} : vendu par {npc:274} ({zone:1431}) 12 pa 65 pc.",
 } end)()
 t.guides["darnassus-exalte/quetes-14"] = (function() return {
-["Quests 14/20 - Eastern Kingdoms: {zone:1431}, {zone:1434}"]="Quêtes 14/20 - Royaumes de l'Est : {zone:1431}, {zone:1434}",
+["{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 rep"]="{faction:69} 14/20 · {zone:1431}, {zone:1434} · +938 rép.",
 ["About 938 base {faction:69} reputation."]="Environ 938 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:347}: +12.5 reputation.\n{quest:126} (+25 reputation): {npc:415}, by the road at the north end of the bridge"]="Prenez les quêtes.\n{quest:347} : +12.5 réputation.\n{quest:126} (+25 réputation) : {npc:415}, au bord de la route, au bout nord du pont",
 ["Turn in and accept the quests: +31.25 {faction:69} reputation.\n{quest:146}: +6.25 reputation.\n{quest:4223}: no reputation, but needed for later quests.\n{quest:150}: +25 reputation."]="Rendez et prenez les quêtes : +31.25 réputation {faction:69}.\n{quest:146} : +6.25 réputation.\n{quest:4223} : pas de réputation, mais nécessaire pour la suite.\n{quest:150} : +25 réputation.",
@@ -1206,7 +1206,7 @@ t.guides["darnassus-exalte/quetes-14"] = (function() return {
 ["{quest:1244} (no reputation, but needed for later quests): 1 × {item:5947}: gathered from {object:21052}. {item:5947}; inside"]="{quest:1244} (pas de réputation, mais nécessaire pour la suite) : 1 × {item:5947} : à ramasser sur {object:21052}. {item:5947} ; à l'intérieur",
 } end)()
 t.guides["darnassus-exalte/quetes-15"] = (function() return {
-["Quests 15/20 - Eastern Kingdoms: {zone:1453}, {zone:1434}"]="Quêtes 15/20 - Royaumes de l'Est : {zone:1453}, {zone:1434}",
+["{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 rep"]="{faction:69} 15/20 · {zone:1453}, {zone:1434} · +650 rép.",
 ["About 650 base {faction:69} reputation."]="Environ 650 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:202}: +25 reputation.\n{quest:205}: +25 reputation.\n{quest:95786} (+25 reputation): {npc:739}: the {area:301} report bundle for {npc:2277} in {area:271}, on the {zone:1418} & {zone:1425} guide: keep it\n{quest:206}: +37.5 reputation.\n{quest:206}: elite enemies, a group is recommended."]="Rendez et prenez les quêtes : +50 réputation {faction:69}.\n{quest:202} : +25 réputation.\n{quest:205} : +25 réputation.\n{quest:95786} (+25 réputation) : {npc:739} : le paquet de rapports de la {area:301} pour {npc:2277} à {area:271}, sur le guide {zone:1418} et {zone:1425} : gardez-la\n{quest:206} : +37.5 réputation.\n{quest:206} : monstres élites, groupe conseillé.",
 ["{quest:1043} (+25 reputation): click {object:19030}.\n{quest:222} (+18.75 reputation): kill 8 × {npc:920} [lvl 30-31].\n{quest:222} (+18.75 reputation): kill 8 × {npc:206} [lvl 29-30]."]="{quest:1043} (+25 réputation) : cliquez sur {object:19030}.\n{quest:222} (+18.75 réputation) : tuez 8 × {npc:920} [niv. 30-31].\n{quest:222} (+18.75 réputation) : tuez 8 × {npc:206} [niv. 29-30].",
@@ -1263,7 +1263,7 @@ t.guides["darnassus-exalte/quetes-15"] = (function() return {
 ["Turn in and accept the quests.\n{quest:601} (no reputation, but needed for later quests): {npc:2496}, upstairs in the tavern\n{quest:602} (+12.5 reputation): For Archmage Ansirem in {zone:1416}"]="Rendez et prenez les quêtes.\n{quest:601} (pas de réputation, mais nécessaire pour la suite) : {npc:2496}, à l'étage de la taverne\n{quest:602} (+12.5 réputation) : Pour l'archimage Ansirem dans {zone:1416}",
 } end)()
 t.guides["darnassus-exalte/quetes-16"] = (function() return {
-["Quests 16/20 - Kalimdor: {zone:1443}, {zone:1445}"]="Quêtes 16/20 - Kalimdor : {zone:1443}, {zone:1445}",
+["{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 rep"]="{faction:69} 16/20 · {zone:1443}, {zone:1445} · +1562 rép.",
 ["About 1562 base {faction:69} reputation."]="Environ 1562 points de réputation {faction:69} de base.",
 ["{quest:93963} (+175 reputation): talk to {npc:7999}."]="{quest:93963} (+175 réputation) : parlez à {npc:7999}.",
 ["Accept the quests.\n{quest:4510}: +200 reputation."]="Prenez les quêtes.\n{quest:4510} : +200 réputation.",
@@ -1328,7 +1328,7 @@ t.guides["darnassus-exalte/quetes-16"] = (function() return {
 ["{quest:1452} (no reputation, but needed for later quests): 3 × {item:6257}: dropped by {npc:5429} ({zone:1446}) [lvl 43-45, 31%]; {npc:5428} ({zone:1446}) [lvl 41-43, 29%]; {npc:5430} ({zone:1446}) [lvl 47-49, 27%]."]="{quest:1452} (pas de réputation, mais nécessaire pour la suite) : 3 × {item:6257} : butin de {npc:5429} ({zone:1446}) [niv. 43-45, 31 %] ; {npc:5428} ({zone:1446}) [niv. 41-43, 29 %] ; {npc:5430} ({zone:1446}) [niv. 47-49, 27 %].",
 } end)()
 t.guides["darnassus-exalte/quetes-17"] = (function() return {
-["Quests 17/20 - Eastern Kingdoms: {zone:1455}, {zone:1427}"]="Quêtes 17/20 - Royaumes de l'Est : {zone:1455}, {zone:1427}",
+["{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 rep"]="{faction:69} 17/20 · {zone:1455}, {zone:1427} · +206 rép.",
 ["About 206 base {faction:69} reputation."]="Environ 206 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5246}: +25 reputation.\n{quest:5247}: +25 reputation.\n{quest:5247}: elite enemies, a group is recommended."]="Rendez et prenez les quêtes : +25 réputation {faction:69}.\n{quest:5246} : +25 réputation.\n{quest:5247} : +25 réputation.\n{quest:5247} : monstres élites, groupe conseillé.",
 ["{quest:5247} (+25 reputation): 5 × {item:11562}: given by the quest {quest:4381}."]="{quest:5247} (+25 réputation) : 5 × {item:11562} : donné par la quête {quest:4381}.",
@@ -1351,7 +1351,7 @@ t.guides["darnassus-exalte/quetes-17"] = (function() return {
 ["{quest:1258} (+25 reputation): 12 × {item:5938}: dropped by {npc:922} ({zone:1435}) [lvl 40-41, 98%]; {npc:1088} ({zone:1415}) [lvl 42-44, 98%]. {item:5938}, from the Silt Crawlers"]="{quest:1258} (+25 réputation) : 12 × {item:5938} : butin de {npc:922} ({zone:1435}) [niv. 40-41, 98 %] ; {npc:1088} ({zone:1415}) [niv. 42-44, 98 %]. {item:5938}, sur les Clampants des vases",
 } end)()
 t.guides["darnassus-exalte/quetes-18"] = (function() return {
-["Quests 18/20 - Kalimdor: {zone:1444}, {zone:1445}"]="Quêtes 18/20 - Kalimdor : {zone:1444}, {zone:1445}",
+["{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 rep"]="{faction:69} 18/20 · {zone:1444}, {zone:1445} · +650 rép.",
 ["About 650 base {faction:69} reputation."]="Environ 650 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +75 {faction:69} reputation.\n{quest:2943}: +75 reputation.\n{quest:2879}: +100 reputation."]="Rendez et prenez les quêtes : +75 réputation {faction:69}.\n{quest:2943} : +75 réputation.\n{quest:2879} : +100 réputation.",
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:3791}: +100 reputation."]="Rendez les quêtes : +100 réputation {faction:69}.\n{quest:3791} : +100 réputation.",
@@ -1376,7 +1376,7 @@ t.guides["darnassus-exalte/quetes-18"] = (function() return {
 ["Turn in the quests: +218.75 {faction:69} reputation.\n{quest:1324}: +18.75 reputation.\n{quest:1267}: +200 reputation."]="Rendez les quêtes : +218.75 réputation {faction:69}.\n{quest:1324} : +18.75 réputation.\n{quest:1267} : +200 réputation.",
 } end)()
 t.guides["darnassus-exalte/quetes-19"] = (function() return {
-["Quests 19/20 - Eastern Kingdoms: {zone:1424}, {zone:1453}"]="Quêtes 19/20 - Royaumes de l'Est : {zone:1424}, {zone:1453}",
+["{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 rep"]="{faction:69} 19/20 · {zone:1424}, {zone:1453} · +544 rép.",
 ["About 544 base {faction:69} reputation."]="Environ 544 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +25 {faction:69} reputation.\n{quest:5247}: +25 reputation.\n{quest:5248}: +25 reputation."]="Rendez et prenez les quêtes : +25 réputation {faction:69}.\n{quest:5247} : +25 réputation.\n{quest:5248} : +25 réputation.",
 ["Turn in and accept the quests.\n{quest:1452}: no reputation, but needed for later quests.\n{quest:1469}: +18.75 reputation."]="Rendez et prenez les quêtes.\n{quest:1452} : pas de réputation, mais nécessaire pour la suite.\n{quest:1469} : +18.75 réputation.",
@@ -1402,7 +1402,7 @@ t.guides["darnassus-exalte/quetes-19"] = (function() return {
 ["Turn in the quests.\n{quest:7641}: no reputation, but needed for later quests."]="Rendez les quêtes.\n{quest:7641} : pas de réputation, mais nécessaire pour la suite.",
 } end)()
 t.guides["darnassus-exalte/quetes-20"] = (function() return {
-["Quests 20/20 - Kalimdor: {zone:1452}, {zone:1457}"]="Quêtes 20/20 - Kalimdor : {zone:1452}, {zone:1457}",
+["{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 rep"]="{faction:69} 20/20 · {zone:1452}, {zone:1457} · +1285 rép.",
 ["About 1285 base {faction:69} reputation."]="Environ 1285 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +100 {faction:69} reputation.\n{quest:978}: +100 reputation.\n{quest:979}: +50 reputation."]="Rendez et prenez les quêtes : +100 réputation {faction:69}.\n{quest:978} : +100 réputation.\n{quest:979} : +50 réputation.",
 ["Turn in and accept the quests: +50 {faction:69} reputation.\n{quest:979}: +50 reputation.\n{quest:4901}: +75 reputation."]="Rendez et prenez les quêtes : +50 réputation {faction:69}.\n{quest:979} : +50 réputation.\n{quest:4901} : +75 réputation.",
@@ -1416,7 +1416,7 @@ t.guides["darnassus-exalte/quetes-20"] = (function() return {
 ["Turn in the quests: +350 {faction:69} reputation.\n{quest:3378}: +150 reputation.\n{quest:1081}: +200 reputation."]="Rendez les quêtes : +350 réputation {faction:69}.\n{quest:3378} : +150 réputation.\n{quest:1081} : +200 réputation.",
 } end)()
 t.guides["darnassus-exalte/donjons-01"] = (function() return {
-["Dungeons 01/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Donjons 01/6 - Royaumes de l'Est : {zone:1453}, {zone:1455}",
+["{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 rep"]="{faction:69} 1/6 · {zone:1453}, {zone:1455} · +12 rép.",
 ["About 12 base {faction:69} reputation."]="Environ 12 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:2991}: +37.5 reputation.\n{quest:2991}: dungeon objective, a group is needed."]="Prenez les quêtes.\n{quest:2991} : +37.5 réputation.\n{quest:2991} : objectif en donjon, groupe nécessaire.",
 ["Fly to {zone:1431}"]="Vol vers {zone:1431}",
@@ -1450,7 +1450,7 @@ t.guides["darnassus-exalte/donjons-01"] = (function() return {
 ["{quest:7642} (+25 reputation): 5 × {item:13180}: gathered from {object:176224}, {object:181085}. Stratholme Supply Crates, inside"]="{quest:7642} (+25 réputation) : 5 × {item:13180} : à ramasser sur {object:176224}, {object:181085}. Caisses de fournitures de Stratholme, à l'intérieur",
 } end)()
 t.guides["darnassus-exalte/donjons-02"] = (function() return {
-["Dungeons 02/6 - Kalimdor: {zone:1413}, {zone:1457}"]="Donjons 02/6 - Kalimdor : {zone:1413}, {zone:1457}",
+["{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 rep"]="{faction:69} 2/6 · {zone:1413}, {zone:1457} · +1088 rép.",
 ["About 1088 base {faction:69} reputation."]="Environ 1088 points de réputation {faction:69} de base.",
 ["{quest:2991} (+37.5 reputation): 1 × {item:9471}: dropped by {npc:7796} [lvl 46, elite, 100%]."]="{quest:2991} (+37.5 réputation) : 1 × {item:9471} : butin de {npc:7796} [niv. 46, élite, 100 %].",
 ["Fly to {zone:1449}"]="Vol vers {zone:1449}",
@@ -1491,7 +1491,7 @@ t.guides["darnassus-exalte/donjons-02"] = (function() return {
 ["Turn in the quests: +150 {faction:69} reputation.\n{quest:92344}: +150 reputation."]="Rendez les quêtes : +150 réputation {faction:69}.\n{quest:92344} : +150 réputation.",
 } end)()
 t.guides["darnassus-exalte/donjons-03"] = (function() return {
-["Dungeons 03/6 - Eastern Kingdoms: {zone:1453}, {zone:1427}"]="Donjons 03/6 - Royaumes de l'Est : {zone:1453}, {zone:1427}",
+["{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 rep"]="{faction:69} 3/6 · {zone:1453}, {zone:1427} · +1394 rép.",
 ["About 1394 base {faction:69} reputation."]="Environ 1394 points de réputation {faction:69} de base.",
 ["Turn in and accept the quests: +37.5 {faction:69} reputation.\n{quest:2991}: +37.5 reputation.\n{quest:2992}: +6.25 reputation."]="Rendez et prenez les quêtes : +37.5 réputation {faction:69}.\n{quest:2991} : +37.5 réputation.\n{quest:2992} : +6.25 réputation.",
 ["{quest:2992} (+6.25 reputation): talk to {npc:8022}."]="{quest:2992} (+6.25 réputation) : parlez à {npc:8022}.",
@@ -1575,7 +1575,7 @@ t.guides["darnassus-exalte/donjons-03"] = (function() return {
 ["{quest:2928} (+25 reputation): 24 × {item:9309}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 48%]; {npc:6207} [lvl 25-27, 63%]; {npc:7603} [lvl 28-29, 62%].\n{quest:2922} (+37.5 reputation): 1 × {item:9277}: dropped by {npc:6231} ({zone:1415}) [lvl 26, elite, 100%]."]="{quest:2928} (+25 réputation) : 24 × {item:9309} : butin de {npc:6231} ({zone:1415}) [niv. 26, élite, 48 %] ; {npc:6207} [niv. 25-27, 63 %] ; {npc:7603} [niv. 28-29, 62 %].\n{quest:2922} (+37.5 réputation) : 1 × {item:9277} : butin de {npc:6231} ({zone:1415}) [niv. 26, élite, 100 %].",
 } end)()
 t.guides["darnassus-exalte/donjons-04"] = (function() return {
-["Dungeons 04/6 - Eastern Kingdoms: {zone:1455}, {zone:1418}"]="Donjons 04/6 - Royaumes de l'Est : {zone:1455}, {zone:1418}",
+["{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 rep"]="{faction:69} 4/6 · {zone:1455}, {zone:1418} · +771 rép.",
 ["About 771 base {faction:69} reputation."]="Environ 771 points de réputation {faction:69} de base.",
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:2199}: +18.75 reputation."]="Rendez les quêtes : +18.75 réputation {faction:69}.\n{quest:2199} : +18.75 réputation.",
 ["Accept the quests.\n{quest:2200}: +18.75 reputation.\n{quest:2200}: dungeon objective, a group is needed."]="Prenez les quêtes.\n{quest:2200} : +18.75 réputation.\n{quest:2200} : objectif en donjon, groupe nécessaire.",
@@ -1616,7 +1616,7 @@ t.guides["darnassus-exalte/donjons-04"] = (function() return {
 ["Turn in the quests: +18.75 {faction:69} reputation.\n{quest:95798}: +18.75 reputation."]="Rendez les quêtes : +18.75 réputation {faction:69}.\n{quest:95798} : +18.75 réputation.",
 } end)()
 t.guides["darnassus-exalte/donjons-05"] = (function() return {
-["Dungeons 05/6 - Kalimdor: {zone:1444}, {zone:1446}"]="Donjons 05/6 - Kalimdor : {zone:1444}, {zone:1446}",
+["{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 rep"]="{faction:69} 5/6 · {zone:1444}, {zone:1446} · +281 rép.",
 ["About 281 base {faction:69} reputation."]="Environ 281 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:7488}: +150 reputation.\n{quest:7488}: dungeon objective, a group is needed."]="Prenez les quêtes.\n{quest:7488} : +150 réputation.\n{quest:7488} : objectif en donjon, groupe nécessaire.",
 ["{quest:7488} (+150 reputation): 1 × {item:18426}: dropped by {npc:14327} [lvl 57, elite, 100%]."]="{quest:7488} (+150 réputation) : 1 × {item:18426} : butin de {npc:14327} [niv. 57, élite, 100 %].",
@@ -1635,7 +1635,7 @@ t.guides["darnassus-exalte/donjons-05"] = (function() return {
 ["Turn in and accept the quests.\n{quest:2954}: no reputation, but needed for later quests.\n{quest:2977}: +2.5 reputation.\n{quest:2977}: elite enemies, a group is recommended."]="Rendez et prenez les quêtes.\n{quest:2954} : pas de réputation, mais nécessaire pour la suite.\n{quest:2977} : +2.5 réputation.\n{quest:2977} : monstres élites, groupe conseillé.",
 } end)()
 t.guides["darnassus-exalte/donjons-06"] = (function() return {
-["Dungeons 06/6 - Eastern Kingdoms: {zone:1453}, {zone:1455}"]="Donjons 06/6 - Royaumes de l'Est : {zone:1453}, {zone:1455}",
+["{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 rep"]="{faction:69} 6/6 · {zone:1453}, {zone:1455} · +602 rép.",
 ["About 602 base {faction:69} reputation."]="Environ 602 points de réputation {faction:69} de base.",
 ["{quest:2501} (+25 reputation): 3 × {item:7867}: dropped by {npc:2726} ({zone:1418}) [lvl 43-45, elite]."]="{quest:2501} (+25 réputation) : 3 × {item:7867} : butin de {npc:2726} ({zone:1418}) [niv. 43-45, élite].",
 ["{quest:1139} (+50 reputation): 1 × {item:5824}: gathered from {object:142088}.\n{quest:2240} (+37.5 reputation): complete the objective shown in your quest log, at the marked spot."]="{quest:1139} (+50 réputation) : 1 × {item:5824} : à ramasser sur {object:142088}.\n{quest:2240} (+37.5 réputation) : remplissez l'objectif affiché dans le journal, à l'endroit indiqué.",
@@ -1666,7 +1666,7 @@ t.guides["darnassus-exalte/donjons-06"] = (function() return {
 ["Turn in the quests: +100 {faction:69} reputation.\n{quest:99435}: +50 reputation.\n{quest:396}: +50 reputation."]="Rendez les quêtes : +100 réputation {faction:69}.\n{quest:99435} : +50 réputation.\n{quest:396} : +50 réputation.",
 } end)()
 t.guides["darnassus-exalte/jcj-01"] = (function() return {
-["PvP 01/3 - Eastern Kingdoms: {zone:1416}, {zone:1453}"]="JcJ 01/3 - Royaumes de l'Est : {zone:1416}, {zone:1453}",
+["{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 rep"]="{faction:69} 1/3 · {zone:1416}, {zone:1453} · +25 rép.",
 ["About 25 base {faction:69} reputation."]="Environ 25 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:7646}: +12.5 reputation."]="Prenez les quêtes.\n{quest:7646} : +12.5 réputation.",
 ["Fly to {zone:1455}"]="Vol vers {zone:1455}",
@@ -1678,7 +1678,7 @@ t.guides["darnassus-exalte/jcj-01"] = (function() return {
 ["Accept the quests.\n{quest:7102} (+25 reputation): destroy a tower or bunker banner, 100\n{quest:7081} (+25 reputation): {npc:13777}: assault a graveyard, 100"]="Prenez les quêtes.\n{quest:7102} (+25 réputation) : détruisez la bannière d'une tour ou d'un fortin, 100\n{quest:7081} (+25 réputation) : {npc:13777} : attaquez un cimetière, 100",
 } end)()
 t.guides["darnassus-exalte/jcj-02"] = (function() return {
-["PvP 02/3 - {zone:1459}"]="JcJ 02/3 - {zone:1459}",
+["{faction:69} 2/3 · {zone:1459} · +145 rep"]="{faction:69} 2/3 · {zone:1459} · +145 rép.",
 ["About 145 base {faction:69} reputation."]="Environ 145 points de réputation {faction:69} de base.",
 ["Accept the quests.\n{quest:7301}: +25 reputation."]="Prenez les quêtes.\n{quest:7301} : +25 réputation.",
 ["Accept the quests.\n{quest:7121}: +2.5 reputation."]="Prenez les quêtes.\n{quest:7121} : +2.5 réputation.",
@@ -1710,7 +1710,7 @@ t.guides["darnassus-exalte/jcj-02"] = (function() return {
 ["Turn in the quests: +2.5 {faction:69} reputation.\n{quest:6781}: +2.5 reputation."]="Rendez les quêtes : +2.5 réputation {faction:69}.\n{quest:6781} : +2.5 réputation.",
 } end)()
 t.guides["darnassus-exalte/jcj-03"] = (function() return {
-["PvP 03/3 - Eastern Kingdoms: {zone:1416}, {zone:1422}"]="JcJ 03/3 - Royaumes de l'Est : {zone:1416}, {zone:1422}",
+["{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 rep"]="{faction:69} 3/3 · {zone:1416}, {zone:1422} · +402 rép.",
 ["About 402 base {faction:69} reputation."]="Environ 402 points de réputation {faction:69} de base.",
 ["{quest:7646} (+12.5 reputation): 1 × {item:12800}: dropped by {npc:6146} ({zone:1447}) [lvl 54-55, elite, 0.5%]; {npc:15355} [lvl 62, elite, 0.2%]; gathered from {object:180215}, {object:181068}."]="{quest:7646} (+12.5 réputation) : 1 × {item:12800} : butin de {npc:6146} ({zone:1447}) [niv. 54-55, élite, 0.5 %] ; {npc:15355} [niv. 62, élite, 0.2 %] ; à ramasser sur {object:180215}, {object:181068}.",
 ["Fly to {zone:1453}"]="Vol vers {zone:1453}",
@@ -1739,7 +1739,7 @@ t.guides["darnassus-exalte/jcj-03"] = (function() return {
 ["Turn in the quests: +50 {faction:69} reputation.\n{quest:7647}: +50 reputation."]="Rendez les quêtes : +50 réputation {faction:69}.\n{quest:7647} : +50 réputation.",
 } end)()
 t.guides["darnassus-exalte/repetables"] = (function() return {
-["Repeatables: runecloth to Exalted"]="Répétables : étoffe runique jusqu’à Exalté",
+["{faction:69} · Runecloth to Exalted"]="{faction:69} · Étoffe runique jusqu’à Exalté",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2747}: 1 × {item:8643}: found in {item:8647}."]="Répétable, +10 réputation {faction:69} par remise. Facultatif : passez l'étape si vous n'avez pas les objets.\n{quest:2747} : 1 × {item:8643} : trouvé dans {item:8647}.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2748}: 1 × {item:8644}: found in {item:8647}."]="Répétable, +10 réputation {faction:69} par remise. Facultatif : passez l'étape si vous n'avez pas les objets.\n{quest:2748} : 1 × {item:8644} : trouvé dans {item:8647}.",
 ["Repeatable, +10 {faction:69} reputation per turn-in. Optional: skip this step if you do not have the items.\n{quest:2749}: 1 × {item:8645}: found in {item:8647}."]="Répétable, +10 réputation {faction:69} par remise. Facultatif : passez l'étape si vous n'avez pas les objets.\n{quest:2749} : 1 × {item:8645} : trouvé dans {item:8647}.",

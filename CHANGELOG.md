@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- New guide titles: number, zones and the base reputation the guide gives, for
+  example "Darnassus 05/20 · Feralas, Ashenvale · +2538 rep". The chapter is no
+  longer repeated, since the guide menu already shows it.
+
 ### Fixed
 - A flight step is now skipped when you have nothing left to do where it lands.
   For example, guide 05 sent you to Feathermoon even if only Thalanaar was left,
