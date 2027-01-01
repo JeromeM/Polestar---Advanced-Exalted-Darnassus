@@ -77,9 +77,11 @@ def sources(it,g={}):
     return M('semi').join(o)
 SPELLS={97979:[(1259799,"Elune's Light"),(20580,'Shadowmeld')]}   # objectif = lancer ces sorts
 HAND=(11040,6717,13755)
-for i in(11022,11018,11020,11024):tok('item',i)
+for i in(11022,11018,11020,11024,11040):tok('item',i)
+for i in(4217,7879):tok('npc',i)
+GROW=(3785,3791)   # fibres d'aurore : 10 par quête, une plantation toutes les 10 min (voir growing et Planting.lua)
 def detail(q,g):   # texte d'un but, sans le nom de la quête
-    t=g['t'];n=g.get('count') or 1;en=g.get('note');nt=X(en);s=''
+    t=g['t'];n=g.get('count') or 1;en=g.get('note');nt=X(en) if g.get('item')!=11040 else None;s=''
     if t=='kill' and g.get('npc') and tok('npc',g['npc'],g.get('target')):
         r=C('Npc',g['npc']) or {};s=M('kill',n,tok('npc',g['npc']))+(where(r) if r.get('instance') and not r.get('spawns') else '')+(f" [{lvl(r)}]" if lvl(r) else '')
     elif t=='kill':s=M('kill',n,X(g['target']))
@@ -161,6 +163,8 @@ def steps(ch):
             cur['goals'].append({**{k:g[k] for k in('map','x','y','z','f','only') if k in g},'t':'task','text':M('taskrare',tok('npc',g0['startFrom'][1]['npc'])) if LUCK[q]=='rare' else M('taskluck'),'either':True})
             cur['notes'].insert(0,(M('optrare',tok('item',g0['startFrom'][0]),tok('npc',g0['startFrom'][1]['npc'])) if LUCK[q]=='rare' else M('optluck'))+M('sequel'))
         if g0.get('ah') or ah:d=(d or '')+M('ah')
+        if q in GROW and g['t']=='accept':d=(d or '')+('\n' if d else '')+tok('item',11040)+M('colon')+M('h11040')+DOT()+' '+M('growhow')
+        if q==3764 and g['t']=='collect':d=(d or '')+'\n'+M('soilx')
         if d and d not in cur['notes']:cur['notes'].append(d)
         if g['t']=='accept':
             if o.get('how'):cur['notes'].append(qt+M('colon')+X(o['how']))
@@ -230,6 +234,22 @@ def stop(S,later,gid,i):
     if o['t']=='accept':w.append(dict(k='onquest',q=[q],neg=True))
     elif o['t']!='turnin':w.append(dict(k='complete',q=q,neg=True))
     return [x for x in s.get('when') or [] if x not in w]+w
+def growing(guides):
+    """Fibres d'aurore (3785, 3791) : la sacoche ne sert qu'une fois toutes les 10 min, donc on continue le guide en plantant. Étapes ajoutées après les vols
+    (elles ne comptent pas dans flights.json) : achat si quelque chose manque, humus à Un'Goro, rappel « en chemin », rendu anticipé si la quête est prête."""
+    Gq={g['id'].split('-')[-1]:g for g in guides if '/quetes-' in g['id']}
+    at=lambda g,q,t:next(n for n,s in enumerate(g['steps']) if any(o.get('quest')==q and o['t']==t for o in s['goals']))
+    it=lambda i:dict(item=i,itemName=C('Item',i)['name']);on=lambda *q:dict(k='onquest',q=list(q));T=lambda q,t:next(clean(q,o) for o in A[q]['goals'] if o['t']==t)
+    where=lambda q:{k:v for k,v in T(q,'turnin').items() if k in('npc','npcName','map','x','y','z')}
+    along=lambda *q:dict(title=M('growt'),along=True,when=[on(*q)],goals=[dict(t='use',**it(11020)),dict(t='collect',count=10,**it(11040))])
+    for q,seeds,text in((3785,1,'growbuy'),(3791,10,'growseed')):   # 3781 donne 10 pochettes et 3785 la sacoche : de quoi faire la première quête
+        g=Gq['06'];i=at(g,q,'accept')+1
+        g['steps'][i:i]=[dict(title=tok('quest',q),note=M(text),when=[on(q),dict(k='complete',q=q,neg=True)],goals=[dict(t='buy',**where(q),**it(11020)),dict(t='buy',count=seeds,**where(q),**it(11022))])]+([along(*GROW)] if q==3785 else [])
+    g=Gq['06'];i=at(g,4507,'collect');h=next(o for o in g['steps'][i]['goals'] if o.get('quest')==4507);p={k:h[k] for k in('map','x','y','f') if k in h}
+    g['steps'].insert(i+1,dict(title=tok('item',11018),note=M('soiln')+'\n'+tok('item',11018)+M('colon')+sources(11018)+DOT(),when=[on(*GROW)],goals=[dict(t='collect',count=36,either=True,**p,**it(11018)),dict(t='task',text=M('soilok'),either=True,**p)]))
+    i=at(g,4508,'turnin');g['steps'].insert(i+1,dict(title='{zone:1457} - {npc:4217}',note=M('turn')+M('gain',fmt(A[3785]['rep'])),when=[dict(k='complete',q=3785)],goals=[T(3785,'turnin')]))
+    for n in('07','08','09','10','11','12','13','14','15','17'):Gq[n]['steps'].insert(1,along(*GROW))
+    i=at(Gq['16'],3785,'turnin');Gq['16']['steps'].insert(i+1,along(3791))
 def gen(loc):
     global LOC,guides
     LOC=loc;guides=[]
@@ -252,6 +272,7 @@ def gen(loc):
             x=dict(title=M('flyt',z),note=M('flyn',a,z,round(v['gain']/60)),goals=[{'t':'goto','map':v['am'],'x':v['ax'],'y':v['ay'],'text':a,**on},{'t':'fly','node':v['b'],'location':v['bn'].split(',')[0],**on}])
             n=i-1+SERVE[g['id']][str(i)];x['when']=stop(g['steps'][i-1:n],g['steps'][n:]+[s for h in guides if h['id'][:-2]==g['id'][:-2] and h['id']>g['id'] for s in h['steps']],g['id'],i)
             g['steps'].insert(i-1,x)
+    if FLY:growing(guides)
     for g in guides:
         g['why']=M('why',fmt(round(g['rep']))) if g['rep'] else None
     return guides
@@ -363,6 +384,7 @@ W(D+'/DarnassusRep_Polestar.toc','## Interface: 16001\n## Title: Polestar: '+P['
 
 Pack.lua
 Flights.lua
+Planting.lua
 '''+''.join(f'Locales\\{l}.lua\n' for l in LOCS)+'\n'.join(files)+'\n')
 FT={}
 for g,v in FLY.items():
@@ -433,6 +455,47 @@ local function update(wp)
 	if type(T.Replan) == "function" then T.Replan() end
 end
 ns.On("WAYPOINT_CHANGED", function(wp) pcall(update, wp) end)
+''')
+W(D+'/Planting.lua','-- Generated file. License: GPL-3.0-only.\n-- Growing Morrowgrain: the Evergreen Pouch works once every 10 minutes. While one of the two quests still needs some and the player carries what a planting\n-- takes, says when the pouch is ready (Polestar\'s banner, its sound, a chat line), then again every 10 minutes until it is used.\nlocal READY = {\n'+''.join(f'{l}={lua(i18n.S["potready"][l])},\n' for l in ['enUS']+list(LOCS))+'''}
+local ns = Polestar
+local C = ns and ns.Compat
+if not (C and C.GetItemCooldown and C.GetItemCount and C.IsOnQuest and C_Timer and C_Timer.NewTicker) then return end
+local QUESTS, EACH = { 3785, 3791 }, 10 -- each asks for 10 Morrowgrain
+local POUCH, SEEDS, SOIL, GRAIN = 11020, 11022, 11018, 11040
+local EVERY, FIRST, AGAIN = 5, 30, 600 -- seconds: between two looks, before the first reminder, before the next one
+local due
+local function lacking()
+	local want = 0
+	for _, q in ipairs(QUESTS) do
+		if C.IsOnQuest(q) then want = want + EACH end
+	end
+	if want == 0 then return nil end
+	local have = C.GetItemCount(GRAIN) or 0
+	if have >= want or (C.GetItemCount(POUCH) or 0) < 1 or (C.GetItemCount(SEEDS) or 0) < 1 or (C.GetItemCount(SOIL) or 0) < 2 then return nil end
+	return have, want
+end
+local function name(id) return ns.Names and ns.Names.Item and ns.Names.Item(id) or "" end
+local function tell(have, want)
+	local lang = ns.Names and ns.Names.Language and ns.Names.Language()
+	local title, line = name(POUCH), (READY[lang] or READY.enUS) .. " \\194\\183 " .. name(GRAIN) .. " " .. have .. "/" .. want
+	local alerts = ns.Nav and ns.Nav.alerts
+	if alerts and alerts.ShowNotice then alerts.ShowNotice(title, line, 12) end
+	if ns.PlaySound then ns.PlaySound((SOUNDKIT and SOUNDKIT.IG_QUEST_LIST_COMPLETE) or 878, "SFX") end
+	if ns.Print then ns.Print(title .. ": " .. line) end
+end
+local function look()
+	local have, want = lacking()
+	if not have then due = nil return end
+	local now = GetTime()
+	local start, duration = C.GetItemCooldown(POUCH)
+	local left = duration > 1.5 and start + duration - now or 0 -- 1.5: the global cooldown
+	if left > 0 then due = now + left return end
+	due = due or now + FIRST
+	if now < due or C.InCombat() then return end
+	due = now + AGAIN
+	tell(have, want)
+end
+C_Timer.NewTicker(EVERY, function() pcall(look) end)
 ''')
 CR='# Credits\n\nLicense: GPL-3.0-only.\n\n- Polestar (0xFitz and the Polestar Guides Team): guide format, data, quest notes and their translations.\n- Guidelime_ThPi_DarnassusRepGuide (ThPi): the starting point of this guide.\n- Questie / QuestieDB: quest and reputation data.\n'
 W(D+'/CREDITS.md',CR)

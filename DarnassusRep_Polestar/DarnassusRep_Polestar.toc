@@ -31,6 +31,7 @@
 
 Pack.lua
 Flights.lua
+Planting.lua
 Locales\frFR.lua
 Locales\deDE.lua
 Locales\esES.lua

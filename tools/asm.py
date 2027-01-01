@@ -165,6 +165,10 @@ while ch:   # un successeur ne peut pas précéder son prérequis d'un chapitre 
             a,b=out[p]['ch'],o['ch']
             if b=='main' and a in('donjon','pvp') or b=='donjon' and a=='pvp':o['ch']=a;ch=1
             if b=='main' and a=='rep':out[p]['ch']='main';ch=1
+for q in(3785,3791):   # fibres d'aurore : elles poussent n'importe où ; but placé chez le PNJ du rendu, pas au point d'un enregistrement (Carmines)
+    c,r=out[q]['goals'][1:3];assert c['item']==11040 and r['t']=='turnin'
+    for k in('f','note','z'):c.pop(k,None)
+    c.update({k:r[k] for k in('map','x','y','z') if k in r})
 json.dump(out,open('asm.json','w'),ensure_ascii=False)
 print('gardées',len(out),'écartées',drop,'chap',collections.Counter(o['ch'] for o in out.values()),'rep',{k:sum(o['rep'] for o in out.values() if o['ch']==k) for k in('main','donjon','pvp','rep')})
 print('bad',bad);print('ah',[(i,g['itemName']) for i,o in out.items() for g in o['goals'] if g.get('ah')])

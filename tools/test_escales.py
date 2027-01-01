@@ -2,6 +2,10 @@
 # 3) vol sauté, joueur au griffon ou à l'étape précédente : le vrai PlanRoute vole-t-il vers la suite, avant puis après la mesure des marches ?
 import sys,json,math
 from multiprocessing import Pool
+NV={}
+def added(g,s):   # étape ajoutée après les vols (achats, rappels, rendu anticipé : build.py growing) : absente de guides_novol.json, donc hors du décompte de serve.json
+    if not NV:NV.update({h['id']:{json.dumps(z['goals'],sort_keys=True) for z in h['steps']} for h in json.load(open('guides_novol.json'))})
+    return not any(o['t']=='fly' for o in s['goals']) and json.dumps(s['goals'],sort_keys=True) not in NV[g['id']]
 def holds(w,T,C):   # T : rendues, C : quêtes en cours -> prêtes ou non
     for p in w or []:
         v=p['q'] in T if p['k']=='turnedin' else p['q'] in C and C[p['q']] if p['k']=='complete' else any(q in C and q not in T for q in p['q'])
@@ -17,7 +21,7 @@ def play(s,T,C,later):
 def logic(G,F,V):
     bad=[];n=0
     for ch in('quetes','donjons','jcj'):
-        S=[(g['id'],i,s) for g in G if f'/{ch}-' in g['id'] for i,s in enumerate(g['steps'],1)];T,C=set(),{}
+        S=[(g['id'],i,s) for g in G if f'/{ch}-' in g['id'] for i,s in enumerate(g['steps'],1) if not added(g,s)];T,C=set(),{}
         for k,(gid,i,s) in enumerate(S):
             if any(o['t']=='fly' for o in s['goals']):
                 n+=1
@@ -62,14 +66,14 @@ if __name__=='__main__':
         for (i,x),n,e in zip(fl,at,at[1:]+[len(g['steps'])+1]):
             m=SV[g['id']][str(i)];V[g['id'],n]=m
             P=lambda s:next((o for o in g['steps'][s-1]['goals'] if o.get('x') is not None),None);prev=next((P(s) for s in range(n-1,0,-1) if P(s)),None)
-            K=[s for s in range(n+1,e) if P(s)];seen=[]
-            K=[s for s in K if s-n>m][:1] if part=='vide' else [s for s in K if s-n<=m]
+            X=lambda s:added(g,g['steps'][s-1]);K=[s for s in range(n+1,e) if not X(s)];nb={s:r for r,s in enumerate(K,1)};K=[s for s in K if P(s)];seen=[]
+            K=[s for s in K if nb[s]>m][:1] if part=='vide' else [s for s in K if nb[s]<=m]
             for s in K:
                 c,p=w(P(s));late=s-n>8   # une position par groupe de 400 m, avant et après la limite de Flights.lua (8 étapes)
                 if any(c==d and late==l and math.dist(p[:2],q[:2])<400 for d,q,l in seen):continue
                 seen.append((c,p,late))
                 for where,q in(('griffon',None),('avant',prev)):
-                    if where=='griffon' or q:J.append((Dd,g['id'],n,x['a'],x['b'],s-n,s-n<=m,where,q,P(s)))
+                    if where=='griffon' or q:J.append((Dd,g['id'],n,x['a'],x['b'],s-n,nb[s]<=m,where,q,P(s)))
     if part=='logique':
         n,bad=logic(G,F,V);print('vols',n,'conditions fausses',len(bad));[print('  ',*b) for b in bad];sys.exit(bool(bad))
     B={}   # un lot par vol : les deux départs partagent leurs mesures de marche (flights.walk garde ses résultats)

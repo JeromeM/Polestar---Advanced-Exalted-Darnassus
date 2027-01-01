@@ -16,7 +16,7 @@ def reg(d):
     e=V(d);G.append(topy(d));
     if e:print('REFUS',d['id'],e)
 L.globals().Polestar.RegisterGuide=reg
-fs=[l.strip() for l in open(D+'/DarnassusRep_Polestar.toc',encoding='utf8') if l.strip().endswith('.lua') and l.strip()!='Flights.lua' and not l.startswith('Locales')]
+fs=[l.strip() for l in open(D+'/DarnassusRep_Polestar.toc',encoding='utf8') if l.strip().endswith('.lua') and l.strip() not in('Flights.lua','Planting.lua') and not l.startswith('Locales')]
 for f in fs:
     r=L.eval('loadstring')(open(f'{D}/{f}',encoding='utf8').read())
     if isinstance(r,tuple):sys.exit((f,r[1]))
@@ -31,6 +31,7 @@ for g in G:
         lens.append(len(s.get('note','')))
         for t in re.findall(r'\{(\w+:\d+)\}',s.get('note','')+s.get('title','')):
             if t not in g['names']:miss.add(t)
+        if s.get('along') or any(p['k']=='complete' and not p.get('neg') for p in s.get('when') or []):continue   # rappel « en chemin », rendu anticipé facultatif
         for o in s['goals']:
             if o.get('x') is None and not o.get('candidates'):noxy.append((g['id'],n+1,o['t']))
             if o.get('map') and not rp:
