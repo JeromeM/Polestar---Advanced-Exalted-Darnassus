@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+- A flight step is now skipped when you have nothing left to do where it lands.
+  For example, guide 05 sent you to Feathermoon even if only Thalanaar was left,
+  then asked you to take a second flight. The arrow now leads to one direct
+  flight. All 58 flight steps were checked. Progress is kept.
+
 ## [1.6.6] - 2027-01-01
 
 A full check of the pack against Questie and Polestar's data. Progress in the

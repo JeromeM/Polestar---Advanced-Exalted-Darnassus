@@ -19,7 +19,7 @@ def X(t):   # texte de Polestar dans la langue courante, sinon l'anglais
     MISS[LOC].add(t);return t
 CLASSIC={2161:[(2318,8),(2320,5)],2162:[(2318,5),(2320,2)],2329:[(2449,1),(765,1),(3371,1)],2658:[(2775,1)],2738:[(2840,6),(2880,1),(2589,1)],2661:[(2840,6)],2666:[(2840,10)],3760:[(2319,5),(2321,2)],3450:[(3355,1),(3821,1),(3372,1)],7408:[(2840,12),(2880,2)],17187:[(12359,1),(12363,1)],17180:[(12359,1),(11176,3)]}
 for k,v in CLASSIC.items():rec.setdefault(str(k),{'re':v,'classic':1})
-PACK='darnassus-exalte';VER='1.6.6';C=codex.get;import functools
+PACK='darnassus-exalte';VER='1.6.7';C=codex.get;import functools
 C=functools.lru_cache(None)(C)
 names={}
 for h in PG:names.update(h.get('names') or {})
@@ -215,6 +215,21 @@ def emit(ch,folder,pre):
 
 
 FLY={} if os.environ.get('SANSVOL') else J('flights.json')
+SERVE={} if os.environ.get('SANSVOL') else J('serve.json')
+def stop(S,later,gid,i):
+    """Condition d'une étape de vol : il reste à faire à l'escale. S = étapes servies par l'escale (serve.py). Polestar ne combine les conditions que par ET :
+    on suit la quête qui s'y termine en dernier. Elle est faite -> plus d'étape de vol, le planificateur vole droit vers la suite (Feathermoon puis Thalanaar, guide 05)."""
+    L=[(s,o) for s in S for o in s['goals'] if o.get('quest') and not o.get('optional')]
+    ends=lambda o:o['t'] in('accept','turnin') or not any(x.get('quest')==o['quest'] and x['t'] not in('accept','turnin') for z in later for x in z['goals'])
+    L=[x for x in L if ends(x[1])] or L   # un objectif qui se poursuit ailleurs ne dit pas que l'escale est finie
+    for ok in(lambda s,o:not(s.get('when') or o.get('only') or o.get('either')),lambda s,o:not s.get('when'),lambda s,o:True):
+        v=[x for x in L if ok(*x)]
+        if v:break
+    else:raise SystemExit(('escale sans quête',gid,i))
+    s,o=v[-1];q=o['quest'];w=[dict(k='turnedin',q=q,neg=True)]
+    if o['t']=='accept':w.append(dict(k='onquest',q=[q],neg=True))
+    elif o['t']!='turnin':w.append(dict(k='complete',q=q,neg=True))
+    return [x for x in s.get('when') or [] if x not in w]+w
 def gen(loc):
     global LOC,guides
     LOC=loc;guides=[]
@@ -235,7 +250,7 @@ def gen(loc):
             t=g['steps'][i-1];a,z='{zone:%d}'%v['am'],'{zone:%d}'%v['bm'];assert a[1:-1] in names and z[1:-1] in names,(a,z)
             on=[json.dumps(o.get('only'),sort_keys=True) for o in t['goals']];on={'only':t['goals'][0]['only']} if len(set(on))==1 and t['goals'][0].get('only') else {}
             x=dict(title=M('flyt',z),note=M('flyn',a,z,round(v['gain']/60)),goals=[{'t':'goto','map':v['am'],'x':v['ax'],'y':v['ay'],'text':a,**on},{'t':'fly','node':v['b'],'location':v['bn'].split(',')[0],**on}])
-            if t.get('when'):x['when']=t['when']
+            n=i-1+SERVE[g['id']][str(i)];x['when']=stop(g['steps'][i-1:n],g['steps'][n:]+[s for h in guides if h['id'][:-2]==g['id'][:-2] and h['id']>g['id'] for s in h['steps']],g['id'],i)
             g['steps'].insert(i-1,x)
     for g in guides:
         g['why']=M('why',fmt(round(g['rep']))) if g['rep'] else None

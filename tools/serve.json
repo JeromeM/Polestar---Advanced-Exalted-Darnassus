@@ -1,0 +1,108 @@
+{
+"darnassus-exalte/donjons-01": {
+"2": 2,
+"13": 3,
+"16": 2
+},
+"darnassus-exalte/donjons-02": {
+"2": 1,
+"3": 3,
+"14": 5,
+"20": 1,
+"21": 4
+},
+"darnassus-exalte/donjons-03": {
+"15": 18,
+"61": 14
+},
+"darnassus-exalte/donjons-04": {
+"6": 3,
+"20": 8
+},
+"darnassus-exalte/donjons-05": {
+"7": 2,
+"9": 3
+},
+"darnassus-exalte/donjons-06": {
+"6": 5,
+"11": 2
+},
+"darnassus-exalte/jcj-01": {
+"2": 1,
+"3": 2
+},
+"darnassus-exalte/jcj-03": {
+"2": 1,
+"3": 17
+},
+"darnassus-exalte/quetes-04": {
+"51": 29
+},
+"darnassus-exalte/quetes-05": {
+"1": 4,
+"9": 1,
+"10": 10,
+"20": 7,
+"39": 5,
+"46": 28
+},
+"darnassus-exalte/quetes-06": {
+"35": 18,
+"53": 5,
+"69": 4
+},
+"darnassus-exalte/quetes-07": {
+"67": 9
+},
+"darnassus-exalte/quetes-08": {
+"22": 2,
+"24": 7
+},
+"darnassus-exalte/quetes-09": {
+"32": 1,
+"33": 27
+},
+"darnassus-exalte/quetes-10": {
+"1": 4,
+"53": 1,
+"54": 14
+},
+"darnassus-exalte/quetes-11": {
+"48": 9
+},
+"darnassus-exalte/quetes-12": {
+"33": 5,
+"41": 13
+},
+"darnassus-exalte/quetes-13": {
+"1": 2,
+"17": 6,
+"23": 1,
+"34": 17
+},
+"darnassus-exalte/quetes-14": {
+"13": 8
+},
+"darnassus-exalte/quetes-15": {
+"20": 9,
+"29": 5,
+"34": 5,
+"40": 1
+},
+"darnassus-exalte/quetes-16": {
+"6": 2,
+"35": 1,
+"36": 3
+},
+"darnassus-exalte/quetes-17": {
+"4": 7,
+"11": 4
+},
+"darnassus-exalte/quetes-18": {
+"9": 2,
+"11": 7
+},
+"darnassus-exalte/quetes-19": {
+"14": 3
+}
+}

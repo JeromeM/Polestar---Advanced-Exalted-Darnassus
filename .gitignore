@@ -8,6 +8,7 @@ __pycache__/
 tools/*.json
 !tools/route_*.json
 !tools/flights.json
+!tools/serve.json
 !tools/reach.json
 !tools/snap.json
 !tools/cuts.json
